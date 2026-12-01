@@ -30,7 +30,14 @@
     <string name="status_bar_settings_auto_rotation">Uath-rothlú an scáileáin</string>
     <string name="usb_device_permission_prompt">Ceadaigh do <xliff:g id="application" example="Usb Mega Player">%1$s</xliff:g> rochtain a fháil ar <xliff:g id="usb_device" example="Cluasáin USB">%2$s</xliff:g>?</string>
     <string name="usb_device_permission_prompt_warn">Ceadaigh do <xliff:g id="application" example="Usb Mega Player">%1$s</xliff:g> rochtain a fháil ar <xliff:g id="usb_device" example="Cluasáin USB">%2$s</xliff:g>?\nNíor tugadh cead taifeadta don aip seo ach d\'fhéadfadh sí fuaim a ghabháil tríd an ngléas USB seo.</string>
+    <string name="usb_audio_device_permission_prompt_title">Ceadaigh do &lt;b&gt;<xliff:g id="application" example="Usb Mega Player">%1$s</xliff:g>&lt;/b&gt; rochtain a fháil ar &lt;b&gt;<xliff:g id="usb_device" example="USB Headphones">%2$s</xliff:g>&lt;/b&gt;?</string>
+    <string name="usb_audio_device_confirm_prompt_title">Oscail &lt;b&gt;<xliff:g id="application" example="Usb Mega Player">%1$s</xliff:g>&lt;/b&gt; chun &lt;b&gt;<xliff:g id="usb_device" example="USB Headphones">%2$s</xliff:g>&lt;/b&gt; a láimhseáil?</string>
+    <string name="usb_device_dialog_always_allow_button">Ceadaigh i gcónaí</string>
+    <string name="usb_device_dialog_allow_only_this_time_button">An uair seo amháin</string>
     <string name="usb_device_dialog_cancel_button">Cealaigh</string>
+    <string name="usb_authorization_title">Cead a thabhairt do ghléas USB ceangal?</string>
+    <string name="usb_authorization_title_multi">Cead a thabhairt do ghléasanna USB ceangal?</string>
+    <string name="usb_authorization_message">Ceanglaíodh an gléas seo a leanas le do <xliff:g id="name" example="My Pixel 8 Pro">%1$s</xliff:g>:</string>
     <string name="add_network_button_text">Cuir líonra leis</string>
     <string name="screenshot_saving_private_profile">Scáileán a shábháil go príobháideach</string>
     <string name="screenshot_saved_title">Seat Scáileán sábháilte</string>
@@ -109,6 +116,10 @@
     <string name="screen_share_toolbar_share_button">Comhroinn</string>
     <string name="screen_share_audio_sharing_text">Comhroinn fuaime</string>
     <string name="screen_share_entire_screen_sharing_title">Comhroinn scáileán iomlán</string>
+    <string name="screen_share_a11y_item_unselected"><xliff:g id="item_name">%1$s</xliff:g>. Gan roghnú. Brúigh Enter chun é a roghnú.</string>
+    <string name="screen_share_a11y_item_selected">Tá <xliff:g id="item_name">%1$s</xliff:g> roghnaithe. Téigh chuig an gcnaipe comhroinnte chun tús a chur leis an gcomhroinnt.</string>
+    <string name="screen_share_a11y_tab_audio_on">Fuaim an chluaisín ar siúl</string>
+    <string name="screen_share_a11y_tab_audio_off">Fuaim an chluaisín múchta</string>
     <string name="screen_capture_toolbar_app_window_button_screenshot_a11y">Tóg pictiúr den fhuinneog</string>
     <string name="screen_capture_toolbar_app_window_button_record_a11y">Fuinneog taifeadta</string>
     <string name="screen_capture_toolbar_region_button_screenshot_a11y">Glac scáileán den limistéar roghnaithe</string>
@@ -116,12 +127,20 @@
     <string name="screen_capture_toolbar_fullscreen_button_screenshot_a11y">Tóg pictiúr den scáileán iomlán</string>
     <string name="screen_capture_toolbar_fullscreen_button_record_a11y">Taifead an scáileán iomlán</string>
     <string name="screen_capture_toolbar_settings_button_a11y">Socruithe gabhála scáileáin</string>
+    <string name="screen_capture_post_recording_shelf_share_button_a11y">Comhroinn taifeadadh scáileáin</string>
+    <string name="screen_capture_post_recording_shelf_folder_button_a11y">Oscail taifeadadh scáileáin sa bhainisteoir comhad</string>
+    <string name="screen_capture_post_recording_shelf_delete_button_a11y">Scrios taifeadadh scáileáin</string>
+    <string name="screen_capture_post_recording_shelf_thumbnail_a11y">Oscail taifeadadh scáileáin san aip féachana</string>
     <string name="screen_capture_show_clicks_and_keys">Taispeáin cliceanna agus eochracha</string>
     <string name="screen_capture_device_audio">Fuaim an ghléis</string>
     <string name="screen_capture_microphone_audio">Micreafón</string>
     <string name="screen_capture_front_camera">Ceamara tosaigh</string>
     <string name="screen_capture_region_dimensions"><xliff:g example="210" id="width">%1$d</xliff:g> x <xliff:g example="129" id="height">%2$d</xliff:g></string>
+    <string name="screen_capture_a11y_toolbar_radio_button_action">roghnaigh</string>
+    <string name="screen_capture_a11y_settings_menu_expanded">Roghchlár leathnaithe</string>
+    <string name="screen_capture_a11y_settings_menu_collapsed">Roghchlár fillte</string>
     <string name="screen_share_privacy_indicator_stop_sharing">Stop a roinnt</string>
+    <string name="share_screen_privacy_indicator_accessibility_label">Tá comhroinnt scáileáin ar siúl. Úsáid an táscaire príobháideachais chun deireadh a chur leis an gcomhroinnt.</string>
     <string name="share_to_app_chip_accessibility_label">Scáileán a roinnt</string>
     <string name="share_to_app_chip_accessibility_label_generic">Ábhar a roinnt</string>
     <string name="share_to_app_stop_dialog_title">An bhfuil fonn ort an scáileán a roinnt?</string>
@@ -233,6 +252,10 @@
     <string name="accessibility_location_active">Iarratais suímh gníomhacha</string>
     <string name="accessibility_sensors_off_active">Braiteoirí múchta gníomhach</string>
     <string name="accessibility_clear_all">Glan gach fógra.</string>
+    <string name="accessibility_status_bar_input_method_indicator">Méarchlár</string>
+    <string name="input_method_switcher_title_large_screen">Méarchlár</string>
+    <string name="input_method_switcher_select_item">roghnaigh</string>
+    <string name="input_method_switcher_dismiss">diúltaigh</string>
     <string name="notification_group_overflow_indicator">+ <xliff:g id="uimhir" sampla="3">%s</xliff:g></string>
     <string name="accessibility_rotation_lock_on_landscape">Tá an scáileán faoi ghlas i dtreoshuíomh tírdhreacha.</string>
     <string name="accessibility_rotation_lock_on_portrait">Tá an scáileán faoi ghlas i dtreoshuíomh portráide.</string>
@@ -277,15 +300,21 @@
     <string name="quick_settings_networks_unavailable">Líonraí nach bhfuil ar fáil</string>
     <string name="quick_settings_wifi_detail_empty_text">Níl aon líonraí Wi-Fi ar fáil</string>
     <string name="quick_settings_wifi_secondary_label_transient">Ag casadh air…</string>
+    <string name="quick_settings_cast_detail_title">Teilg an scáileán chuig gléas</string>
+    <string name="quick_settings_cast_detail_subtitle">Ag cuardach gléasanna...</string>
     <string name="quick_settings_cast_disconnect">Dícheangail</string>
+    <string name="quick_settings_audio_current_input">Is é an micreafón reatha</string>
     <string name="quick_settings_audio_output_section_title">Aschur</string>
     <string name="quick_settings_audio_input_section_title">Ionchur</string>
+    <string name="quick_settings_audio_input_disclaimer_text">Déanfar airde an mhicreafóin a choigeartú go huathoibríoch</string>
+    <string name="quick_settings_audio_effects_section_title">Éifeachtaí</string>
     <string name="quick_settings_done">Déanta</string>
     <string name="quick_settings_close_user_panel">Dún</string>
     <string name="quick_settings_scanning_for_wifi">Ag scanadh le haghaidh Wi\u2011Fi...</string>
     <string name="flashlight_dialog_title">Neart an tSolais</string>
     <string name="quick_settings_flashlight_tile_level_percentage"><xliff:g id="percentage" example="46">%1$d</xliff:g>%%</string>
     <string name="flashlight_dialog_turn_off">Múch</string>
+    <string name="quick_settings_screen_capture_label">Gabháil scáileáin</string>
     <string name="quick_settings_screen_record_start">Tosaigh</string>
     <string name="quick_settings_screen_record_stop">Stop</string>
     <string name="qs_record_issue_start">Tosaigh</string>
@@ -361,8 +390,11 @@
     <string name="communal_widget_picker_title">Glasáil giuirléidí scáileáin</string>
     <string name="communal_widget_picker_description">Is féidir le duine ar bith giuirléidí a fheiceáil ar do scáileán glasála, fiú má tá do ghléas faoi ghlas.</string>
     <string name="accessibility_action_label_unselect_widget">díroghnaigh giuirléid</string>
+    <string name="accessibility_action_label_resize_widget">Athraigh méid an ghiuirléid</string>
     <string name="accessibility_action_label_shrink_widget">Laghdú ar airde</string>
     <string name="accessibility_action_label_expand_widget">Méadú ar airde</string>
+    <string name="accessibility_announcement_expand_widget">Airde méadaithe</string>
+    <string name="accessibility_announcement_shrink_widget">Laghdaíodh an airde</string>
     <string name="accessibility_action_label_umo_show_next">Taispeáin seo chugainn</string>
     <string name="accessibility_action_label_umo_show_previous">Taispeáin roimhe seo</string>
     <string name="communal_widgets_disclaimer_title">Glasáil giuirléidí scáileáin</string>
@@ -373,6 +405,12 @@
     <string name="hub_onboarding_bottom_sheet_text">Rochtain ar do ghiuirléidí agus do scáileáin is fearr leat agus tú ag muirearú.</string>
     <string name="hub_onboarding_bottom_sheet_action_button">A ligean ar imeacht</string>
     <string name="glanceable_hub_to_dream_button_tooltip">Taispeáin do scáileáin scáileáin is fearr leat agus tú ag muirearú</string>
+    <string name="dream_switcher_select_dream_title">Roghnaigh Brionglóid</string>
+    <string name="dream_switcher_choose_screensaver">Roghnaigh coigilteoir scáileáin</string>
+    <string name="dream_switcher_edit_button_text">Cuir <xliff:g id="dream_name" example="Photos">%1$s</xliff:g> in eagar</string>
+    <string name="dream_switcher_go_to_app_button_text">Téigh chuig <xliff:g id="app_name" example="Photos">%1$s</xliff:g></string>
+    <string name="dream_switcher_more_screensavers">Tuilleadh scáileán-choimeádán</string>
+    <string name="dreams_switcher_accessibility_action">Oscail an roghchlár roghnúcháin brionglóid</string>
     <string name="user_remove_user_remove">Bain</string>
     <string name="media_projection_entry_app_permission_dialog_title">Comhroinn do scáileán le <xliff:g id="app_seeking_permission" example="Meet">%s</xliff:g>?</string>
     <string name="screen_share_permission_dialog_option_single_app">Roinn aip amháin</string>
@@ -399,6 +437,7 @@
     <string name="notification_dismiss_button_text">Dún</string>
     <string name="notification_settings_button_description">Socruithe fógra</string>
     <string name="notification_history_button_description">Stair fógraí</string>
+    <string name="notification_section_header_highlights">Buaicphointí</string>
     <string name="accessibility_notification_section_header_open_settings">Oscail socruithe fógraí</string>
     <string name="modes_suppressing_shade_text">{count, plural, offset:1
     one {}
@@ -414,8 +453,10 @@
     <string name="adaptive_notification_edu_hun_title">Tá fuarú fógraí ar siúl anois</string>
     <string name="adaptive_notification_edu_hun_text">Laghdaítear toirt agus foláirimh do ghléis go huathoibríoch ar feadh suas le 2 nóiméad nuair a fhaigheann tú an iomarca fógraí ag an am céanna.</string>
     <string name="go_to_adaptive_notification_settings">Múch</string>
+    <string name="quick_settings_disclosure_parental_controls">Tá rialuithe tuismitheora gníomhach</string>
     <string name="quick_settings_disclosure_pin_protection">Tá roinnt socruithe gléis faoi chosaint PIN.</string>
     <string name="monitoring_description_pin_protection">Ní féidir roinnt rialuithe ar do ghléas, amhail teorainneacha laethúla \u0026 am neamhghníomhach, a athrú ach le PIN.</string>
+    <string name="monitoring_description_parental_controls">Ní féidir roinnt rialuithe a athrú ach amháin ag do thuismitheoir</string>
     <string name="kg_prompt_after_adaptive_auth_lock">Scáileán faoi ghlas. An iomarca iarrachtaí fíordheimhnithe.</string>
     <string name="keyguard_indication_after_adaptive_auth_lock">Scáileán faoi ghlas\nTheip ar fhíordheimhniú</string>
     <string name="keyguard_indication_after_watch_disconnected">Glasáilte ag d’uaireadóir</string>
@@ -428,6 +469,7 @@
     <string name="stream_media_unavailable">Níl sé ar fáil toisc go bhfuil Ná Cuir isteach ar siúl</string>
     <string name="stream_unavailable_by_modes">Níl sé ar fáil toisc go bhfuil <xliff:g id="mode" example="Bedtime">%s</xliff:g> ar siúl</string>
     <string name="stream_unavailable_by_unknown">Gan a bheith ar fáil</string>
+    <string name="volume_panel_mic_noise_cancellation_title">Cealú Torainn Micreafóin</string>
     <string name="volume_panel_spatial_audio_title">Fuaime Spásúlachta</string>
     <string name="volume_panel_spatial_audio_off">As</string>
     <string name="volume_panel_spatial_audio_fixed">Seasta</string>
@@ -462,6 +504,7 @@
     <string name="qr_code_scanner_updating_secondary_label">Nuashonrú</string>
     <string name="status_bar_supervision">Rialuithe tuismitheoirí</string>
     <string name="status_bar_pin_supervision">Cosaint PIN do roinnt rialuithe gléasanna</string>
+    <string name="accessibility_status_bar_satellite_symbol">Satailít</string>
     <string name="satellite_connected_carrier_text">Satailít SOS</string>
     <string name="satellite_emergency_only_carrier_text">Glaonna éigeandála nó SOS amháin</string>
     <string name="satellite_network_title_text">Líonraí satailíte</string>
@@ -481,6 +524,7 @@
     <string name="notification_guts_recs_summary">Nuachtlitreacha, meáin mholta, agus tuilleadh</string>
     <string name="notification_onboarding_summaries_turn_on">Cas air sna Socruithe</string>
     <string name="notification_onboarding_summaries_message">Is féidir achoimre a dhéanamh ar do chomhráite níos faide anois chun achoimrí tapa a thabhairt duit</string>
+    <string name="notification_onboarding_summaries_message_with_apps">Is féidir le do ghléas agus le d’aippanna comhráite níos faide a achoimriú anois, chun achoimrí gasta a sholáthar duit</string>
     <string name="notification_onboarding_bundles_message">Déanann eagróir fógraí fógraí níos ísle tosaíochta a phacáistiú agus a thostú. Cuir níos mó catagóirí leis sna Socruithe.</string>
     <string name="notification_bundle_header_counter">{count, plural,
         one {}
@@ -493,15 +537,20 @@
     <string name="inline_done_button">Déanta</string>
     <string name="inline_ok_button">Cuir isteach</string>
     <string name="inline_turn_off_notifications">Múch</string>
+    <string name="bridged_source_device">gléas foinse</string>
+    <string name="inline_bridged_open_associated_device_settings">Oscail socruithe <xliff:g id="device_type" example="phone">%1$s</xliff:g></string>
     <string name="notification_alert_title">Réamhshocrú</string>
     <string name="notification_automatic_title">Uathoibríoch</string>
+    <string name="notification_bridged_title">Tá an fógra seo ó do <xliff:g id="device_type" example="phone">%1$s</xliff:g></string>
     <string name="notification_conversation_summary_low">Gan fuaim ná creathadh ach tá sé fós le feiceáil sa rannán comhrá</string>
+    <string name="notification_channel_summary_bridged">Is féidir tosaíocht agus socruithe na bhfógraí sioncronaithe a choigeartú ar do <xliff:g id="device_name" example="Jane\'s Phone">%1$s</xliff:g></string>
     <string name="notification_guts_bundle_feedback">Aiseolas</string>
     <string name="notification_inline_dismiss">Díbhe</string>
     <string name="notification_inline_disable_promotion">Múch</string>
     <string name="notification_inline_disable_promotion_button">Blocáil Nuashonruithe Beo ón aip seo</string>
     <string name="live_notifications_title">Nuashonruithe beo</string>
     <string name="live_notifications_desc">Nuair a bhíonn sé múchta, ní chuirfear fógraí leanúnacha ón aip seo chun cinn ar do scáileán glasála ná ar do bharra stádais</string>
+    <string name="notification_summarization_header">Achoimrithe ag <xliff:g id="app_name" example="YouTube">%1$s</xliff:g></string>
     <string name="notification_conversation_unbubble">Bain boilgeoga</string>
     <string name="notification_menu_accessibility"><xliff:g id="ainm_aipe" example="YouTube">%1$s</xliff:g> <xliff:g id="tuairisc_meánchláir" example="rialuithe fógra">%2$s</xliff:g></string>
     <string name="notification_menu_gear_description">rialuithe fógra</string>
@@ -546,6 +595,8 @@
     <string name="group_system_partial_screenshot">Tóg cuid den scáileán</string>
     <string name="group_system_access_system_settings">Oscail socruithe</string>
     <string name="group_system_access_google_assistant">Oscail cúntóir digiteach</string>
+    <string name="group_system_access_contextual_search">Cuardach Comhthéacsúil</string>
+    <string name="group_system_access_contextual_cursor">Cúrsóir Comhthéacsúil</string>
     <string name="group_system_lock_screen">Scáileán glasála</string>
     <string name="keyboard_shortcut_group_system_multitasking">Iltascáil</string>
     <string name="system_multitasking_rhs">Bain úsáid as scáileán scoilte le aip ar dheis</string>
@@ -644,11 +695,17 @@
     <string name="accessibility_qs_edit_named_tile_add_action">Cuir <xliff:g id="name" example="Idirlíon">%1$s</xliff:g> leis an suíomh deireanach</string>
     <string name="accessibility_qs_edit_tile_already_added">Tíl curtha leis cheana féin</string>
     <string name="accessibility_quick_settings_edit">Cuir ord na Socruithe Tapa in eagar.</string>
+    <string name="accessibility_quick_settings_power_menu_expanded">Leathnaithe</string>
+    <string name="accessibility_quick_settings_power_menu_collapsed">Laghduithe</string>
     <string name="accessibility_key_gesture_dialog_title">Cas air <xliff:g name="feature_name" example="Formhéadú">%1$s</xliff:g>?</string>
+    <string name="accessibility_key_gesture_dialog_content"><xliff:g name="meta_key" example="Action">^1</xliff:g> <annotation id="action_key_icon">deilbhín</annotation> + <xliff:g name="secondary_key" example="Alt">^2</xliff:g> + <xliff:g name="key_code" example="M">^3</xliff:g> an aicearra méarchláir chun <xliff:g name="feature_name" example="TalkBack">^4</xliff:g> a úsáid. <xliff:g name="feature_intro" example="TalkBack intro">^5</xliff:g></string>
+    <string name="accessibility_key_gesture_dialog_screen_reader_tts">Brúigh <xliff:g name="meta_key" example="Action">%1$s</xliff:g> + <xliff:g name="secondary_key" example="Alt">%2$s</xliff:g> + <xliff:g name="key_code" example="T">%3$s</xliff:g> arís chun <xliff:g name="feature_name" example="TalkBack">%4$s</xliff:g> a chumasú</string>
     <string name="accessibility_key_gesture_shortcut_not_yet_enabled_dialog_title">An bhfuil tú ag iarraidh an aicearra méarchláir <xliff:g name="feature_name" example="Rochtain Gutha">%1$s</xliff:g> a chasadh air?</string>
     <string name="accessibility_key_gesture_shortcut_not_yet_enabled_negative_button_text">Ná cuir ar siúl é</string>
     <string name="accessibility_key_gesture_shortcut_not_yet_enabled_positive_button_text">Cas air aicearra</string>
+    <string name="accessibility_key_gesture_color_inversion_dialog_content"><xliff:g name="meta_key" example="Action">^1</xliff:g> <annotation id="action_key_icon">deilbhín</annotation> + <xliff:g name="secondary_key" example="Alt">^2</xliff:g> + <xliff:g name="key_code" example="I">^3</xliff:g> an aicearra méarchláir chun dathanna a aisiompú. Déanann aisiompú dathanna scáileáin gheala dorcha. Déanann sé scáileáin dhorcha geal freisin.</string>
     <string name="accessibility_key_gesture_magnification_dialog_title">Tá aicearra méarchláir <xliff:g name="feature_name" example="Magnification">%1$s</xliff:g> casta air</string>
+    <string name="accessibility_key_gesture_magnification_dialog_content">Is é <xliff:g name="meta_key" example="Action">^1</xliff:g> <annotation id="action_key_icon">icon</annotation> + <xliff:g name="secondary_key" example="Alt">^2</xliff:g> + <xliff:g name="key_code" example="M">^3</xliff:g> an aicearra méarchláir chun <xliff:g name="feature_name" example="Magnification">^4</xliff:g> a úsáid, gné inrochtaineachta. Ligeann sé seo duit súmáil isteach go tapa ar an scáileán chun an t-ábhar a dhéanamh níos mó. Nuair a bhíonn an ghné méadaithe curtha ar siúl, brúigh <xliff:g name="meta_key" example="Action">^1</xliff:g> <annotation id="action_key_icon">icon</annotation> + <xliff:g name="secondary_key" example="Alt">^2</xliff:g> mar aon le \"+\" nó \"-\" chun an súmáil a choigeartú.</string>
     <string name="accessibility_key_gesture_magnification_dialog_negative_button_text">Múch aicearra</string>
     <string name="accessibility_key_gesture_magnification_dialog_positive_button_text">Coinnigh ar aghaidh</string>
     <string name="accessibility_shortcutchooser_done_button">Déanta</string>

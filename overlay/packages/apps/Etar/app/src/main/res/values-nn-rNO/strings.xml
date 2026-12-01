@@ -216,6 +216,8 @@
     <string name="snooze_delay_dialog_title">Vel tid for utsetjing</string>
     <string name="preferences_default_snooze_delay_title">Standardtid for utsetjing</string>
     <string name="preferences_default_snooze_delay_dialog">Standard utsetjing</string>
+    <string name="preferences_staggered_display_title">Forskyvd vising</string>
+    <string name="preferences_staggered_display_summary">Vis overlappande hendingar i eit forskyvt oppsett</string>
     <string name="app_copyright">\u00a9 2015-<xliff:g>%1$s</xliff:g> The Etar Project. Delar \u00a9 2005-<xliff:g>%1$s</xliff:g> The Android Open Source Project.</string>
     <string name="authors">Forfattarar</string>
     <string name="changelog">Endringslogg</string>

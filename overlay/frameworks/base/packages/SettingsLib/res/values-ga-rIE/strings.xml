@@ -182,6 +182,7 @@
     <string name="accessibility_wifi_two_bars">Wifi dhá bharra.</string>
     <string name="accessibility_wifi_three_bars">Wifi trí bharra</string>
     <string name="accessibility_wifi_signal_full">Comhartha Wifi lán.</string>
+    <string name="accessibility_wifi_shared_network_icon_message">Is féidir le gach úsáideoir ar an ngléas seo féachaint air agus nascadh leis.</string>
     <string name="accessibility_wifi_security_type_none">Líonra oscailte</string>
     <string name="accessibility_wifi_security_type_secured">Líonra slán</string>
     <string name="process_kernel_label">Android OS</string>
@@ -259,6 +260,7 @@
     <string name="apn_settings_not_available">Níl socruithe Ainm Pointe Rochtana ar fáil don úsáideoir seo</string>
     <string name="enable_adb">Dífhabhtú USB</string>
     <string name="enable_adb_summary">Mód dífhabhtaithe nuair a bhíonn USB ceangailte</string>
+    <string name="clear_adb_keys">Cúlghairm údaruithe dífhabhtaithe ADB</string>
     <string name="enable_adb_wireless">Dífhabhtú gan sreang</string>
     <string name="enable_adb_wireless_summary">Mód dífhabhtaithe nuair a bhíonn Wi-Fi ceangailte</string>
     <string name="adb_wireless_error">Earráid</string>
@@ -281,6 +283,8 @@
     <string name="adb_pairing_device_dialog_failed_msg">Cinntigh go bhfuil an gléas ceangailte leis an líonra céanna.</string>
     <string name="adb_wireless_qrcode_summary">Péireáil gléas thar  Wi\u2011Fi trí chód QR a scanadh</string>
     <string name="adb_wireless_verifying_qrcode_text">Gléas péireála\u2026</string>
+    <string name="adb_wireless_unavailable_not_allowed">Gan a bheith ar fáil (Gan cead)</string>
+    <string name="adb_wireless_unavailable_disconnected">Gan fáil (Wi\u2011Fi dícheangailte)</string>
     <string name="bluetooth_select_avrcp_version_dialog_title">Roghnaigh Leagan Bluetooth AVRCP</string>
     <string name="bluetooth_select_map_version_string">Leagan MAP Bluetooth</string>
     <string name="bluetooth_select_map_version_dialog_title">Roghnaigh Leagan MAP Bluetooth</string>
@@ -325,6 +329,7 @@
     <string name="adb_warning_message">Chun críocha forbartha amháin atá dífhabhtú USB beartaithe. Bain úsáid as chun sonraí a chóipeáil idir do ríomhaire agus do ghléas, aipeanna a shuiteáil ar do ghléas gan fógra, agus sonraí loga a léamh.</string>
     <string name="adbwifi_warning_title">Ceadaigh dífhabhtú gan sreang?</string>
     <string name="adbwifi_warning_message">Chun críocha forbartha amháin atá dífhabhtú gan sreang beartaithe. Bain úsáid as chun sonraí a chóipeáil idir do ríomhaire agus do ghléas, aipeanna a shuiteáil ar do ghléas gan fógra, agus sonraí loga a léamh.</string>
+    <string name="adb_keys_warning_message">An bhfuil tú ag iarraidh rochtain ar dhífhabhtú ADB a chúlghairm ó gach ríomhaire agus líonra a d’údaraigh tú roimhe seo?</string>
     <string name="dev_settings_warning_title">Ceadaigh socruithe forbartha?</string>
     <string name="dev_settings_warning_message">Tá na socruithe seo beartaithe le haghaidh úsáide forbartha amháin. Is féidir leo a bheith ina gcúis le do ghléas agus na feidhmchláir air briseadh nó mí-iompar.</string>
     <string name="verify_apps_over_usb_title">Fíoraigh aipeanna thar USB</string>

@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="keyboard_layout_english_ca_label">Béarla (Ceanada)</string>
+    <string name="keyboard_layout_slovak_qwerty">Slóvaicis, stíl QWERTY</string>
     <string name="keyboard_layout_thai_kedmanee">Téalainnis (Kedmanee)</string>
     <string name="keyboard_layout_thai_pattachote">Téalainnis (Patóta)</string>
     <string name="keyboard_layout_serbian_latin">Seirbis (Laidin)</string>
@@ -8,4 +10,20 @@
     <string name="keyboard_layout_montenegrin_cyrillic">Montainéagrín (Coireallach)</string>
     <string name="keyboard_layout_romanian">Rómáinis</string>
     <string name="keyboard_layout_english_india">Béarla (An India)</string>
+    <string name="playstation_controller_circle_button">Cnaipe ciorclach</string>
+    <string name="playstation_controller_triangle_button">Cnaipe triantáin</string>
+    <string name="playstation_controller_square_button">Cnaipe cearnach</string>
+    <string name="playstation_controller_cross_button">Cnaipe na croise</string>
+    <string name="default_game_controller_down_button">Cnaipe anuas</string>
+    <string name="default_game_controller_left_button">Cnaipe clé</string>
+    <string name="default_game_controller_right_button">Cnaipe deas</string>
+    <string name="default_game_controller_up_button">Cnaipe suas</string>
+    <string name="nintendo_game_controller_l_button">Cnaipe L</string>
+    <string name="nintendo_game_controller_r_button">Cnaipe R</string>
+    <string name="nintendo_game_controller_zl_button">Cnaipe ZL</string>
+    <string name="nintendo_game_controller_zr_button">Cnaipe ZR</string>
+    <string name="xbox_game_controller_lb_button">Cnaipe LB</string>
+    <string name="xbox_game_controller_rb_button">Cnaipe RB</string>
+    <string name="xbox_game_controller_lt_button">Cnaipe LT</string>
+    <string name="xbox_game_controller_rt_button">Cnaipe RT</string>
 </resources>

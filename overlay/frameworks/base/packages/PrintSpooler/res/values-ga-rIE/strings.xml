@@ -40,6 +40,7 @@
     <string name="expand_handle">Láimhseáil leathnaithe</string>
     <string name="collapse_handle">Láimhseáil laghdaithe</string>
     <string name="print_button">Priontáil</string>
+    <string name="setup_button">Socrú</string>
     <string name="savetopdf_button">Sábháil go PDF</string>
     <string name="print_options_expanded">Roghanna priontála leathnaithe</string>
     <string name="print_options_collapsed">Roghanna priontála fillte</string>
