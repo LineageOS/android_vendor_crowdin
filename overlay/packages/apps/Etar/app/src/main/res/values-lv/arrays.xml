@@ -17,7 +17,6 @@
     <string-array name="reminder_methods_labels">
         <item>Paziņojums</item>
         <item>E-pasts</item>
-        <item>Īsziņa</item>
         <item>Signāls</item>
     </string-array>
     <string-array name="availability">

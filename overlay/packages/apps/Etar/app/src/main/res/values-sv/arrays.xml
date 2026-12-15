@@ -17,7 +17,6 @@
     <string-array name="reminder_methods_labels">
         <item>Meddelande</item>
         <item>E-post</item>
-        <item>SMS</item>
         <item>Larm</item>
     </string-array>
     <string-array name="availability">

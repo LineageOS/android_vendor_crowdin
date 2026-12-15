@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-  ~ Copyright (C) 2024 The Android Open Source Project
+  ~ Copyright (C) 2026 The Android Open Source Project
   ~
   ~ Licensed under the Apache License, Version 2.0 (the "License");
   ~ you may not use this file except in compliance with the License.
@@ -15,8 +15,6 @@
   ~ limitations under the License.
   -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="ndo_launch_fail_toast_text">
-        Nun se pue usar «<xliff:g id="app_name" example="Settings">%1$s</xliff:g>»
-        mentanto conduces.
-    </string>
+    <string name="photopicker_selection_unsupported_mime_type_error" translation_description="Error message shown when the user tries to select a file with a mime type that is not supported by the calling app. %1$s is the app name.">«<xliff:g id="app_name" example="App">%1$s</xliff:g>» nun ye compatible con esti tipu de ficheru</string>
+    <string name="photopicker_selection_param_generic_app_label" translation_description="A generic identifier of an application that is used in place of the name of the app if one is not defined or can not be fetched.">Esta aplicación</string>
 </resources>

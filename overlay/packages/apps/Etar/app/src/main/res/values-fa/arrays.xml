@@ -17,7 +17,6 @@
     <string-array name="reminder_methods_labels">
         <item>اعلان</item>
         <item>ایمیل</item>
-        <item>پیامک</item>
         <item>زنگ هشدار</item>
     </string-array>
     <string-array name="availability">

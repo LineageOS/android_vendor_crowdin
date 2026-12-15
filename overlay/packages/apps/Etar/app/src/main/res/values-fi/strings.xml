@@ -354,4 +354,6 @@
     <string name="chips_action_copy">Kopioi</string>
     <string name="chips_action_cancel">Peruuta</string>
     <string name="chips_permission_text">Salli yhteystietoehdotukset</string>
+    <string name="widget_configure_save">Tallenna</string>
+    <string name="widget_no_title">(Ei otsikkoa)</string>
 </resources>

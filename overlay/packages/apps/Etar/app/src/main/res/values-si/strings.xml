@@ -241,4 +241,6 @@
     <string name="chips_action_copy">පිටපත් කරන්න</string>
     <string name="chips_action_cancel">අවලංගු කරන්න</string>
     <string name="chips_permission_text">සම්බන්ධතා යෝජනා වෙත ඉඩ දෙන්න</string>
+    <string name="widget_configure_save">සුරකින්න</string>
+    <string name="widget_no_title">(නමක් නොමැත)</string>
 </resources>

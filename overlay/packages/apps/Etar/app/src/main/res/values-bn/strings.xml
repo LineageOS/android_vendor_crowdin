@@ -255,4 +255,6 @@
     <string name="chips_action_copy">কপি করুন</string>
     <string name="chips_action_cancel">বাতিল করুন</string>
     <string name="chips_permission_text">পরিচিতিগুলির প্রস্তাবনায় অনুমতি দিন</string>
+    <string name="widget_configure_save">সংরক্ষণ</string>
+    <string name="widget_no_title">(কোনো শীর্ষক নেই)</string>
 </resources>

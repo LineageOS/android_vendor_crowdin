@@ -327,4 +327,6 @@
     <string name="chips_action_copy">Копіювати</string>
     <string name="chips_action_cancel">Скасувати</string>
     <string name="chips_permission_text">Увімкнути пропозиції контактів</string>
+    <string name="widget_configure_save">Зберегти</string>
+    <string name="widget_no_title">(Без назви)</string>
 </resources>

@@ -365,4 +365,6 @@ Hægt er að koma í veg fyrir þetta í DAVx⁵ \'Manage calendar colors\' stil
     <string name="chips_action_copy">Afrita</string>
     <string name="chips_action_cancel">Hætta við</string>
     <string name="chips_permission_text">Leyfa tillögur að tengiliðum</string>
+    <string name="widget_configure_save">Vista</string>
+    <string name="widget_no_title">(Enginn titill)</string>
 </resources>

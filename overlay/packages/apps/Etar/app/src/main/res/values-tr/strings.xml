@@ -365,4 +365,6 @@
     <string name="chips_action_copy">Kopyala</string>
     <string name="chips_action_cancel">İptal</string>
     <string name="chips_permission_text">Kişi önerilerine izin ver</string>
+    <string name="widget_configure_save">Kaydet</string>
+    <string name="widget_no_title">(Başlıksız)</string>
 </resources>

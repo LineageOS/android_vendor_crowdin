@@ -352,4 +352,6 @@
     <string name="discard">Scarte</string>
     <string name="cancel">Anule</string>
     <string name="chips_action_cancel">Anule</string>
+    <string name="widget_configure_save">Salve</string>
+    <string name="widget_no_title">(Cence titul)</string>
 </resources>

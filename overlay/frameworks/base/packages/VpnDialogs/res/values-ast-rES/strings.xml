@@ -20,7 +20,7 @@
         <![CDATA[        <br />
         <br />
         <img src="vpn_icon" />
-        ]]> apaez no cimero de la pantalla al activar la VPN.
+        ]]> apaez no cimero de la escrana al activar la VPN.
     </string>
     <string name="warning" product="tv">
       «<xliff:g id="app">%s</xliff:g>» quier configurar una conexón VPN
@@ -29,7 +29,7 @@
         <br />
         <br />
         <img src="vpn_icon" />
-        ]]> apaez no cimero de la pantalla al activar la VPN.
+        ]]> apaez no cimero de la escrana al activar la VPN.
     </string>
     <string name="legacy_title">La VPN ta conectada</string>
     <string name="session">Sesión:</string>

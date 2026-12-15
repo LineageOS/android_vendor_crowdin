@@ -226,4 +226,6 @@
     <string name="chips_action_copy">Salin</string>
     <string name="chips_action_cancel">Batal</string>
     <string name="chips_permission_text">Benarkan cadangan kenalan</string>
+    <string name="widget_configure_save">Simpan</string>
+    <string name="widget_no_title">(Tiada tajuk)</string>
 </resources>

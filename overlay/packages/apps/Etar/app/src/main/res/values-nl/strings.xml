@@ -365,4 +365,6 @@
     <string name="chips_action_copy">Kopiëren</string>
     <string name="chips_action_cancel">Annuleren</string>
     <string name="chips_permission_text">Contactsuggesties toestaan</string>
+    <string name="widget_configure_save">Opslaan</string>
+    <string name="widget_no_title">(Geen titel)</string>
 </resources>

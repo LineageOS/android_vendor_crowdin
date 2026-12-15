@@ -185,6 +185,8 @@
     <string name="preferences_reminder_title">اعلان‌ها و یادآورها</string>
     <string name="preferences_hide_declined_title">پنهان کردن رویدادهای رد شده</string>
     <string name="default_start_title">نمای پیش‌فرض</string>
+    <string name="preferences_view_switch_buttons">دکمه‌های نما در نوار ابزار</string>
+    <string name="preferences_view_switch_buttons_summary">با یک ضربه بین نماهای روزانه، هفتگی و ماهانه جابه‌جا شوید (نام ماه‌ها در عنوان به‌صورت مخفف آمده است)</string>
     <string name="display_options">گزینه‌های نمایش</string>
     <string name="display_time">نمایش زمان</string>
     <string name="display_location">نمایش مکان</string>
@@ -293,6 +295,11 @@
     <string name="visibility_confidential">محرمانه</string>
     <string name="visibility_private">خصوصی</string>
     <string name="visibility_public">عمومی</string>
+    <string name="event_status_label">وضعیت</string>
+    <string name="event_status_none">بدون وضعیت</string>
+    <string name="event_status_confirmed">تایید شده</string>
+    <string name="event_status_tentative">احتمالی</string>
+    <string name="event_status_canceled">لغو شده</string>
     <string name="two_days">۲ روز</string>
     <string name="three_days">۳ روز</string>
     <string name="four_days">۴ روز</string>
@@ -308,6 +315,9 @@
     <string name="error_generating_ics">هنگام اشتراک‌گذاری رویداد مشکلی پیش آمد</string>
     <string name="cal_share_intent_title">ارسال رویداد به:</string>
     <string name="cal_export_event_title">وارد‌کردن رویداد</string>
+    <string name="cal_export_calendar_title">صادرات تقویم</string>
+    <string name="cal_export_calendar_summary">تمام رویدادهای یک تقویم را با یک فایل .ics صادر کنید</string>
+    <string name="cal_export_select_calendar_title">تقویم را برای خروجی گرفتن انتخاب کنید</string>
     <string name="cal_export_success">رویداد با موفقیت صادر شد</string>
     <string name="cal_export_error">خطا در صادر‌کردن رویداد</string>
     <string name="cal_export_succ_msg">رویداد با موفقیت صادر شد</string>
@@ -374,4 +384,25 @@
     <string name="chips_action_copy">کپی</string>
     <string name="chips_action_cancel">لغو</string>
     <string name="chips_permission_text">اجازه دادن به پیشنهادات مخاطبین</string>
+    <string name="month_widget_label">نمای ماهانه تقویم</string>
+    <string name="month_widget_description">ماه جاری را همراه با نشانگرهای رویداد نمایش می‌دهد</string>
+    <string name="week_widget_label">نمای هفتگی تقویم</string>
+    <string name="week_widget_description">هفته جاری را به همراه زمان‌ها و جزئیات رویدادها نمایش می‌دهد</string>
+    <string name="widget_configure_title">ابزارک تقویم‌ها</string>
+    <string name="widget_configure_description">تقویم‌هایی را انتخاب کنید که رویدادهایشان باید در این ابزارک نمایش داده شوند:</string>
+    <string name="widget_configure_save">ذخیره</string>
+    <string name="widget_no_title">(بدون عنوان)</string>
+    <string name="widget_event_overflow">+%d مورد دیگر</string>
+    <string name="custom_reminder_label">سفارشی…</string>
+    <string name="custom_reminder_title">تنظیم زمان یادآوری</string>
+    <string name="reminder_unit_minutes">دقیقه</string>
+    <string name="reminder_unit_hours">ساعت</string>
+    <string name="reminder_unit_days">روز</string>
+    <string name="reminder_unit_weeks">هفته</string>
+    <string name="reminder_notification">اعلان</string>
+    <string name="reminder_email">ایمیل</string>
+    <string name="reminder_alarm">هشدار</string>
+    <string name="reminder_before">%1$s پیش</string>
+    <string name="reminder_after">%1$s بعد</string>
+    <string name="reminder_email_suffix">به‌صورت ایمیل</string>
 </resources>
