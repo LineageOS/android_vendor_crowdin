@@ -203,6 +203,8 @@
     <string name="preferences_reminder_title">Obvestila in opomniki</string>
     <string name="preferences_hide_declined_title">Skrij zavrnjene dogodke</string>
     <string name="default_start_title">Privzeti pogled</string>
+    <string name="preferences_view_switch_buttons">Pokaži gumbe v orodni vrstici</string>
+    <string name="preferences_view_switch_buttons_summary">Preklopi med dnevnim, tedenskim in mesečnim pogledom v enem tapu (meseci so okrajšani v naslovu)</string>
     <string name="display_options">Možnosti prikaza</string>
     <string name="display_time">Prikaži čas</string>
     <string name="display_location">Prikaži lokacijo</string>
@@ -327,6 +329,11 @@
     <string name="visibility_confidential">Zaupno</string>
     <string name="visibility_private">Zasebno</string>
     <string name="visibility_public">Javno</string>
+    <string name="event_status_label">Stanje</string>
+    <string name="event_status_none">Brez stanja</string>
+    <string name="event_status_confirmed">Potrjeno</string>
+    <string name="event_status_tentative">Predvideno</string>
+    <string name="event_status_canceled">Preklicano</string>
     <string name="two_days">Dva dni</string>
     <string name="three_days">Trije dnevi</string>
     <string name="four_days">Štirje dnevi</string>
@@ -342,6 +349,9 @@
     <string name="error_generating_ics">Med deljenjem dogodka so se pojavile težave</string>
     <string name="cal_share_intent_title">Pošlji dogodek na:</string>
     <string name="cal_export_event_title">Izvozi dogodek</string>
+    <string name="cal_export_calendar_title">Izvozi koledar</string>
+    <string name="cal_export_calendar_summary">Izvozi vse dogodke iz koledarja v .ics datoteko</string>
+    <string name="cal_export_select_calendar_title">Izberite koledar za izvoz</string>
     <string name="cal_export_success">Dogodek uspešno izvožen</string>
     <string name="cal_export_error">Izvoz dogodka ni uspel</string>
     <string name="cal_export_succ_msg">Dogodek uspešno izvožen</string>
@@ -408,4 +418,25 @@
     <string name="chips_action_copy">Kopiraj</string>
     <string name="chips_action_cancel">Prekliči</string>
     <string name="chips_permission_text">Dovoli predlaganje stikov</string>
+    <string name="month_widget_label">Koledar mesečni pogled</string>
+    <string name="month_widget_description">Prikaže trenutni mesec s kazalniki dogodkov</string>
+    <string name="week_widget_label">Koledar tedenski pogled</string>
+    <string name="week_widget_description">Prikaže trenutni teden s časi in podrobnostmi dogodka</string>
+    <string name="widget_configure_title">Pripomoček Koledarji</string>
+    <string name="widget_configure_description">Izberite koledarje, katerih dogodki bi morali biti prikazani v tem pripomočku:</string>
+    <string name="widget_configure_save">Shrani</string>
+    <string name="widget_no_title">(Brez naslova)</string>
+    <string name="widget_event_overflow">+%d več</string>
+    <string name="custom_reminder_label">Po meri …</string>
+    <string name="custom_reminder_title">Nastavi čas opomnika</string>
+    <string name="reminder_unit_minutes">Minute</string>
+    <string name="reminder_unit_hours">Ure</string>
+    <string name="reminder_unit_days">Dnevni</string>
+    <string name="reminder_unit_weeks">Tedni</string>
+    <string name="reminder_notification">Obvestilo</string>
+    <string name="reminder_email">E-pošta</string>
+    <string name="reminder_alarm">Budilka</string>
+    <string name="reminder_before">%1$s prej</string>
+    <string name="reminder_after">%1$s kasneje</string>
+    <string name="reminder_email_suffix">kot e-pošta</string>
 </resources>

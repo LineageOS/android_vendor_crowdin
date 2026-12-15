@@ -203,6 +203,8 @@
     <string name="preferences_reminder_title">Powiadomienia i przypomnienia</string>
     <string name="preferences_hide_declined_title">Ukryj odrzucone</string>
     <string name="default_start_title">Widok domyślny</string>
+    <string name="preferences_view_switch_buttons">Pokazuj przyciski na pasku narzędzi</string>
+    <string name="preferences_view_switch_buttons_summary">Przełączanie między widokiem dziennym, tygodniowym i miesięcznym jednym dotknięciem (miesiące są skracane w tytule)</string>
     <string name="display_options">Wyświetl opcje</string>
     <string name="display_time">Wyświetl czas</string>
     <string name="display_location">Wyświetl lokalizację</string>
@@ -328,6 +330,11 @@
     <string name="visibility_confidential">Poufny</string>
     <string name="visibility_private">Prywatny</string>
     <string name="visibility_public">Jawny</string>
+    <string name="event_status_label">Stan</string>
+    <string name="event_status_none">Brak stanu</string>
+    <string name="event_status_confirmed">Potwierdzono</string>
+    <string name="event_status_tentative">Wstępny</string>
+    <string name="event_status_canceled">Anulowano</string>
     <string name="two_days">2 dni</string>
     <string name="three_days">3 dni</string>
     <string name="four_days">4 dni</string>
@@ -343,6 +350,9 @@
     <string name="error_generating_ics">Napotkano problemy podczas udostępniania wydarzenia</string>
     <string name="cal_share_intent_title">Wyślij wydarzenie do:</string>
     <string name="cal_export_event_title">Eksportuj wydarzenia</string>
+    <string name="cal_export_calendar_title">Wyeksportuj kalendarz</string>
+    <string name="cal_export_calendar_summary">Eksportuj wszystkie wydarzenia z kalendarza do pliku .ics</string>
+    <string name="cal_export_select_calendar_title">Wybierz kalendarz do wyeksportowania</string>
     <string name="cal_export_success">Wydarzenie wyeksportowano pomyślnie</string>
     <string name="cal_export_error">Nie udało się wyeksportować wydarzenia</string>
     <string name="cal_export_succ_msg">Wydarzenie wyeksportowano pomyślnie</string>
@@ -409,4 +419,25 @@
     <string name="chips_action_copy">Kopiuj</string>
     <string name="chips_action_cancel">Anuluj</string>
     <string name="chips_permission_text">Zezwól na sugerowanie kontaktów</string>
+    <string name="month_widget_label">Widok miesięczny kalendarza</string>
+    <string name="month_widget_description">Wyświetla bieżący miesiąc wraz z wydarzeniami</string>
+    <string name="week_widget_label">Widok tygodniowy kalendarza</string>
+    <string name="week_widget_description">Wyświetla bieżący tydzień wraz z czasem wydarzeń oraz szczegółowymi informacjami</string>
+    <string name="widget_configure_title">Widżety kalendarzy</string>
+    <string name="widget_configure_description">Wybierz kalendarze, których wydarzenia mają być wyświetlane w tym widżecie:</string>
+    <string name="widget_configure_save">Zapisz</string>
+    <string name="widget_no_title">(Bez tytułu)</string>
+    <string name="widget_event_overflow">+%d więcej</string>
+    <string name="custom_reminder_label">Własne…</string>
+    <string name="custom_reminder_title">Ustaw czas przypomnienia</string>
+    <string name="reminder_unit_minutes">Minuty</string>
+    <string name="reminder_unit_hours">Godziny</string>
+    <string name="reminder_unit_days">Dni</string>
+    <string name="reminder_unit_weeks">Tygodnie</string>
+    <string name="reminder_notification">Powiadomienie</string>
+    <string name="reminder_email">E-mail</string>
+    <string name="reminder_alarm">Alarm</string>
+    <string name="reminder_before">%1$s przed</string>
+    <string name="reminder_after">%1$s po</string>
+    <string name="reminder_email_suffix">jako wiadomość e-mail</string>
 </resources>

@@ -226,4 +226,6 @@
     <string name="chips_action_copy">ចម្លង</string>
     <string name="chips_action_cancel">បោះ​បង់​</string>
     <string name="chips_permission_text">អនុញ្ញាតឲ្យមានការណែនាំទំនាក់ទំនង</string>
+    <string name="widget_configure_save">រក្សាទុក</string>
+    <string name="widget_no_title">(គ្មាន​ចំណងជើង)</string>
 </resources>

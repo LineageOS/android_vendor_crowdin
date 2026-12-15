@@ -230,4 +230,6 @@
     <string name="chips_action_copy">Kopisha</string>
     <string name="chips_action_cancel">Khansela</string>
     <string name="chips_permission_text">Vumela iziphakamiso zoxhumana nabo</string>
+    <string name="widget_configure_save">Londoloza</string>
+    <string name="widget_no_title">(Asikho isihloko)</string>
 </resources>

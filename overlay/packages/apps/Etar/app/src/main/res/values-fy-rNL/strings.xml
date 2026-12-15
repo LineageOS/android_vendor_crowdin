@@ -75,4 +75,6 @@
     <string name="rsvp_declined">"Reagearre mei nee."</string>
     <string name="create_event_dialog_save">Bewarje</string>
     <string name="alert_title">Aginda-omtinkens</string>
+    <string name="widget_configure_save">Bewarje</string>
+    <string name="widget_no_title">(Gjinn titel)</string>
 </resources>

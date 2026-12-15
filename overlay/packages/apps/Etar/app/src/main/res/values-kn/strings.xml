@@ -241,4 +241,6 @@
     <string name="chips_action_copy">ನಕಲಿಸಿ</string>
     <string name="chips_action_cancel">ರದ್ದುಮಾಡು</string>
     <string name="chips_permission_text">ಸಂಪರ್ಕಗಳ ಸಲಹೆಗಳನ್ನು ಅನುಮತಿಸಿ</string>
+    <string name="widget_configure_save">ಉಳಿಸಿ</string>
+    <string name="widget_no_title">(ಯಾವುದೇ ಶೀರ್ಷಿಕೆಯಿಲ್ಲ)</string>
 </resources>

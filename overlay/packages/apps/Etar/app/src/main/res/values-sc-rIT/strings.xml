@@ -367,4 +367,6 @@
     <string name="chips_action_copy">Còpia</string>
     <string name="chips_action_cancel">Annulla</string>
     <string name="chips_permission_text">Permite cussìgios de cuntatos</string>
+    <string name="widget_configure_save">Sarva</string>
+    <string name="widget_no_title">(Chene tìtulu)</string>
 </resources>

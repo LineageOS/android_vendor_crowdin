@@ -367,4 +367,6 @@
     <string name="chips_action_copy">Kopjo</string>
     <string name="chips_action_cancel">Anullo</string>
     <string name="chips_permission_text">Lejo sugjerimet e kontakteve</string>
+    <string name="widget_configure_save">Ruaj</string>
+    <string name="widget_no_title">(Pa titull)</string>
 </resources>

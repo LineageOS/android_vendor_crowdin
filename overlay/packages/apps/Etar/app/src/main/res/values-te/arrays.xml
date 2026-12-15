@@ -17,7 +17,6 @@
     <string-array name="reminder_methods_labels">
         <item>నోటిఫికేషన్</item>
         <item>ఇమెయిల్</item>
-        <item>SMS</item>
         <item>అలారం</item>
     </string-array>
     <string-array name="availability">

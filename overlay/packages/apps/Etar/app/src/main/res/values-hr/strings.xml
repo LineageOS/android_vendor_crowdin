@@ -256,4 +256,6 @@
     <string name="chips_action_copy">Kopiraj</string>
     <string name="chips_action_cancel">Odustani</string>
     <string name="chips_permission_text">Dopusti predlaganje kontakata</string>
+    <string name="widget_configure_save">Spremi</string>
+    <string name="widget_no_title">(bez naslova)</string>
 </resources>

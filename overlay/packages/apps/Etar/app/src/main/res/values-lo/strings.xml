@@ -226,4 +226,6 @@
     <string name="chips_action_copy">ສຳເນົາ</string>
     <string name="chips_action_cancel">ຍົກເລີກ</string>
     <string name="chips_permission_text">ອະ​ນຸ​ຍາດ​ການ​ແນະ​ນຳ​ລາຍ​ຊື່</string>
+    <string name="widget_configure_save">ບັນທຶກ</string>
+    <string name="widget_no_title">(ບໍ່ມີຫົວຂໍ້)</string>
 </resources>

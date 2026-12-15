@@ -185,6 +185,8 @@
     <string name="preferences_reminder_title">ئۇقتۇرۇش ۋە ئەسكەرتىش</string>
     <string name="preferences_hide_declined_title">رەت قىلغان پائالىيەتنى يوشۇر</string>
     <string name="default_start_title">كۆڭۈلدىكى كۆرۈنۈشى</string>
+    <string name="preferences_view_switch_buttons">قورال بالداقتىكى كۆرسەت تەپچە</string>
+    <string name="preferences_view_switch_buttons_summary">بىر چېكىپلا كۈن، ھەپتە ۋە ئاي كۆرۈنۈشىگە ئالماشتۇرىدۇ (ئاي ماۋزۇ بالداقتا قىسقارتىپ كۆرسىتىلىدۇ)</string>
     <string name="display_options">كۆرسىتىش تاللانما</string>
     <string name="display_time">ۋاقىت كۆرسەت</string>
     <string name="display_location">ئورنىنى كۆرسەت</string>
@@ -293,6 +295,11 @@
     <string name="visibility_confidential">مەخپىي</string>
     <string name="visibility_private">خۇسۇسىي</string>
     <string name="visibility_public">ئاممىۋى</string>
+    <string name="event_status_label">ھالەت</string>
+    <string name="event_status_none">ھالىتى يوق</string>
+    <string name="event_status_confirmed">جەزملەنگەن</string>
+    <string name="event_status_tentative">ۋاقىتلىق</string>
+    <string name="event_status_canceled">ۋاز كەچتى</string>
     <string name="two_days">2 كۈن</string>
     <string name="three_days">3 كۈن</string>
     <string name="four_days">4 كۈن</string>
@@ -308,6 +315,9 @@
     <string name="error_generating_ics">پائالىيەتنى ھەمبەھىرلەۋاتقاندا مەسىلە كۆرۈلدى</string>
     <string name="cal_share_intent_title">پائالىيەت يوللاش ئورنى:</string>
     <string name="cal_export_event_title">پائالىيەت چىقار</string>
+    <string name="cal_export_calendar_title">يىلنامە چىقار</string>
+    <string name="cal_export_calendar_summary">يىلنامەدىكى ھەممە پائالىيەتنى بىر .ics ھۆججەتكە چىقىرىدۇ</string>
+    <string name="cal_export_select_calendar_title">چىقىرىدىغان يىلنامە تاللىنىدۇ</string>
     <string name="cal_export_success">پائالىيەت مۇۋەپپەقىيەتلىك چىقىرىلدى</string>
     <string name="cal_export_error">پائالىيەتنى چىقىرالمىدى</string>
     <string name="cal_export_succ_msg">پائالىيەت مۇۋەپپەقىيەتلىك چىقىرىلدى</string>
@@ -374,4 +384,25 @@
     <string name="chips_action_copy">كۆچۈر</string>
     <string name="chips_action_cancel">ۋاز كەچ</string>
     <string name="chips_permission_text">ئالاقەداش تەۋسىيەسىگە يول قويىدۇ</string>
+    <string name="month_widget_label">يىلنامە ئاي كۆرۈنۈش</string>
+    <string name="month_widget_description">نۆۋەتتىكى ئاينى پائالىيەت كۆرسەتكۈچى بىلەن بىللە كۆرسىتىدۇ</string>
+    <string name="week_widget_label">يىلنامە ھەپتە كۆرۈنۈش</string>
+    <string name="week_widget_description">نۆۋەتتىكى ھەپتىنى پائالىيەت ۋاقتى ۋە تەپسىلاتى بىلەن كۆرسىتىدۇ</string>
+    <string name="widget_configure_title">ئەپچە يىلنامە</string>
+    <string name="widget_configure_description">بۇ ئەپچىدە كۆرۈنىدىغان پائالىيەت بار يىلنامە تاللىنىدۇ:</string>
+    <string name="widget_configure_save">ساقلا</string>
+    <string name="widget_no_title">(ماۋزۇسىز)</string>
+    <string name="widget_event_overflow">+%d تېخىمۇ كۆپ</string>
+    <string name="custom_reminder_label">ئىختىيارىي…</string>
+    <string name="custom_reminder_title">ئەسكەرتىش ۋاقىت تەڭشىكى</string>
+    <string name="reminder_unit_minutes">مىنۇت</string>
+    <string name="reminder_unit_hours">سائەت</string>
+    <string name="reminder_unit_days">كۈن</string>
+    <string name="reminder_unit_weeks">ھەپتە</string>
+    <string name="reminder_notification">ئۇقتۇرۇش</string>
+    <string name="reminder_email">ئېلخەت</string>
+    <string name="reminder_alarm">قوڭغۇراق</string>
+    <string name="reminder_before">%1$s ئىلگىرى</string>
+    <string name="reminder_after">%1$s كېيىن</string>
+    <string name="reminder_email_suffix">ئېلخەت سۈپىتىدە</string>
 </resources>

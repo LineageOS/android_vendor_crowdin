@@ -433,4 +433,6 @@
     <string name="chips_action_copy">Copïo</string>
     <string name="chips_action_cancel">Diddymu</string>
     <string name="chips_permission_text">Caniatáu awgrymiadau cysylltiadau</string>
+    <string name="widget_configure_save">Cadw</string>
+    <string name="widget_no_title">(Dim teitl)</string>
 </resources>

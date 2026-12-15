@@ -381,4 +381,6 @@
     <string name="chips_action_copy">کۆپی</string>
     <string name="chips_action_cancel">هەڵوەشاندنەوە</string>
     <string name="chips_permission_text">ڕێگەدان بە پێشنیارەکانی پەیوەندیی</string>
+    <string name="widget_configure_save">پاشەکەوتکردن</string>
+    <string name="widget_no_title">(بێ ناونیشان)</string>
 </resources>

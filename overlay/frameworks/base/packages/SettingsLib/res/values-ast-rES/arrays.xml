@@ -245,7 +245,7 @@
     </string-array>
     <string-array name="track_frame_time_entries">
         <item>Non</item>
-        <item>En pantalla en forma de barres</item>
+        <item>En escrana en forma de barres</item>
         <item>N\'<xliff:g id="as_typed_command">adb shell dumpsys gfxinfo</xliff:g></item>
     </string-array>
     <string-array name="debug_hw_overdraw_entries">

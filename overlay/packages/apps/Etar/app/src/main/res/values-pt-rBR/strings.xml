@@ -372,4 +372,6 @@
     <string name="chips_action_copy">Copiar</string>
     <string name="chips_action_cancel">Cancelar</string>
     <string name="chips_permission_text">Permitir sugestões de contatos</string>
+    <string name="widget_configure_save">Salvar</string>
+    <string name="widget_no_title">(sem título)</string>
 </resources>

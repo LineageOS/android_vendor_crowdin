@@ -226,4 +226,6 @@
     <string name="chips_action_copy">ကူးယူရန်</string>
     <string name="chips_action_cancel">ပယ်ဖျက်ရန်</string>
     <string name="chips_permission_text">အဆက်အသွယ်အကြံပြုချက်များကို ခွင့်ပြုမည်</string>
+    <string name="widget_configure_save">သိမ်းဆည်း</string>
+    <string name="widget_no_title">(ခေါင်းစဉ်မဲ့)</string>
 </resources>

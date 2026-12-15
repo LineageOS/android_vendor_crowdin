@@ -17,7 +17,6 @@
     <string-array name="reminder_methods_labels">
         <item>Isaziso</item>
         <item>I-imeyili</item>
-        <item>SMS</item>
         <item>I-alamu</item>
     </string-array>
     <string-array name="availability">

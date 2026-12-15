@@ -17,7 +17,6 @@
     <string-array name="reminder_methods_labels">
         <item>ការ​ជូនដំណឹង</item>
         <item>អ៊ីមែល</item>
-        <item>សារ SMS</item>
         <item>រោទ៍</item>
     </string-array>
     <string-array name="availability">

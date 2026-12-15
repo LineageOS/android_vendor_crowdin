@@ -71,8 +71,6 @@
     <string name="unknown_file_desc">Nun hai nenguna aplicación que remane esti tipu de ficheru. \n</string>
     <string name="not_exist_file">Nun hai nengún ficheru</string>
     <string name="not_exist_file_desc">El ficheru nun esiste. \n</string>
-    <string name="enabling_progress_title">Espera…</string>
-    <string name="enabling_progress_content">Ta activándose\'l Bluetooth…</string>
     <string name="bt_toast_1">Va recibise\'l ficheru. Comprueba\'l progresu nel panel d\'avisos.</string>
     <string name="bt_toast_3">Paró la receición del ficheru de: <xliff:g id="sender">%1$s</xliff:g></string>
     <string name="bt_toast_4">Unviando\'l ficheru a «<xliff:g id="recipient">%1$s</xliff:g>»</string>
@@ -127,7 +125,5 @@
     <string name="bluetooth_stays_on_message">El preséu recuerda dexar el Bluetooth habilitáu nel mou avión. Inhabilítalu si nun quies que quede activáu.</string>
     <string name="bluetooth_and_wifi_stays_on_title">El Wi-Fi y el Bluetooth queden habilitaos</string>
     <string name="bluetooth_and_wifi_stays_on_message">El preséu recuerda dexar el Wi-Fi y el Bluetooth activaos nel mou avión. Inhabilítalos si nun quies que queden activaos.</string>
-    <string name="bluetooth_enabled_auto_on_title">El Bluetooth volvió habilitase</string>
-    <string name="bluetooth_enabled_auto_on_message">Pues camudar esti comportamientu cuando quieras en Configuración</string>
     <string name="bluetooth_notification_group">Cambeu d\'estáu automáticu del Bluetooth</string>
 </resources>

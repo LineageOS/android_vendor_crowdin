@@ -241,4 +241,6 @@
     <string name="chips_action_copy">Kopiatu</string>
     <string name="chips_action_cancel">Utzi</string>
     <string name="chips_permission_text">Eman kontaktuak iradokitzeko baimena</string>
+    <string name="widget_configure_save">Gorde</string>
+    <string name="widget_no_title">(Ez dauka izenik)</string>
 </resources>

@@ -203,6 +203,7 @@
     <string name="preferences_reminder_title">Уведомления и напоминания</string>
     <string name="preferences_hide_declined_title">Скрыть отклоненные</string>
     <string name="default_start_title">Вид по умолчанию</string>
+    <string name="preferences_view_switch_buttons_summary">Переключайтесь между дневным, недельным и месячным видами одним касанием (месяцы обозначены аббревиатурами).</string>
     <string name="display_options">Показать опции</string>
     <string name="display_time">Время отображения</string>
     <string name="display_location">Показать местоположение</string>
@@ -328,6 +329,8 @@
     <string name="visibility_confidential">Конфиденциальное</string>
     <string name="visibility_private">Личное</string>
     <string name="visibility_public">Публичное</string>
+    <string name="event_status_confirmed">Подтверждено</string>
+    <string name="event_status_canceled">Отменено</string>
     <string name="two_days">2 дня</string>
     <string name="three_days">3 дня</string>
     <string name="four_days">4 дня</string>
@@ -343,6 +346,9 @@
     <string name="error_generating_ics">Не удалось отправить событие</string>
     <string name="cal_share_intent_title">Отправить событие:</string>
     <string name="cal_export_event_title">Экспорт события</string>
+    <string name="cal_export_calendar_title">Экспорт календаря</string>
+    <string name="cal_export_calendar_summary">Экспорт всех событий из календаря в файл формата .ics</string>
+    <string name="cal_export_select_calendar_title">Выберите календарь для экспорта</string>
     <string name="cal_export_success">Событие успешно экспортировано</string>
     <string name="cal_export_error">Не удалось экспортировать событие</string>
     <string name="cal_export_succ_msg">Событие успешно экспортировано</string>
@@ -409,4 +415,21 @@
     <string name="chips_action_copy">Скопировать</string>
     <string name="chips_action_cancel">Отмена</string>
     <string name="chips_permission_text">Разрешить предлагать контакты</string>
+    <string name="month_widget_label">Просмотр по месяцам</string>
+    <string name="month_widget_description">Отображает текущий месяц с отметками событий</string>
+    <string name="week_widget_label">Просмотр по неделям</string>
+    <string name="week_widget_description">Отображает текущую неделю с временем проведения событий и подробной информацией о них</string>
+    <string name="widget_configure_title">Виджеты календарей</string>
+    <string name="widget_configure_description">Выберите календари, события из которых должны отображаться в этом виджете:</string>
+    <string name="widget_configure_save">Сохранить</string>
+    <string name="widget_no_title">(Нет заголовка)</string>
+    <string name="widget_event_overflow">+ еще %d</string>
+    <string name="custom_reminder_label">Пользовательский…</string>
+    <string name="custom_reminder_title">Установить время напоминания</string>
+    <string name="reminder_unit_minutes">Мин.</string>
+    <string name="reminder_unit_hours">Час.</string>
+    <string name="reminder_unit_days">Дн.</string>
+    <string name="reminder_unit_weeks">Нед.</string>
+    <string name="reminder_notification">Уведомление</string>
+    <string name="reminder_email">Email</string>
 </resources>

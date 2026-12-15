@@ -374,4 +374,6 @@
     <string name="chips_action_copy">Kopier</string>
     <string name="chips_action_cancel">Avbryt</string>
     <string name="chips_permission_text">Gje løyve til kontaktframlegg</string>
+    <string name="widget_configure_save">Lagra</string>
+    <string name="widget_no_title">(Utan tittel)</string>
 </resources>
