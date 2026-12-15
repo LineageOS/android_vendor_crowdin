@@ -185,6 +185,8 @@
     <string name="preferences_reminder_title">Notificacions i recordatoris</string>
     <string name="preferences_hide_declined_title">Amaga esdeveniments rebutjats</string>
     <string name="default_start_title">Vista per defecte</string>
+    <string name="preferences_view_switch_buttons">Botons de visualització a la barra d\'eines</string>
+    <string name="preferences_view_switch_buttons_summary">Canvia entre les vistes de dia, setmana i mes amb un sol toc (els mesos apareixen abreujats al títol)</string>
     <string name="display_options">Opcions de visualització</string>
     <string name="display_time">Mostra l\'hora</string>
     <string name="display_location">Mostra la ubicació</string>
@@ -293,6 +295,11 @@
     <string name="visibility_confidential">Confidencial</string>
     <string name="visibility_private">Privat</string>
     <string name="visibility_public">Públic</string>
+    <string name="event_status_label">Estat</string>
+    <string name="event_status_none">Sense estat</string>
+    <string name="event_status_confirmed">Confirmat</string>
+    <string name="event_status_tentative">Provisional</string>
+    <string name="event_status_canceled">Cancel·lat</string>
     <string name="two_days">2 dies</string>
     <string name="three_days">3 dies</string>
     <string name="four_days">4 dies</string>
@@ -308,6 +315,9 @@
     <string name="error_generating_ics">Han sorgit problemes en compartir l\'esdeveniment</string>
     <string name="cal_share_intent_title">Envia l\'esdeveniment a:</string>
     <string name="cal_export_event_title">Exporta l\'esdeveniment</string>
+    <string name="cal_export_calendar_title">Exporta el calendari</string>
+    <string name="cal_export_calendar_summary">Exporta tots els esdeveniments d\'un calendari a un fitxer .ics</string>
+    <string name="cal_export_select_calendar_title">Seleccioneu el calendari per exportar-lo</string>
     <string name="cal_export_success">L\'esdeveniment s\'ha exportat amb èxit</string>
     <string name="cal_export_error">No s\'ha pogut exportar l\'esdeveniment</string>
     <string name="cal_export_succ_msg">L\'esdeveniment s\'ha exportat amb èxit</string>
@@ -374,4 +384,25 @@
     <string name="chips_action_copy">Copia</string>
     <string name="chips_action_cancel">Cancel·la</string>
     <string name="chips_permission_text">Permet els suggeriments de contactes</string>
+    <string name="month_widget_label">Vista mensual del calendari</string>
+    <string name="month_widget_description">Mostra el mes actual amb indicadors d\'esdeveniments</string>
+    <string name="week_widget_label">Vista setmanal del calendari</string>
+    <string name="week_widget_description">Mostra la setmana actual amb els horaris i detalls dels esdeveniments</string>
+    <string name="widget_configure_title">Ginys de calendari</string>
+    <string name="widget_configure_description">Seleccioneu els calendaris per als quals voleu mostrar els esdeveniments en aquest giny:</string>
+    <string name="widget_configure_save">Desa</string>
+    <string name="widget_no_title">(Sense títol)</string>
+    <string name="widget_event_overflow">+%d més</string>
+    <string name="custom_reminder_label">Personalitzat...</string>
+    <string name="custom_reminder_title">Estableix l\'hora del recordatori</string>
+    <string name="reminder_unit_minutes">Minuts</string>
+    <string name="reminder_unit_hours">Hores</string>
+    <string name="reminder_unit_days">Dies</string>
+    <string name="reminder_unit_weeks">Setmanes</string>
+    <string name="reminder_notification">Notificació</string>
+    <string name="reminder_email">Correu</string>
+    <string name="reminder_alarm">Alarma</string>
+    <string name="reminder_before">%1$s abans</string>
+    <string name="reminder_after">%1$s després</string>
+    <string name="reminder_email_suffix">per correu</string>
 </resources>

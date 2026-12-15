@@ -362,4 +362,6 @@
     <string name="chips_action_copy">Kopiera</string>
     <string name="chips_action_cancel">Avbryt</string>
     <string name="chips_permission_text">Tillåt kontaktförslag</string>
+    <string name="widget_configure_save">Spara</string>
+    <string name="widget_no_title">(Ingen titel)</string>
 </resources>

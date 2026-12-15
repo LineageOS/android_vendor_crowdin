@@ -271,4 +271,6 @@
     <string name="chips_action_copy">Kopijuoti</string>
     <string name="chips_action_cancel">Atšaukti</string>
     <string name="chips_permission_text">Leisti siūlyti kontaktus</string>
+    <string name="widget_configure_save">Išsaugoti</string>
+    <string name="widget_no_title">(Nėra pavadinimo)</string>
 </resources>

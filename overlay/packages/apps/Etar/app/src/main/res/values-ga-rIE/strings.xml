@@ -213,6 +213,8 @@
     <string name="preferences_reminder_title">Fógraí \u0026 meabhrúcháin</string>
     <string name="preferences_hide_declined_title">Folaigh imeachtaí diúltaithe</string>
     <string name="default_start_title">Amharc réamhshocraithe</string>
+    <string name="preferences_view_switch_buttons">Cnaipí amhairc sa bharra uirlisí</string>
+    <string name="preferences_view_switch_buttons_summary">Athraigh idir radhairc an lae, na seachtaine agus na míosa le sconna amháin (tá na míonna giorraithe sa teideal)</string>
     <string name="display_options">Roghanna taispeána</string>
     <string name="display_time">Am taispeána</string>
     <string name="display_location">Suíomh taispeána</string>
@@ -345,6 +347,11 @@
     <string name="visibility_confidential">Faoi rún</string>
     <string name="visibility_private">Príobháideach</string>
     <string name="visibility_public">Poiblí</string>
+    <string name="event_status_label">Stádas</string>
+    <string name="event_status_none">Gan stádas</string>
+    <string name="event_status_confirmed">Deimhnithe</string>
+    <string name="event_status_tentative">Sealadach</string>
+    <string name="event_status_canceled">Cealaithe</string>
     <string name="two_days">2 lá</string>
     <string name="three_days">3 lá</string>
     <string name="four_days">4 lá</string>
@@ -360,6 +367,9 @@
     <string name="error_generating_ics">Fadhbanna a tháinig chun cinn agus imeacht á roinnt</string>
     <string name="cal_share_intent_title">Seol an t-imeacht chuig:</string>
     <string name="cal_export_event_title">Easpórtáil imeacht</string>
+    <string name="cal_export_calendar_title">Easpórtáil féilire</string>
+    <string name="cal_export_calendar_summary">Easpórtáil gach imeacht ó fhéilire go comhad .ics</string>
+    <string name="cal_export_select_calendar_title">Roghnaigh féilire le heaspórtáil</string>
     <string name="cal_export_success">Easpórtáil an imeachta go rathúil</string>
     <string name="cal_export_error">Theip ar an imeacht a easpórtáil</string>
     <string name="cal_export_succ_msg">Easpórtáil an imeachta go rathúil</string>
@@ -426,4 +436,25 @@
     <string name="chips_action_copy">Cóipeáil</string>
     <string name="chips_action_cancel">Cealaigh</string>
     <string name="chips_permission_text">Ceadaigh moltaí teagmhálaithe</string>
+    <string name="month_widget_label">Amharc Míosa ar an bhFéilire</string>
+    <string name="month_widget_description">Taispeánann sé an mhí reatha le táscairí imeachtaí</string>
+    <string name="week_widget_label">Amharc Seachtainiúil ar an bhFéilire</string>
+    <string name="week_widget_description">Taispeánann sé an tseachtain reatha, mar aon le hamanna agus sonraí na n-imeachtaí</string>
+    <string name="widget_configure_title">Féilirí Giuirléidí</string>
+    <string name="widget_configure_description">Roghnaigh na féilirí ar cheart a n-imeachtaí a thaispeáint sa ghiuirléid seo:</string>
+    <string name="widget_configure_save">Sábháil</string>
+    <string name="widget_no_title">(Gan teideal)</string>
+    <string name="widget_event_overflow">+%d eile</string>
+    <string name="custom_reminder_label">Saincheaptha…</string>
+    <string name="custom_reminder_title">Socraigh am an mheabhrúcháin</string>
+    <string name="reminder_unit_minutes">Nóiméid</string>
+    <string name="reminder_unit_hours">Uaireanta</string>
+    <string name="reminder_unit_days">Laethanta</string>
+    <string name="reminder_unit_weeks">Seachtainí</string>
+    <string name="reminder_notification">Fógra</string>
+    <string name="reminder_email">Ríomhphost</string>
+    <string name="reminder_alarm">Aláraim</string>
+    <string name="reminder_before">%1$s roimhe seo</string>
+    <string name="reminder_after">%1$s ina dhiaidh</string>
+    <string name="reminder_email_suffix">mar ríomhphost</string>
 </resources>

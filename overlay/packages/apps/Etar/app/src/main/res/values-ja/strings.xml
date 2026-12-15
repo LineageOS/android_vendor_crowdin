@@ -176,6 +176,8 @@
     <string name="preferences_reminder_title">通知とリマインダ</string>
     <string name="preferences_hide_declined_title">辞退した予定を非表示</string>
     <string name="default_start_title">デフォルトのビュー</string>
+    <string name="preferences_view_switch_buttons">ツールバーに表示切り替えボタンを表示</string>
+    <string name="preferences_view_switch_buttons_summary">1回のタップで曜日、週、月表示を切り替えます（月はタイトルで省略されます）</string>
     <string name="display_options">オプションを表示</string>
     <string name="display_time">時刻を表示</string>
     <string name="display_location">場所を表示</string>
@@ -276,6 +278,11 @@
     <string name="visibility_confidential">非公開</string>
     <string name="visibility_private">プライベート</string>
     <string name="visibility_public">公開</string>
+    <string name="event_status_label">ステータス</string>
+    <string name="event_status_none">ステータスなし</string>
+    <string name="event_status_confirmed">確認済み</string>
+    <string name="event_status_tentative">仮承諾</string>
+    <string name="event_status_canceled">キャンセル済み</string>
     <string name="two_days">2日</string>
     <string name="three_days">3日</string>
     <string name="four_days">4日</string>
@@ -291,6 +298,9 @@
     <string name="error_generating_ics">予定の共有中に問題が発生しました</string>
     <string name="cal_share_intent_title">予定の送信先:</string>
     <string name="cal_export_event_title">予定をエクスポート</string>
+    <string name="cal_export_calendar_title">カレンダーをエクスポート</string>
+    <string name="cal_export_calendar_summary">カレンダーから .ics ファイルにすべての予定をエクスポートします</string>
+    <string name="cal_export_select_calendar_title">エクスポートするカレンダーを選択</string>
     <string name="cal_export_success">予定をエクスポートしました</string>
     <string name="cal_export_error">予定のエクスポートに失敗しました</string>
     <string name="cal_export_succ_msg">予定をエクスポートしました</string>
@@ -357,4 +367,25 @@
     <string name="chips_action_copy">コピー</string>
     <string name="chips_action_cancel">キャンセル</string>
     <string name="chips_permission_text">連絡先の提案を許可</string>
+    <string name="month_widget_label">カレンダーの月表示</string>
+    <string name="month_widget_description">予定表示で現在の月を表示します</string>
+    <string name="week_widget_label">カレンダーの週表示</string>
+    <string name="week_widget_description">今週の予定時間と詳細を表示します</string>
+    <string name="widget_configure_title">ウィジェットカレンダー</string>
+    <string name="widget_configure_description">このウィジェットに予定を表示するカレンダーを選択：</string>
+    <string name="widget_configure_save">保存</string>
+    <string name="widget_no_title">（タイトルなし）</string>
+    <string name="widget_event_overflow">ほか%d件</string>
+    <string name="custom_reminder_label">カスタム…</string>
+    <string name="custom_reminder_title">リマインダー時刻を設定</string>
+    <string name="reminder_unit_minutes">分</string>
+    <string name="reminder_unit_hours">時間</string>
+    <string name="reminder_unit_days">日</string>
+    <string name="reminder_unit_weeks">週</string>
+    <string name="reminder_notification">通知</string>
+    <string name="reminder_email">メール</string>
+    <string name="reminder_alarm">アラーム</string>
+    <string name="reminder_before">%1$s 前</string>
+    <string name="reminder_after">%1$s 後</string>
+    <string name="reminder_email_suffix">にメール</string>
 </resources>

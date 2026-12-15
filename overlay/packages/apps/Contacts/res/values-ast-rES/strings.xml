@@ -81,7 +81,7 @@
     <string name="groupCreateFailedToast">Nun se pue crear la etiqueta</string>
     <string name="groupUpdatedToast">Anovóse la etiqueta</string>
     <string name="groupMembersRemovedToast">Quitóse de la etiqueta</string>
-    <string name="quickcontact_transparent_view_description">Calca pa volver a la pantalla anterior</string>
+    <string name="quickcontact_transparent_view_description">Calca pa volver a la escrana anterior</string>
     <string name="missing_app">Nun s\'atopó nenguna aplicación pa remanar esta aición.</string>
     <string name="title_share_via"> {count, plural,
         one {}=1    {Compartir el contautu per}

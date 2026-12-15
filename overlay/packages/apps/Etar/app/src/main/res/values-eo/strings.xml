@@ -72,4 +72,5 @@
     </plurals>
     <string name="cancel">Nuligi</string>
     <string name="chips_action_cancel">Nuligi</string>
+    <string name="widget_configure_save">Konservi</string>
 </resources>

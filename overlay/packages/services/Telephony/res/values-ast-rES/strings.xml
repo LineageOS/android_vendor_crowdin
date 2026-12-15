@@ -70,6 +70,7 @@
     <string name="phone_accounts_configure_account_settings">Configurar les opciones de la cuenta</string>
     <string name="phone_accounts_all_calling_accounts">Toles cuentes pa llamaes</string>
     <string name="phone_accounts_all_calling_accounts_summary">Seleiciona qué cuentes puen facer llamaes</string>
+    <string name="voip_call_log_integration_label">Aplicaciones de terceros</string>
     <string name="wifi_calling">Llamaes per Wi-Fi</string>
     <string name="connection_service_default_label">Serviciu de conexón integráu</string>
     <string name="voicemail">Buzón de voz</string>
@@ -102,7 +103,6 @@
     <string name="enable_cdma_cw">Activar</string>
     <string name="disable_cdma_cw">Encaboxar</string>
     <string name="phone_account_settings_user_restriction">Namás l\'alministrador o l\'usuariu llaboral puen camudar la configuración de la cuenta del teléfonu</string>
-    <string name="phone_account_no_config_mobile_networks">El propietariu del preséu restrinxó la capacidá de camudar la configuración de la rede móvil</string>
     <string name="call_settings_with_label">Configuración (<xliff:g id="subscriptionlabel" example="Mock Carrier">%s</xliff:g>)</string>
     <string name="reading_settings">Lleendo la configuración\u2026</string>
     <string name="updating_settings">Anovando la configuración\u2026</string>
@@ -233,6 +233,7 @@
     <string name="oldPin2Label">PIN2 antiguu</string>
     <string name="newPin2Label">PIN2 nuevu</string>
     <string name="pin2_changed">Anovóse\'l PIN2</string>
+    <string name="pin2_blocked">El PIN2 ta bloquiáu. Introduz el PUK2 pa desbloquiar.</string>
     <string name="puk2_locked">Bloquióse\'l PUK2. Ponte en contautu col fornidor de servicios pa desbloquialu.</string>
     <string name="doneButton">Fecho</string>
     <string name="card_title_on_hold">N\'espera</string>
@@ -243,9 +244,7 @@
     <string name="incall_error_power_off_thermal" product="default"><b>El teléfonu ta mui caliente</b>\n\nNun se pue completar esta llamada. Volvi tentalo cuando esfreza.\n\nPues facer llamaes d\'emerxencia igualmente.</string>
     <string name="incall_error_ecm_emergency_only">Pa facer una llamada que nun ye d\'emerxencia, desactiva\'l mou de retornu de llamaes d\'emerxencia</string>
     <string name="incall_error_out_of_service">La rede móvil nun ta disponible.</string>
-    <string name="incall_error_out_of_service_2g">La rede móvil nun ta disponible.\n\nConéctate a una rede ensin filo pa facer una llamada.\n\nEl 2G ta desactiváu nesti preséu, lo que pue afeutar a la conectividá. Ve a Configuración y activa la opción «Permitir el 2G» pa siguir.</string>
     <string name="incall_error_out_of_service_wfc">La rede móvil nun ta disponible. Pa facer una llamada, conéctate a una rede ensin fillo.</string>
-    <string name="incall_error_out_of_service_wfc_2g_user">La rede móvil nun ta disponible.\n\nConéctate a una rede ensin filo pa facer una llamada.\n\nEl 2G ta desactiváu nesti preséu, lo que pue afeutar a la conectividá. Ve a Configuración y activa la opción «Permitir el 2G» pa siguir.</string>
     <string name="incall_error_no_phone_number_supplied">Pa facer una llamada, introduz un númberu válidu.</string>
     <string name="incall_error_call_failed">La llamada falló.</string>
     <string name="incall_error_supp_service_unknown">El serviciu nun ye compatible</string>
@@ -259,8 +258,6 @@
     <string name="incall_error_supp_service_hold">Nun se puen poner les llamaes n\'espera.</string>
     <string name="incall_error_wfc_only_no_wireless_network">Pa facer una llamada, conectate a una rede ensin fillo.</string>
     <string name="incall_error_promote_wfc">Pa facer llamaes, activa les llamaes per Wi-Fi</string>
-    <string name="incall_error_satellite_enabled">Pa facer una llamada, fina la conexón per satélite primero</string>
-    <string name="incall_error_carrier_roaming_satellite_mode">Pues unviar y recibir mensaxes ensin una rede móvil o Wi-Fi.</string>
     <string name="emergency_information_hint">Información d\'emerxencia</string>
     <string name="emergency_information_confirm_hint">Volvi tocar pa ver la información</string>
     <string name="emergency_enable_radio_dialog_title">Llamada d\'emerxencia</string>
@@ -397,15 +394,14 @@
     <string name="supp_service_over_ut_precautions_roaming">Pa usar «<xliff:g id="supp service">%s</xliff:g>», asegúrate de que los datos móviles y el roaming de datos tán activaos. Pues camudar estes opciones na configuración de rede móvil.</string>
     <string name="radio_info_data_connection_enable">Activar la conexón de datos</string>
     <string name="radio_info_data_connection_disable">Desactivar la conexón de datos</string>
+    <string name="radio_info_nr_label">NR (5G)</string>
+    <string name="radio_info_lte_label">LTE (4G)</string>
+    <string name="radio_info_wcdma_label">UMTS (3G)</string>
+    <string name="radio_info_gsm_label">GSM (2G)</string>
     <string name="cbrs_data_switch_string">Datos CBRS</string>
     <string name="dsds_dialog_message">Tienes de reaniciar el preséu pa camudar esta opción.</string>
     <string name="removable_esim_string">Predeterminar la eSIM estrayible</string>
     <string name="simulate_out_of_service_string">Simular que nun heba serviciu (namás compilación de depuración)</string>
-    <string name="enforce_satellite_channel_string">Forciar la canal LTE del satélite de campu (namás pa la compilación de depuración)</string>
-    <string name="mock_carrier_roaming_satellite_string">Simular el mou satélite de la operadora (namás pa la compilación de depuración)</string>
-    <string name="esos_satellite_string">Probar el mou eSOS real per satélite (namás pa la compilación de depuración)</string>
-    <string name="satellite_enable_non_emergency_mode_string">Probar el mou non eSOS real per satélite (namás pa la compilación de depuración)</string>
-    <string name="demo_esos_satellite_string">Probar el mou de demostración eSOS per satélite (namás pa la compilación de depuración)</string>
     <string name="radio_info_ims_reg_status">Rexistru d\'IMS: <xliff:g id="status" example="registered">%1$s</xliff:g>\u000AVoz per LTE: <xliff:g id="availability" example="available">%2$s</xliff:g>\u000AVoz per Wi-Fi: <xliff:g id="availability" example="available">%3$s</xliff:g>\u000AVideollamaes: <xliff:g id="availability" example="available">%4$s</xliff:g>\u000AInterfaz UT: <xliff:g id="availability" example="available">%5$s</xliff:g></string>
     <string name="radioInfo_service_emergency">Namás llamaes d\'emerxencia</string>
     <string name="radioInfo_roaming_in">Roaming</string>

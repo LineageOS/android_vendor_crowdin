@@ -17,7 +17,6 @@
     <string-array name="reminder_methods_labels">
         <item>通知</item>
         <item>メール</item>
-        <item>SMS</item>
         <item>アラーム</item>
     </string-array>
     <string-array name="availability">

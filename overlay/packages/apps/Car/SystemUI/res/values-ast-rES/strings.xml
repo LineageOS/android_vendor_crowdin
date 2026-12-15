@@ -31,7 +31,7 @@
     <string name="privacy_chip_apps_recently_used_sensor_suffix">«<xliff:g id="app" example="Assistant">%1$s</xliff:g>» y «<xliff:g id="additional_app_count" example="2">%2$d</xliff:g>» aplicaciones más usaron el sensor «<xliff:g id="sensor" example="microphone">%3$s</xliff:g>» apocayá</string>
     <string name="sensor_privacy_start_use_camera_dialog_title">¿Quies activar la cámara del vehículu?</string>
     <string name="sensor_privacy_start_use_camera_dialog_content">Pa siguir, activa la cámara del sistema d\'información y entretenimientu. Esta aición va activar la cámara pa toles aplicaciones que tengan permisu.</string>
-    <string name="system_bar_home_label">Pantalla d\'aniciu</string>
+    <string name="system_bar_home_label">Escrana d\'aniciu</string>
     <string name="system_bar_phone_label">Teléfonu</string>
     <string name="system_bar_applications_label">Aplicaciones</string>
     <string name="system_bar_climate_control_label">Control de la climatización</string>
@@ -45,31 +45,27 @@
     <string name="system_bar_user_name_text">Nome d\'usuariu</string>
     <string name="hvac_decrease_button_label">Baxar la temperatura</string>
     <string name="hvac_increase_button_label">Xubir la temperatura</string>
-    <string name="status_icon_display_status">Configuración de la pantalla</string>
-    <string name="status_icon_debug_status">Configuración de depuración</string>
+    <string name="status_icon_display_status">Configuración de la escrana</string>
     <string name="activity_blocked_text">Nun pues usar esta función mentanto conduces</string>
     <string name="exit_button_close_application">Zarrar l\'aplicación</string>
     <string name="exit_button_go_back">Atrás</string>
-    <string name="qc_footer_debug_settings">Opciones pa desendolcadores</string>
-    <string name="display_input_lock_text">La pantalla ta bloquiada</string>
-    <string name="display_input_lock_started_text">Bloquióse la pantalla</string>
-    <string name="display_input_lock_stopped_text">La pantalla yá ta desbloquiada</string>
+    <string name="display_input_lock_text">La escrana ta bloquiada</string>
+    <string name="display_input_lock_started_text">Bloquióse la escrana</string>
+    <string name="display_input_lock_stopped_text">La escrana yá ta desbloquiada</string>
     <string name="user_logout_title">¿De xuru que quies zarrar la sesión?</string>
     <string name="user_logout_message">Esta aición va zarrar toles aplicaciones abiertes</string>
     <string name="user_logout">Zarrar la sesión</string>
     <string name="user_switching_message">Cambiando de perfil\u2026</string>
     <string name="user_adding_message">Creando\'l perfil\u2026</string>
     <string name="max_user_limit_reached_message">Pues crear hasta <xliff:g id="user_limit" example="10">%d</xliff:g> perfiles</string>
-    <string name="already_logged_in_message">Pa siguir, «<xliff:g id="user_name" example="Peter">%1$s</xliff:g>» habría zarrar la sesión de la pantalla del <xliff:g id="seat_location" example="Driver">%2$s</xliff:g></string>
+    <string name="already_logged_in_message">Pa siguir, «<xliff:g id="user_name" example="Peter">%1$s</xliff:g>» habría zarrar la sesión de la escrana del <xliff:g id="seat_location" example="Driver">%2$s</xliff:g></string>
     <string name="header_bar_text_in_logged_out_state">Seleiciona un perfil pa comenzar</string>
     <string name="logged_in_text">Anicióse la sesión</string>
-    <string name="prefix_logged_in_info_for_other_seat">Anicióse la sesión na pantalla del <xliff:g id="seat_location" example="Driver">%s</xliff:g></string>
+    <string name="prefix_logged_in_info_for_other_seat">Anicióse la sesión na escrana del <xliff:g id="seat_location" example="Driver">%s</xliff:g></string>
     <string name="create_user_failed_message">Nun se pue crear el perfil. Volvi tentalo dempués.</string>
     <string name="guest_creation_failed_message">Nun se pue aniciar el perfil Convidáu. Volvi tentalo dempués.</string>
     <string name="stopping_user_text">Zarrando la sesión…</string>
     <string name="wait_for_until_stopped_message">Ta zarrándose la sesión de «<xliff:g id="user_name" example="Peter">%s</xliff:g>». Volvi tentalo dempués.</string>
-    <string name="unavailable_secure_user_text">L\'usuariu nun ta disponible</string>
-    <string name="unavailable_secure_user_message">Nun ye posible aniciar el mou d\'usuariu seguru na pantalla\'l pasaxeru</string>
     <string name="seat_driver">asientu del conductor</string>
     <string name="seat_front">asientu frontal</string>
     <string name="seat_rear">asientu traseru</string>
@@ -81,5 +77,5 @@
     <string name="car_keyguard_enter_your_password">Introduz la contraseña</string>
     <string name="backspace_key">Tecla de retrocesu</string>
     <string name="enter_key">Tecla d\'intro</string>
-    <string name="fullscreen">Pantalla completa</string>
+    <string name="fullscreen">Escrana completa</string>
 </resources>

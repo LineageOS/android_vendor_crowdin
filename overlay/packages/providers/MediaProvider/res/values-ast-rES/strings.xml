@@ -90,7 +90,7 @@
     <string name="picker_category_camera">Cámara</string>
     <string name="picker_category_downloads">Descargues</string>
     <string name="picker_category_favorites">Favoritos</string>
-    <string name="picker_category_screenshots">Captures de pantalla</string>
+    <string name="picker_category_screenshots">Captures d\'escrana</string>
     <string name="picker_motion_photo_text">Semeya con movimientu</string>
     <string name="picker_item_content_desc"><xliff:g id="item_name" example="Photo">%1$s</xliff:g>, del <xliff:g id="time" example="Jul 7, 2020, 12:00:00 AM">%2$s</xliff:g></string>
     <string name="picker_video_item_content_desc">Videu grabáu\'l <xliff:g id="time" example="Jul 7, 2020, 12:00:00 AM">%1$s</xliff:g> y dura <xliff:g id="duration" example="00:03">%2$s</xliff:g></string>
@@ -259,15 +259,13 @@
     <string name="transcode_cancel">Encaboxar</string>
     <string name="transcode_wait">Esperar</string>
     <string name="safety_protection_icon_label">Proteición de seguranza</string>
-    <string name="transcode_alert_channel">Avisos de la trescodificación</string>
-    <string name="transcode_progress_channel">Progresu de la trescodificación</string>
     <string name="dialog_error_message">Volvi tentalo dempués. Les semeyes van tar disponibles namás que se solucione\'l problema.</string>
     <string name="dialog_error_title">Nun se puen cargar dalgunes semeyes</string>
     <string name="dialog_button_text">Entendílo</string>
     <string name="permlab_accessMediaOwnerPackageName">accesu a los nomes de los propietarios de los paquetes multimedia</string>
     <string name="permdesc_accessMediaOwnerPackageName">Permite que l\'aplicación acceda a los nomes de los propietarios de los paquetes de tolos ficheros multimedia accesibles.</string>
     <string name="camera_album_display_name" translation_description="Display name for the album containing all the media captured by camera. [CHAR_LIMIT=50]">Cámara</string>
-    <string name="screenshots_album_display_name" translation_description="Display name for the album containing all the screenshots. [CHAR_LIMIT=50]">Captures de pantalla</string>
+    <string name="screenshots_album_display_name" translation_description="Display name for the album containing all the screenshots. [CHAR_LIMIT=50]">Captures d\'escrana</string>
     <string name="downloads_album_display_name" translation_description="Display name for the album containing all the downloaded media on the device. [CHAR_LIMIT=50]">Descargues</string>
     <string name="favorites_album_display_name" translation_description="Display name for the album containing all the media marked as favorite. [CHAR_LIMIT=50]">Favoritos</string>
     <string name="videos_album_display_name" translation_description="Display name for the album containing videos. [CHAR_LIMIT=50]">Vídeos</string>

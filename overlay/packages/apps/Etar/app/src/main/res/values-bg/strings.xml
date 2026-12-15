@@ -367,4 +367,6 @@
     <string name="chips_action_copy">Копиране</string>
     <string name="chips_action_cancel">Отказ</string>
     <string name="chips_permission_text">Разрешаване на предложенията за контакти</string>
+    <string name="widget_configure_save">Запазване</string>
+    <string name="widget_no_title">(Без заглавие)</string>
 </resources>

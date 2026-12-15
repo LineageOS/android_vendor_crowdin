@@ -241,4 +241,6 @@
     <string name="chips_action_copy">कपी गर्नुहोस्</string>
     <string name="chips_action_cancel">रद्द गर्नुहोस्</string>
     <string name="chips_permission_text">सम्पर्क सुझावहरूलाई अनुमति दिनुहोस्</string>
+    <string name="widget_configure_save">बचत गर्नुहोस्</string>
+    <string name="widget_no_title">(शीर्षक छैन)</string>
 </resources>

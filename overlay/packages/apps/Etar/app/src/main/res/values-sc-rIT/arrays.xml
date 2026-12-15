@@ -17,7 +17,6 @@
     <string-array name="reminder_methods_labels">
         <item>Notìfica</item>
         <item>Posta eletrònica</item>
-        <item>SMS</item>
         <item>Isvèllia</item>
     </string-array>
     <string-array name="availability">

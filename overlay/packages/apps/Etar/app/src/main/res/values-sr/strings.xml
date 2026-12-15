@@ -256,4 +256,6 @@
     <string name="chips_action_copy">Копирај</string>
     <string name="chips_action_cancel">Откажи</string>
     <string name="chips_permission_text">Дозволите предлоге за контакте</string>
+    <string name="widget_configure_save">Сачувај</string>
+    <string name="widget_no_title">(Без наслова)</string>
 </resources>

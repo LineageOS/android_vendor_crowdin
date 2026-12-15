@@ -222,4 +222,5 @@
     <string name="discard">Escartar</string>
     <string name="cancel">Encaboxar</string>
     <string name="chips_action_cancel">Encaboxar</string>
+    <string name="widget_no_title">(Ensin títulu)</string>
 </resources>

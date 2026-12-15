@@ -39,4 +39,5 @@
         <item>VPN</item>
     </string-array>
     <string name="network_switch_type_name_unknown">un tipu de rede desconocíu</string>
+    <string name="choose_device_summary">«<xliff:g id="app_name" example="Google Home">%1$s</xliff:g>» quier conectase a un preséu de la rede llocal</string>
 </resources>

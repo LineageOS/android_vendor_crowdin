@@ -241,4 +241,6 @@
     <string name="chips_action_copy">Хуулах</string>
     <string name="chips_action_cancel">Цуцлах</string>
     <string name="chips_permission_text">Харилцагчийн жагсаалт санал болгохыг зөвшөөрөх</string>
+    <string name="widget_configure_save">Хадгалах</string>
+    <string name="widget_no_title">(Гарчиггүй)</string>
 </resources>

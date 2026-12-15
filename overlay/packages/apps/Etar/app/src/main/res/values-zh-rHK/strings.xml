@@ -321,4 +321,6 @@
     <string name="chips_action_copy">複製</string>
     <string name="chips_action_cancel">取消</string>
     <string name="chips_permission_text">允許聯絡人建議</string>
+    <string name="widget_configure_save">儲存</string>
+    <string name="widget_no_title">（無標題）</string>
 </resources>

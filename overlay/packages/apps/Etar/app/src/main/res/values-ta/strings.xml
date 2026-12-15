@@ -367,4 +367,6 @@
     <string name="chips_action_copy">நகலெடுக்க</string>
     <string name="chips_action_cancel">விலக்குக</string>
     <string name="chips_permission_text">தொடர்புகளின் பரிந்துரைகளை ஒப்புக்கொள்க</string>
+    <string name="widget_configure_save">சேமிக்க</string>
+    <string name="widget_no_title">(தலைப்பு இல்லை)</string>
 </resources>

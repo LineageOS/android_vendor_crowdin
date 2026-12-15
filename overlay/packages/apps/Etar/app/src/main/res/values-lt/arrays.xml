@@ -17,7 +17,6 @@
     <string-array name="reminder_methods_labels">
         <item>Pranešimas</item>
         <item>El. paštas</item>
-        <item>SMS</item>
         <item>Signalas</item>
     </string-array>
     <string-array name="availability">

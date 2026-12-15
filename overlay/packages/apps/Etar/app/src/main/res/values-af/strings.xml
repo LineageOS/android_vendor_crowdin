@@ -241,4 +241,6 @@
     <string name="chips_action_copy">Kopieer</string>
     <string name="chips_action_cancel">Kanselleer</string>
     <string name="chips_permission_text">Laat kontakvoorstelle toe</string>
+    <string name="widget_configure_save">Stoor</string>
+    <string name="widget_no_title">(Titelloos)</string>
 </resources>

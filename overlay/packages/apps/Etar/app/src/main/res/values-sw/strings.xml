@@ -241,4 +241,6 @@
     <string name="chips_action_copy">Nakili</string>
     <string name="chips_action_cancel">Ghairi</string>
     <string name="chips_permission_text">Ruhusu mapendekezo ya anwani</string>
+    <string name="widget_configure_save">Hifadhi</string>
+    <string name="widget_no_title">(Hakuna kichwa)</string>
 </resources>

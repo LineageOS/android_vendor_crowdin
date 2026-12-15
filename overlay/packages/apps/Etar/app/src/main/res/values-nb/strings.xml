@@ -241,4 +241,6 @@
     <string name="chips_action_copy">Kopiér</string>
     <string name="chips_action_cancel">Avbryt</string>
     <string name="chips_permission_text">Tillat forslag til kontakter</string>
+    <string name="widget_configure_save">Lagre</string>
+    <string name="widget_no_title">(Ingen tittel)</string>
 </resources>

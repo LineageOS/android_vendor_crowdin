@@ -362,4 +362,6 @@
     <string name="offline_account_name">Mìosachan far loidhne</string>
     <string name="cancel">Sguir dheth</string>
     <string name="chips_action_cancel">Sguir dheth</string>
+    <string name="widget_configure_save">Sàbhail</string>
+    <string name="widget_no_title">(Gun tiotal)</string>
 </resources>

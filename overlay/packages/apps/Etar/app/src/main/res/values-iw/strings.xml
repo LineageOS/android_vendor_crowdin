@@ -392,4 +392,6 @@
     <string name="chips_action_copy">העתקה</string>
     <string name="chips_action_cancel">ביטול</string>
     <string name="chips_permission_text">אישור הצעות לאנשי קשר</string>
+    <string name="widget_configure_save">שמור</string>
+    <string name="widget_no_title">(אין כותרת)</string>
 </resources>
