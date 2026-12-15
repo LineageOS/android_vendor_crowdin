@@ -44,6 +44,7 @@
     <string name="expand_handle">Elementu pa espander</string>
     <string name="collapse_handle">Elementu pa contrayer</string>
     <string name="print_button">Imprentar</string>
+    <string name="setup_button">Configurar</string>
     <string name="savetopdf_button">Guardar en PDF</string>
     <string name="print_options_expanded">Espandiéronse les opciones d\'imprentación</string>
     <string name="print_options_collapsed">Contrayéronse les opciones d\'imprentación</string>

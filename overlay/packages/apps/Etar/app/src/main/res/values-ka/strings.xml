@@ -365,4 +365,6 @@
     <string name="chips_action_copy">კოპირება</string>
     <string name="chips_action_cancel">გაუქმება</string>
     <string name="chips_permission_text">კონტაქტების შეთავაზების დაშვება</string>
+    <string name="widget_configure_save">შენახვა</string>
+    <string name="widget_no_title">(სათაურის გარეშე)</string>
 </resources>

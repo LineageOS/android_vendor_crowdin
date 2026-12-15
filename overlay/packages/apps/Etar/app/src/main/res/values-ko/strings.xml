@@ -348,4 +348,6 @@
     <string name="chips_action_copy">복사</string>
     <string name="chips_action_cancel">취소</string>
     <string name="chips_permission_text">주소록 제안 허용</string>
+    <string name="widget_configure_save">저장</string>
+    <string name="widget_no_title">(제목 없음)</string>
 </resources>

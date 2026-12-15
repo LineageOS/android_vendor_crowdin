@@ -17,7 +17,7 @@
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="safetyCenterResourcesAppLabel">Recursos del centru de seguranza</string>
     <string name="lock_screen_sources_title" description="The title of the group of safety settings relating to screen lock and biometrics">Bloquéu del preséu</string>
-    <string name="lock_screen_title" description="The default title of the setting for managing the screen lock on the device">Bloquéu de pantalla</string>
+    <string name="lock_screen_title" description="The default title of the setting for managing the screen lock on the device">Bloquéu d\'escrana</string>
     <string name="biometrics_title" description="The default title of the setting for managing biometric options on the device">Biometría</string>
     <string name="privacy_sources_title" description="The title of the group of safety settings relating to privacy">Privacidá</string>
     <string name="permission_usage_title" description="Permission usage title">Panel de privacidá</string>

@@ -17,7 +17,6 @@
     <string-array name="reminder_methods_labels">
         <item>إشعار</item>
         <item>بريد إلكتروني</item>
-        <item>‏رسائل SMS</item>
         <item>المنبه</item>
     </string-array>
     <string-array name="availability">

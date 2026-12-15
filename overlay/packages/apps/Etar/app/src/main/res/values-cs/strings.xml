@@ -399,4 +399,6 @@
     <string name="chips_action_copy">Kopírovat</string>
     <string name="chips_action_cancel">Zrušit</string>
     <string name="chips_permission_text">Povolit návrhy kontaktů</string>
+    <string name="widget_configure_save">Uložit</string>
+    <string name="widget_no_title">(bez názvu)</string>
 </resources>

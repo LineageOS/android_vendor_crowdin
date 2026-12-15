@@ -17,7 +17,6 @@
     <string-array name="reminder_methods_labels">
         <item>Teatis</item>
         <item>E-post</item>
-        <item>SMS</item>
         <item>Alarm</item>
     </string-array>
     <string-array name="availability">

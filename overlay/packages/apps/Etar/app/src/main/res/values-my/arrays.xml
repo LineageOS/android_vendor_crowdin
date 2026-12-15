@@ -17,7 +17,6 @@
     <string-array name="reminder_methods_labels">
         <item>အကြောင်းကြားချက်</item>
         <item>အီးမေးလ်</item>
-        <item>SMS</item>
         <item>နှိုးစက်</item>
     </string-array>
     <string-array name="availability">

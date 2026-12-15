@@ -17,7 +17,6 @@
     <string-array name="reminder_methods_labels">
         <item>അറിയിപ്പ്</item>
         <item>ഇമെയിൽ</item>
-        <item>SMS</item>
         <item>അലാറം</item>
     </string-array>
     <string-array name="availability">

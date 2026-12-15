@@ -298,4 +298,6 @@
     <string name="chips_action_copy">Kopeeri</string>
     <string name="chips_action_cancel">Tühista</string>
     <string name="chips_permission_text">Luba kontaktide soovitused</string>
+    <string name="widget_configure_save">Salvesta</string>
+    <string name="widget_no_title">(Pealkiri puudub)</string>
 </resources>

@@ -241,4 +241,6 @@
     <string name="chips_action_copy">Kopyahin</string>
     <string name="chips_action_cancel">Kanselahin</string>
     <string name="chips_permission_text">Payagan ang mga suhestyon sa mga contact</string>
+    <string name="widget_configure_save">I-save</string>
+    <string name="widget_no_title">(Walang pamagat)</string>
 </resources>

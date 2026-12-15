@@ -176,6 +176,8 @@
     <string name="preferences_reminder_title">Thông báo và lời nhắc</string>
     <string name="preferences_hide_declined_title">Ẩn sự kiện bị từ chối</string>
     <string name="default_start_title">Chế độ xem mặc định</string>
+    <string name="preferences_view_switch_buttons">Hiển thị các nút trên thanh công cụ</string>
+    <string name="preferences_view_switch_buttons_summary">Chuyển đổi giữa các chế độ xem theo ngày, tuần và tháng chỉ với một lần chạm (tên các tháng được viết tắt trên tiêu đề)</string>
     <string name="display_options">Tùy chọn hiển thị</string>
     <string name="display_time">Hiển thị thời gian</string>
     <string name="display_location">Hiển thị vị trí</string>
@@ -276,6 +278,11 @@
     <string name="visibility_confidential">Bảo mật</string>
     <string name="visibility_private">Riêng tư</string>
     <string name="visibility_public">Công khai</string>
+    <string name="event_status_label">Trạng thái</string>
+    <string name="event_status_none">Không có trạng thái</string>
+    <string name="event_status_confirmed">Đã xác nhận</string>
+    <string name="event_status_tentative">Dự kiến</string>
+    <string name="event_status_canceled">Đã hủy</string>
     <string name="two_days">2 ngày</string>
     <string name="three_days">3 ngày</string>
     <string name="four_days">4 ngày</string>
@@ -291,6 +298,9 @@
     <string name="error_generating_ics">Đã xảy ra lỗi khi chia sẻ sự kiện</string>
     <string name="cal_share_intent_title">Gửi sự kiện đến:</string>
     <string name="cal_export_event_title">Xuất sự kiện</string>
+    <string name="cal_export_calendar_title">Xuất lịch</string>
+    <string name="cal_export_calendar_summary">Xuất tất cả sự kiện từ một lịch sang tệp .ics</string>
+    <string name="cal_export_select_calendar_title">Chọn lịch để xuất</string>
     <string name="cal_export_success">Xuất sự kiện thành công</string>
     <string name="cal_export_error">Xuất sự kiện thất bại</string>
     <string name="cal_export_succ_msg">Xuất sự kiện thành công</string>
@@ -357,4 +367,25 @@
     <string name="chips_action_copy">Sao chép</string>
     <string name="chips_action_cancel">Hủy</string>
     <string name="chips_permission_text">Cho phép đề xuất liên hệ</string>
+    <string name="month_widget_label">Xem lịch theo tháng</string>
+    <string name="month_widget_description">Hiển thị tháng hiện tại cùng các chỉ báo sự kiện</string>
+    <string name="week_widget_label">Xem lịch theo tuần</string>
+    <string name="week_widget_description">Hiển thị tuần hiện tại với thời gian và chi tiết sự kiện</string>
+    <string name="widget_configure_title">Tiện ích lịch</string>
+    <string name="widget_configure_description">Chọn các lịch mà bạn muốn hiển thị sự kiện trong tiện ích này:</string>
+    <string name="widget_configure_save">Lưu</string>
+    <string name="widget_no_title">(Không có tiêu đề)</string>
+    <string name="widget_event_overflow">+%d mục nữa</string>
+    <string name="custom_reminder_label">Tùy chỉnh…</string>
+    <string name="custom_reminder_title">Đặt thời gian nhắc nhở</string>
+    <string name="reminder_unit_minutes">Phút</string>
+    <string name="reminder_unit_hours">Giờ</string>
+    <string name="reminder_unit_days">Ngày</string>
+    <string name="reminder_unit_weeks">Tuần</string>
+    <string name="reminder_notification">Thông báo</string>
+    <string name="reminder_email">Email</string>
+    <string name="reminder_alarm">Báo thức</string>
+    <string name="reminder_before">%1$s trước</string>
+    <string name="reminder_after">%1$s sau</string>
+    <string name="reminder_email_suffix">qua email</string>
 </resources>

@@ -17,7 +17,6 @@
     <string-array name="reminder_methods_labels">
         <item>Notification</item>
         <item>Courriel</item>
-        <item>SMS</item>
         <item>Alarme</item>
     </string-array>
     <string-array name="availability">

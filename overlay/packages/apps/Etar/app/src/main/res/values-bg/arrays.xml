@@ -17,7 +17,6 @@
     <string-array name="reminder_methods_labels">
         <item>Известие</item>
         <item>Имейл</item>
-        <item>SMS</item>
         <item>Будилник</item>
     </string-array>
     <string-array name="availability">

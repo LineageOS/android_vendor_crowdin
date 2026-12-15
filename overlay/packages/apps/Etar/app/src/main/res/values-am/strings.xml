@@ -241,4 +241,6 @@
     <string name="chips_action_copy">ቅዳ</string>
     <string name="chips_action_cancel">ይቅር</string>
     <string name="chips_permission_text">የእውቂያዎች አስተያየት ጥቆማዎችን ፍቀድ</string>
+    <string name="widget_configure_save">አስቀምጥ</string>
+    <string name="widget_no_title">(አርእስት አልባ)</string>
 </resources>

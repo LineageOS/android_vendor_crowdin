@@ -228,4 +228,6 @@
     <string name="acessibility_recurrence_choose_end_date_description">Schlussdatum änneren</string>
     <string name="cancel">Ofbriechen</string>
     <string name="chips_action_cancel">Ofbriechen</string>
+    <string name="widget_configure_save">Späicheren</string>
+    <string name="widget_no_title">(Keen Titel)</string>
 </resources>

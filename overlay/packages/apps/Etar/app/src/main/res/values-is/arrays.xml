@@ -17,7 +17,6 @@
     <string-array name="reminder_methods_labels">
         <item>Tilkynningu</item>
         <item>Tölvupóst</item>
-        <item>SMS</item>
         <item>Áminning</item>
     </string-array>
     <string-array name="availability">
