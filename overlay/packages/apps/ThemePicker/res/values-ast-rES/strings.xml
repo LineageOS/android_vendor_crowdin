@@ -15,7 +15,7 @@
      limitations under the License.
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="app_name">Fondu de pantalla y estilu</string>
+    <string name="app_name">Fondu d\'escrana y estilu</string>
     <string name="theme_title">Estilu</string>
     <string name="clock_title">Reló personalizáu</string>
     <string name="clock_description">Escueyi unu</string>
@@ -37,14 +37,14 @@
     <string name="clock_color_teal">Verde azulao</string>
     <string name="clock_size">Tamañu</string>
     <string name="clock_size_dynamic">Dinámicu</string>
-    <string name="clock_size_dynamic_description">El tamañu del reló camuda acordies col conteníu de la pantalla de bloquéu</string>
+    <string name="clock_size_dynamic_description">El tamañu del reló camuda acordies col conteníu de la escrana de bloquéu</string>
     <string name="clock_size_large">Grande</string>
     <string name="clock_size_small">Pequeñu</string>
-    <string name="clock_size_small_description">Un reló pequeñu qu\'apaez na esquina de la pantalla</string>
+    <string name="clock_size_small_description">Un reló pequeñu qu\'apaez na esquina de la escrana</string>
     <string name="grid_title">Rexáu d\'aplics.</string>
     <string name="apply_theme_btn">Aplicar</string>
     <string name="edit_custom_theme_lbl">Toca pa editar</string>
-    <string name="keep_my_wallpaper">Caltener el fondu pantalla actual</string>
+    <string name="keep_my_wallpaper">Caltener el fondu escrana actual</string>
     <string name="theme_preview_card_content_description">Previsualización del estilu</string>
     <string name="grid_preview_card_content_description">Previsualización del rexáu</string>
     <string name="font_preview_content_description">Previsualización de la fonte</string>
@@ -61,9 +61,9 @@
     <string name="preview_name_icon">Iconu</string>
     <string name="preview_name_color">Color</string>
     <string name="preview_name_shape">Forma</string>
-    <string name="preview_name_wallpaper">Fondu de pantalla</string>
+    <string name="preview_name_wallpaper">Fondu d\'escrana</string>
     <string name="font_card_title">ABC • abc • 123</string>
-    <string name="font_card_body">Amiesta les fontes que prefieras a cada pantalla</string>
+    <string name="font_card_body">Amiesta les fontes que prefieras a cada escrana</string>
     <string name="grid_options_title">Escueyi un tamañu pal rexáu</string>
     <string name="apply_grid_btn_note">Al camudar el tamañu del rexáu va volver cargase la estaya de trabayu y pue tardar unos segundos.</string>
     <string name="toast_of_changing_grid">Volviendo cargar la estaya de trabayu col rexáu «%1$s»</string>
@@ -87,7 +87,7 @@
     <string name="delete_custom_theme_confirmation">¿Quies desaniciar l\'estilu personalizáu?</string>
     <string name="delete_custom_theme_button">Desaniciar</string>
     <string name="cancel">Encaboxar</string>
-    <string name="set_theme_wallpaper_dialog_message">Afitar el fondu de pantalla del estilu</string>
+    <string name="set_theme_wallpaper_dialog_message">Afitar el fondu d\'escrana del estilu</string>
     <string name="use_style_instead_title">¿Ques usar l\'estilu «<xliff:g name="style_name">%1$s</xliff:g>»?</string>
     <string name="use_style_instead_body">Los componentes qu\'escoyesti concasen col estilu «<xliff:g name="style_name">%1$s</xliff:g>». ¿Quies usar l\'estilu «<xliff:g name="style_name">%1$s</xliff:g>»?</string>
     <string name="use_style_button">Usar «<xliff:g name="style_name">%1$s</xliff:g>»</string>
@@ -110,7 +110,7 @@
     <string name="gird_picker_entry_content_description" msgid="7538418512525897691">Camudar el rexáu d\'aplicaciones</string>
     <string name="wallpaper_color_tab">Colores del fondu</string>
     <string name="wallpaper_color_subheader">Iconos, testu y más combinen colos colores del fondu</string>
-    <string name="wallpaper_color_title">Color del fondu de pantalla</string>
+    <string name="wallpaper_color_title">Color del fondu d\'escrana</string>
     <string name="preset_color_tab">Colores básicos</string>
     <string name="preset_color_tab_2">Otros colores</string>
     <string name="preset_color_subheader">Escueyi cualesquier color pa los iconos, el reló y más</string>
@@ -126,13 +126,10 @@
     <string name="keyguard_affordance_enablement_dialog_dismiss_button">Fecho</string>
     <string name="keyguard_quick_affordance_title">Atayos</string>
     <string name="keyguard_quick_affordance_section_title">Atayos</string>
-    <string name="color_contrast_section_title">Contraste de color</string>
     <string name="color_contrast_default_title">Por defeutu</string>
-    <string name="color_contrast_medium_title">Medianu</string>
-    <string name="color_contrast_high_title">Fuerte</string>
     <string name="keyguard_quick_affordance_two_selected_template"><xliff:g id="first">%1$s</xliff:g>, <xliff:g id="second">%2$s</xliff:g></string>
     <string name="keyguard_quick_affordance_none_selected">Nada</string>
-    <string name="show_notifications_on_lock_screen">Amosar los avisos na pantalla de bloquéu</string>
+    <string name="show_notifications_on_lock_screen">Amosar los avisos na escrana de bloquéu</string>
     <string name="more_settings_section_title">Más opciones de la pant. bloq.</string>
     <string name="more_settings_section_description">Privacidá, «En reproducción» y más</string>
     <string name="more_colors">Más colores</string>

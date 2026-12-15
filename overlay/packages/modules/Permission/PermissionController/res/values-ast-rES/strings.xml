@@ -16,7 +16,6 @@
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="cancel">Encaboxar</string>
     <string name="back">Atrás</string>
-    <string name="dialog_close">Zarrar</string>
     <string name="available">Disponible</string>
     <string name="blocked">Bloquióse</string>
     <string name="on">Sí</string>
@@ -75,7 +74,8 @@
     <string name="permission_summary_enabled_system_fixed">El preséu rique esti permisu pa funcionar</string>
     <string name="loading">Cargando\u2026</string>
     <string name="all_permissions">Tolos permisos</string>
-    <string name="permission_review_title_template_update">        Anovóse &lt;b&gt;<xliff:g id="app_name" example="Gmail">%1$s</xliff:g>&lt;/b&gt;.
+    <string name="permission_review_title_template_update">
+        Anovóse &lt;b&gt;<xliff:g id="app_name" example="Gmail">%1$s</xliff:g>&lt;/b&gt;.
         Escueyi a lo que pue acceder esta aplicación.</string>
     <string name="review_button_cancel">Encaboxar</string>
     <string name="review_button_continue">Siguir</string>
@@ -210,8 +210,8 @@
     <string name="notification_listener_review_app_button_label">Ver más opciones</string>
     <string name="notification_listener_remove_access_success_label">Quitóse l\'accesu</string>
     <string name="accessibility_access_reminder_notification_title">Revisa l\'aplicación con accesu completu al preséu</string>
-    <string name="accessibility_access_reminder_notification_content">«<xliff:g id="app_name" example="Gmail">%s</xliff:g>» pue ver la pantalla y facer aiciones nel preséu. Les aplicaciones d\'accesibilidá precisen esti tipu d\'accesu pa que funcionen como s\'espera.</string>
-    <string name="accessibility_access_warning_card_content">Esta aplicación pue ver la pantalla y facer aiciones nel preséu. Les aplicaciones d\'accesibilidá precisen esti tipu d\'accesu pa que funcionen como s\'espera, mas asegúrate de que t\'enfotes nella.</string>
+    <string name="accessibility_access_reminder_notification_content">«<xliff:g id="app_name" example="Gmail">%s</xliff:g>» pue ver la escrana y facer aiciones nel preséu. Les aplicaciones d\'accesibilidá precisen esti tipu d\'accesu pa que funcionen como s\'espera.</string>
+    <string name="accessibility_access_warning_card_content">Esta aplicación pue ver la escrana y facer aiciones nel preséu. Les aplicaciones d\'accesibilidá precisen esti tipu d\'accesu pa que funcionen como s\'espera, mas asegúrate de que t\'enfotes nella.</string>
     <string name="accessibility_remove_access_button_label">Quitar l\'accesu</string>
     <string name="accessibility_show_all_apps_button_label">Ver les aplicaciones con accesu completu</string>
     <string name="accessibility_remove_access_success_label">Quitóse l\'accesu</string>
@@ -338,7 +338,6 @@
     <string name="blocked_sensor_summary">P\'aplicaciones y servicios</string>
     <string name="blocked_mic_summary">Ye posible que se sigan compartiendo los datos del micrófonu cuando llames a un númberu d\'emerxencia.</string>
     <string name="blocked_sensor_button_label">Camudar</string>
-    <string name="automotive_required_app_summary">El fabricante del coche rique esta aplicación</string>
     <string name="safety_center_dashboard_page_title">Seguranza y privacidá</string>
     <string name="safety_center_rescan_button">Analizar el preséu</string>
     <string name="safety_center_issue_card_dismiss_button">Escartar</string>

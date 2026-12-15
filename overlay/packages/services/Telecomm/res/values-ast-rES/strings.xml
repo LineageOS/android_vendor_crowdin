@@ -26,15 +26,19 @@
     <string name="notification_missedCall_message">Unviar un mensaxe</string>
     <string name="notification_disconnectedCall_title">Llamada desconectada</string>
     <string name="notification_disconnectedCall_body">Desconectóse la llamada a «<xliff:g id="caller">%s</xliff:g>» porque se ta faciendo una llamada d\'emerxencia.</string>
-    <string name="notification_disconnectedCall_generic_body">        Desconectóse la llamada porque se ta faciendo una llamada d\'emerxencia.
+    <string name="notification_disconnectedCall_generic_body">
+        Desconectóse la llamada porque se ta faciendo una llamada d\'emerxencia.
     </string>
     <string name="notification_audioProcessing_title">Llamada en segundu planu</string>
-    <string name="notification_audioProcessing_body">        «<xliff:g id="audio_processing_app_name">%s</xliff:g>» ta procesando una llamada en segundu planu.
+    <string name="notification_audioProcessing_body">
+        «<xliff:g id="audio_processing_app_name">%s</xliff:g>» ta procesando una llamada en segundu planu.
         Ye posible qu\'esta aplicación acceda al audiu y lu reproduza demientres la llamada..
     </string>
-    <string name="notification_incallservice_not_responding_title">        «<xliff:g id="in_call_service_app_name">%s</xliff:g>» dexó de responder
+    <string name="notification_incallservice_not_responding_title">
+        «<xliff:g id="in_call_service_app_name">%s</xliff:g>» dexó de responder
     </string>
-    <string name="notification_incallservice_not_responding_body">        La llamada usó l\'aplicación de teléfonu que vieno col preséu
+    <string name="notification_incallservice_not_responding_body">
+        La llamada usó l\'aplicación de teléfonu que vieno col preséu
     </string>
     <string name="accessibility_call_muted">Llamada col audiu desactiváu.</string>
     <string name="accessibility_speakerphone_enabled">Altavoz activáu.</string>
@@ -92,7 +96,6 @@
     <string name="answering_ends_other_managed_video_call">Si contestes, va finar la videollamada en cursu</string>
     <string name="answer_incoming_call">Contestar</string>
     <string name="decline_incoming_call">Refugar</string>
-    <string name="cant_call_due_to_no_supported_service">Nun se pue facer la llamada. Comprueba la conexón del preséu.</string>
     <string name="cant_call_due_to_ongoing_call">Nun se pue facer la llamada por haber una llamada en cursu en «<xliff:g id="other_call">%1$s</xliff:g>».</string>
     <string name="cant_call_due_to_ongoing_calls">Nun se pue facer la llamada por haber llamaes en cursu en «<xliff:g id="other_call">%1$s</xliff:g>».</string>
     <string name="cant_call_due_to_ongoing_unknown_call">Nun se pue facer la llamada por haber una llamada en cursu n\'otra aplicación.</string>

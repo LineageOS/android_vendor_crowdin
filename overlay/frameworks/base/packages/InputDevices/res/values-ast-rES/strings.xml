@@ -4,21 +4,21 @@
     <string name="keyboard_layouts_label">Tecláu d\'Android</string>
     <string name="keyboard_layout_english_uk_label">Inglés de Reinu Xuníu</string>
     <string name="keyboard_layout_english_us_label">Inglés d\'EE.XX.</string>
-    <string name="keyboard_layout_english_us_intl">Inglés d\'EE.XX., estilu internacional</string>
-    <string name="keyboard_layout_english_us_colemak_label">Inglés d\'EE.XX., estilu Colemak</string>
-    <string name="keyboard_layout_english_us_dvorak_label">Inglés d\'EE.XX., estilu Dvorak</string>
-    <string name="keyboard_layout_english_us_workman_label">Inglés d\'EE.XX., estilu Workman</string>
+    <string name="keyboard_layout_english_us_intl">Inglés d\'EE.XX. (estilu internaci.)</string>
+    <string name="keyboard_layout_english_us_colemak_label">Inglés d\'EE.XX. (estilu Colemak)</string>
+    <string name="keyboard_layout_english_us_dvorak_label">Inglés d\'EE.XX. (estilu Dvorak)</string>
+    <string name="keyboard_layout_english_us_workman_label">Inglés d\'EE.XX. (estilu Workman)</string>
     <string name="keyboard_layout_german_label">Alemán</string>
     <string name="keyboard_layout_french_label">Francés</string>
     <string name="keyboard_layout_french_ca_label">Francés de Canadá</string>
     <string name="keyboard_layout_russian_label">Rusu</string>
-    <string name="keyboard_layout_russian_mac_label">Rusu, estilu Mac</string>
+    <string name="keyboard_layout_russian_mac_label">Rusu (estilu Mac)</string>
     <string name="keyboard_layout_spanish_label">Español</string>
     <string name="keyboard_layout_swiss_french_label">Francés de Suiza</string>
     <string name="keyboard_layout_swiss_german_label">Alemán de Suiza</string>
     <string name="keyboard_layout_belgian">Belga</string>
     <string name="keyboard_layout_bulgarian">Búlgaru</string>
-    <string name="keyboard_layout_bulgarian_phonetic">Búlgaru, fonéticu</string>
+    <string name="keyboard_layout_bulgarian_phonetic">Búlgaru (estilu fonéticu)</string>
     <string name="keyboard_layout_italian">Italianu</string>
     <string name="keyboard_layout_danish">Danés</string>
     <string name="keyboard_layout_norwegian">Noruegu</string>
@@ -26,7 +26,7 @@
     <string name="keyboard_layout_finnish">Finlandés</string>
     <string name="keyboard_layout_croatian">Croata</string>
     <string name="keyboard_layout_czech">Checu</string>
-    <string name="keyboard_layout_czech_qwerty">Checu, estilu QWERTY</string>
+    <string name="keyboard_layout_czech_qwerty">Checu (estilu QWERTY)</string>
     <string name="keyboard_layout_estonian">Estoniu</string>
     <string name="keyboard_layout_hungarian">Húngaru</string>
     <string name="keyboard_layout_icelandic">Islandés</string>
@@ -49,10 +49,4 @@
     <string name="keyboard_layout_belarusian">Bielorrusu</string>
     <string name="keyboard_layout_mongolian">Mongol</string>
     <string name="keyboard_layout_georgian">Xeorxanu</string>
-    <string name="keyboard_layout_thai_kedmanee">Tailandés (distribución Kedmanee)</string>
-    <string name="keyboard_layout_thai_pattachote">Tailandés (distribución Pattachote)</string>
-    <string name="keyboard_layout_serbian_latin">Serbiu (alfabetu llatín)</string>
-    <string name="keyboard_layout_montenegrin_latin">Montenegrín (alfabetu llatín)</string>
-    <string name="keyboard_layout_serbian_cyrillic">Serbiu (alfabetu cirílicu)</string>
-    <string name="keyboard_layout_montenegrin_cyrillic">Montenegrín (alfabetu cirílicu)</string>
 </resources>
