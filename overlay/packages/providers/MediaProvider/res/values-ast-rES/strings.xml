@@ -93,7 +93,7 @@
     <string name="picker_category_camera">Cámara</string>
     <string name="picker_category_downloads">Descargues</string>
     <string name="picker_category_favorites">Favoritos</string>
-    <string name="picker_category_screenshots">Captures de pantalla</string>
+    <string name="picker_category_screenshots">Captures d\'escrana</string>
     <string name="picker_motion_photo_text">Semeya con movimientu</string>
     <string name="picker_item_content_desc"><xliff:g id="item_name" example="Photo">%1$s</xliff:g>, del <xliff:g id="time" example="Jul 7, 2020, 12:00:00 AM">%2$s</xliff:g></string>
     <string name="picker_video_item_content_desc">Videu grabáu\'l <xliff:g id="time" example="Jul 7, 2020, 12:00:00 AM">%1$s</xliff:g> y dura <xliff:g id="duration" example="00:03">%2$s</xliff:g></string>

@@ -32,11 +32,11 @@
     <string name="radioInfo_roaming_not">Ensin roaming</string>
     <string name="radioInfo_data_connecting">Conectando</string>
     <string name="stay_awake_on_fold_title">Siempre</string>
-    <string name="stay_awake_on_fold_summary">La pantalla frontal priéndese cuando pliegues el preséu</string>
+    <string name="stay_awake_on_fold_summary">La escrana frontal priéndese cuando pliegues el preséu</string>
     <string name="selective_stay_awake_title">Namás xuegos, vídeos y más</string>
-    <string name="selective_stay_awake_summary">La pantalla frontal priéndese pa les aplicaciones qu\'impidan que la pantalla quede inactiva</string>
+    <string name="selective_stay_awake_summary">La escrana frontal priéndese pa les aplicaciones qu\'impidan que la escrana quede inactiva</string>
     <string name="sleep_on_fold_title">Enxamás</string>
-    <string name="sleep_on_fold_summary">La pantalla frontal blóquiase cuando pliegues el preséu</string>
+    <string name="sleep_on_fold_summary">La escrana frontal blóquiase cuando pliegues el preséu</string>
     <string name="smart_rotate_text_headline">La deteición facial usa la cámara d\'alantre p\'ameyorar la precisión del voltéu automáticu. Les imáxenes enxamás s\'atroxen nin s\'unvien a Google.</string>
     <string name="bluetooth">Bluetooth</string>
     <string name="bluetooth_disconnect_title">¿Quies desconectar el preséu?</string>
@@ -168,7 +168,8 @@
       other   {Sí / # aplicaciones tienen accesu a la llocalización}
     }</string>
     <string name="location_settings_loading_app_permission_stats">Cargando\u2026</string>
-    <string name="location_settings_footer_learn_more_content_description">        Saber más tocante a la configuración de la llocalización
+    <string name="location_settings_footer_learn_more_content_description">
+        Saber más tocante a la configuración de la llocalización
     </string>
     <string name="security_settings_title">Seguranza</string>
     <string name="safety_center_title">Seguranza y privacidá</string>
@@ -216,15 +217,15 @@
     <string name="security_settings_remoteauth_enroll_introduction_info_notifications">Cuando esti teléfonu tea desbloquiáu, vas recibir un avisu nel reló. Si se desbloquió ensin querer, toca l\'avisu pa volver bloquialu.</string>
     <string name="security_settings_remoteauth_enroll_introduction_info_remove_watch">Pues quitar el reló de «Desbloquéu col reló» en cualesquier momentu dende Configuración</string>
     <string name="security_settings_remoteauth_enroll_introduction_animation_tap_notification">Toca un avisu</string>
-    <string name="security_settings_remoteauth_enroll_introduction_animation_swipe_up">Esliza p\'arriba na pantalla de bloquéu</string>
+    <string name="security_settings_remoteauth_enroll_introduction_animation_swipe_up">Esliza p\'arriba na escrana de bloquéu</string>
     <string name="security_settings_remoteauth_enroll_enrolling_title">Escueyi\'l to reló</string>
     <string name="security_settings_remoteauth_enroll_enrolling_list_heading">Relós disponibles</string>
     <string name="security_settings_remoteauth_enroll_enrolling_agree">Confirmar</string>
     <string name="security_settings_remoteauth_enroll_finish_title">¡Acabesti!</string>
-    <string name="security_settings_remoteauth_enroll_finish_description">Yá pues usar el reló pa desbloquiar esti teléfonu cuando eslices p\'arriba na pantalla de bloquéu o toques un avisu</string>
+    <string name="security_settings_remoteauth_enroll_finish_description">Yá pues usar el reló pa desbloquiar esti teléfonu cuando eslices p\'arriba na escrana de bloquéu o toques un avisu</string>
     <string name="security_settings_remoteauth_enroll_finish_btn_next">Fecho</string>
     <string name="security_settings_remoteauth_settings_title">Desbloquéu col reló</string>
-    <string name="security_settings_remoteauth_settings_description">Pues usar el reló pa desbloquiar esti teléfonu cuando eslices p\'arriba na pantalla de bloquéu o toques un avisu</string>
+    <string name="security_settings_remoteauth_settings_description">Pues usar el reló pa desbloquiar esti teléfonu cuando eslices p\'arriba na escrana de bloquéu o toques un avisu</string>
     <string name="security_settings_remoteauth_settings_learn_more">Saber más tocante al desbloquéu col reló</string>
     <string name="security_settings_remoteauth_settings_register_new_authenticator">Amestar un reló</string>
     <string name="security_settings_remoteauth_settings_remove_device">Quitar el reló</string>
@@ -232,9 +233,9 @@
     <string name="biometric_settings_category_use_face_fingerprint">Usa la cara o la buelga pa</string>
     <string name="biometric_settings_hand_back_to_guardian_ok">D\'acuerdu</string>
     <string name="biometric_settings_add_face_in_split_mode_title">Nun pues configurar el desbloquéu facial</string>
-    <string name="biometric_settings_add_face_in_split_mode_message">Cola de la pantalla dixebrada pa configurar el desbloquéu facial</string>
+    <string name="biometric_settings_add_face_in_split_mode_message">Cola de la escrana dixebrada pa configurar el desbloquéu facial</string>
     <string name="biometric_settings_add_fingerprint_in_split_mode_title">Nun se pue configurar la buelga</string>
-    <string name="biometric_settings_add_fingerprint_in_split_mode_message">Cola de la pantalla dixebrada pa configurar el desbloquéu cola buelga</string>
+    <string name="biometric_settings_add_fingerprint_in_split_mode_message">Cola de la escrana dixebrada pa configurar el desbloquéu cola buelga</string>
     <string name="biometric_settings_add_biometrics_in_split_mode_ok">D\'acuerdu</string>
     <string name="skip_anyway_button_label">Saltar de toes toes</string>
     <string name="go_back_button_label">Dir p\'atrás</string>
@@ -247,8 +248,8 @@
     <string name="security_settings_fingerprint_enroll_dialog_delete">Desaniciar</string>
     <string name="security_settings_sfps_animation_a11y_label">Rexistróse\'l <xliff:g id="percentage" example="10">%d</xliff:g> por cientu</string>
     <string name="security_settings_require_screen_on_to_auth_title">Toca pa desbloquiar en cualesquier momentu</string>
-    <string name="security_settings_require_screen_on_to_auth_description">Toca\'l sensor pa desbloquiar el preséu, magar que la pantalla tea apagada. Esta opción va facer que seya más probable que se desbloquie accidentalmente.</string>
-    <string name="security_settings_require_screen_on_to_auth_keywords">pantalla, desbloquéu, desbloquiar</string>
+    <string name="security_settings_require_screen_on_to_auth_description">Toca\'l sensor pa desbloquiar el preséu, magar que la escrana tea apagada. Esta opción va facer que seya más probable que se desbloquie accidentalmente.</string>
+    <string name="security_settings_require_screen_on_to_auth_keywords">escrana, desbloquéu, desbloquiar</string>
     <string name="security_settings_fingerprint_enroll_enrolling_skip">Facelo dempués</string>
     <string name="lock_screen_skip_setup_title">¿Quies saltar la configuración de «<xliff:g id="options" example="PIN • Face • Fingerprint">%s</xliff:g>»?</string>
     <string name="security_settings_fingerprint_enroll_done">Fecho</string>
@@ -275,12 +276,12 @@
     <string name="private_space_description">Caltén les aplicaciones privaes nun espaciu separtáu que pues esconder o bloquiar</string>
     <string name="private_space_lock_title">Bloquéu del espaciu priváu</string>
     <string name="private_space_one_lock_summary">Pues desbloquiar l\'espaciu priváu de la mesma manera que desbloquies el preséu, o escoyer otru bloquéu</string>
-    <string name="private_space_screen_lock_title">Usar el bloquéu de pantalla del preséu</string>
+    <string name="private_space_screen_lock_title">Usar el bloquéu d\'escrana del preséu</string>
     <string name="private_space_fingerprint_title">Desbloquéu cola buelga</string>
     <string name="private_space_face_title">Desbloquéu facial</string>
     <string name="private_space_fingerprint_unlock_title">Desbloquéu cola buelga pal espaciu priváu</string>
     <string name="private_space_face_unlock_title">Desbloquéu facial pal espaciu priváu</string>
-    <string name="private_space_screen_lock_summary">El mesmu bloquéu de pantalla que\'l del preséu</string>
+    <string name="private_space_screen_lock_summary">El mesmu bloquéu d\'escrana que\'l del preséu</string>
     <string name="private_space_new_lock_title">¿Quies escoyer otru bloquéu pal espaciu priváu?</string>
     <string name="private_space_auto_lock_title">Bloquiar automáticamente l\'espaciu priváu</string>
     <string name="private_space_auto_lock_page_summary">Pues bloquiar automáticamente l\'espaciu priváu si nun usesti\'l preséu demientres un tiempu</string>
@@ -306,9 +307,9 @@
     <string name="private_space_apps_installed_title">Les aplicaciones obligatories yá tán instalaes nel espaciu priváu</string>
     <string name="private_space_error_screen_title">Nun se pudo configurar l\'espaciu priváu</string>
     <string name="private_space_tryagain_label">Retentar</string>
-    <string name="private_space_lockscreen_title">¿Quies usar el bloquéu de pantalla pa desbloquiar l\'espaciu priváu?</string>
+    <string name="private_space_lockscreen_title">¿Quies usar el bloquéu d\'escrana pa desbloquiar l\'espaciu priváu?</string>
     <string name="private_space_lockscreen_summary">Pues desbloquiar l\'espaciu priváu de la mesma manera que desbloquies el preséu, o escoyer otru bloquéu</string>
-    <string name="private_space_use_screenlock_label">Usar el bloquéu de pantalla</string>
+    <string name="private_space_use_screenlock_label">Usar el bloquéu d\'escrana</string>
     <string name="private_space_set_lock_label">Escoyer otru bloquéu</string>
     <string name="private_space_success_title">¡Acabesti!</string>
     <string name="private_space_access_text">P\'atopar l\'espaciu priváu, ve a la llista d\'aplicaciones y desplázate p\'abaxo</string>
@@ -320,7 +321,7 @@
     <string name="private_space_lock_setup_description">Pues desbloquiar l\'espaciu priváu cola buelga. Por seguranza, esta opción rique un bloquéu secundariu.</string>
     <string name="private_space_apps_and_notifications_header">Aplicaciones y avisos</string>
     <string name="private_space_gaia_education_title">Crea una cuenta de Google pa que t\'ayude a caltener la privacidá de los tos datos</string>
-    <string name="private_space_gaia_education_description">Na pantalla siguiente pues aniciar la sesión nuna cuenta pa usala col espaciu priváu</string>
+    <string name="private_space_gaia_education_description">Na escrana siguiente pues aniciar la sesión nuna cuenta pa usala col espaciu priváu</string>
     <string name="private_space_gaia_education_header"><b>Crea una cuenta dedicada pa que t\'ayude a impidir que los datos apaezan fuera del espaciu priváu, como:</b></string>
     <string name="private_space_gaia_education_bullet1">Semeyes, ficheros, mensaxes de corréu electrónicu, contautos y otros datos sincronizaos</string>
     <string name="private_space_gaia_education_bullet2">Historial d\'aplicaciones baxaes y recomendaciones</string>
@@ -456,7 +457,7 @@
     <string name="accessibility_category_personal">Cuentes del perfil personal</string>
     <string name="accessibility_work_account_title">Cuenta llaboral - <xliff:g id="managed_by" example="Email provider">%s</xliff:g></string>
     <string name="accessibility_personal_account_title">Cuenta personal - <xliff:g id="managed_by" example="Email provider">%s</xliff:g></string>
-    <string name="screen_resolution_title">Resolución de la pantalla</string>
+    <string name="screen_resolution_title">Resolución de la escrana</string>
     <string name="screen_resolution_option_high">Resolución alta</string>
     <string name="screen_resolution_option_full">Resolución completa</string>
     <string name="color_mode_title">Colores</string>
@@ -469,7 +470,8 @@
     <string name="screensaver_settings_toggle_title">Usar el curiapantalles</string>
     <string name="screensaver_settings_summary_dock_and_charging">Mentanto tea cargando na base</string>
     <string name="screensaver_settings_summary_never">Enxamás</string>
-    <string name="screensaver_settings_summary_on">        Sí / <xliff:g id="screen_saver" example="Art gallery">%1$s</xliff:g>
+    <string name="screensaver_settings_summary_on">
+        Sí / <xliff:g id="screen_saver" example="Art gallery">%1$s</xliff:g>
     </string>
     <string name="sim_lock_settings_category">Bloquéu de la SIM</string>
     <string name="sim_enter_pin">PIN de la SIM</string>
@@ -497,9 +499,6 @@
     <string name="menu_save">Guardar</string>
     <string name="usb_tethering_button_text">Tethering per USB</string>
     <string name="tethering_help_button_text">Ayuda</string>
-    <string name="sms_application_title" translatable="true">Aplicación de SMS</string>
-    <string name="sms_change_default_dialog_title" translatable="true">¿Quies camudar l\'aplicación de SMS?</string>
-    <string name="sms_change_default_no_previous_dialog_text" translatable="true">¿Quies usar «<xliff:g id="new_app">%s</xliff:g>» como aplicación de SMS?</string>
     <string name="location_app_permission_summary_location_on">{count, plural,
       one {}=1      {# de {total} aplicaciones tien accesu a la llocalización}
       other   {# de {total} aplicaciones tienen accesu a la llocalización}
@@ -520,7 +519,7 @@
     <string name="lockpattern_settings_enhanced_pin_privacy_summary">Desactiva les animaciones mentanto s\'introduz el PIN</string>
     <string name="activity_not_found">L\'aplicación nun ta instalada nel teléfonu.</string>
     <string name="lock_settings_profile_title">Seguranza del perfil llaboral</string>
-    <string name="lock_settings_profile_unified_summary">El mesmu bloquéu de pantalla que\'l del preséu</string>
+    <string name="lock_settings_profile_unified_summary">El mesmu bloquéu d\'escrana que\'l del preséu</string>
     <string name="advanced_settings">Configuración avanzada</string>
     <string name="permissions_label">Permisos</string>
     <string name="uri_permissions_text">{count, plural,
@@ -609,26 +608,27 @@
     <string name="accessibility_text_reading_conversation_message_1">¿Vas facer daqué esta fin de selmana?</string>
     <string name="accessibility_text_reading_conversation_message_2">Voi dir pa la playa, ¿Quies venir?</string>
     <string name="accessibility_screen_option">Opciones</string>
-    <string name="accessibility_screen_magnification_intro_text">Avera aína\'l conteníu de la pantalla p\'agrandalu</string>
-    <string name="accessibility_screen_magnification_summary"><![CDATA[        <b>P\'averar:</b><br/>
+    <string name="accessibility_screen_magnification_intro_text">Avera aína\'l conteníu de la escrana p\'agrandalu</string>
+    <string name="accessibility_screen_magnification_summary"><![CDATA[
+        <b>P\'averar:</b><br/>
         {0,number,integer}. Usa l\'atayu p\'aniciar l\'aumentu<br/>
-        {1,number,integer}. Toca la pantalla<br/>
-        {2,number,integer}. Arrastra 2 deos pa movete pela pantalla<br/>
+        {1,number,integer}. Toca la escrana<br/>
+        {2,number,integer}. Arrastra 2 deos pa movete pela escrana<br/>
         {3,number,integer}. Plizca con 2 deos p\'axustar el zoom<br/>
         {4,number,integer}. Usa l\'atayu pa dexar d\'aumentar<br/><br/>
         <b>P\'averar temporalmente:</b><br/>
-        {0,number,integer}. Asegúrate de que\'l tipu d\'aumentu ta configuráu como pantalla completa<br/>
+        {0,number,integer}. Asegúrate de que\'l tipu d\'aumentu ta configuráu como escrana completa<br/>
         {1,number,integer}. Usa l\'atayu p\'aniciar l\'aumentu<br/>
-        {2,number,integer}. Ten primío en cualesquier parte de la pantalla<br/>
-        {3,number,integer}. Arrastra\'l deu pa movete pela pantalla<br/>
+        {2,number,integer}. Ten primío en cualesquier parte de la escrana<br/>
+        {3,number,integer}. Arrastra\'l deu pa movete pela escrana<br/>
         {4,number,integer}. Llevanta\'l deu pa dexar d\'aumentar
         ]]></string>
-    <string name="accessibility_screen_magnification_navbar_summary">Cuando s\'activa l\'agrandamientu, pues averar la pantalla.\n\n<b>Pa facer zoom</b>, anicia l\'agrandamientu, dempués toca cualesquier parte de la pantalla.\n<ul><li>Arrastra 2 deos o más pa desplazate</li>\n<li>Plizca con 2 deos o más p\'axustar el zoom</li></ul>\n\n<b>Pa facer zoom temporalmente</b>, anicia l\'agrandamientu y con 1 deu, ten primida cualesquier parte de la pantalla.\n<ul><li>Arrastra con 1 deu pa movete pela pantalla</li>\n<li>Llevanta\'l deu p\'alloñar</li></ul>\n\nNun pues averar el tecláu nin la barra de navegación.</string>
+    <string name="accessibility_screen_magnification_navbar_summary">Cuando s\'activa l\'agrandamientu, pues averar la escrana.\n\n<b>Pa facer zoom</b>, anicia l\'agrandamientu, dempués toca cualesquier parte de la escrana.\n<ul><li>Arrastra 2 deos o más pa desplazate</li>\n<li>Plizca con 2 deos o más p\'axustar el zoom</li></ul>\n\n<b>Pa facer zoom temporalmente</b>, anicia l\'agrandamientu y con 1 deu, ten primida cualesquier parte de la escrana.\n<ul><li>Arrastra con 1 deu pa movete pela escrana</li>\n<li>Llevanta\'l deu p\'alloñar</li></ul>\n\nNun pues averar el tecláu nin la barra de navegación.</string>
     <string name="accessibility_tutorial_dialog_button">Entendílo</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software_floating"><annotation id="link">Más opciones</annotation></string>
-    <string name="accessibility_button_intro_text">Accedi aína a les funciones d\'accesibilidá dende cualesquier pantalla</string>
+    <string name="accessibility_button_intro_text">Accedi aína a les funciones d\'accesibilidá dende cualesquier escrana</string>
     <string name="accessibility_toggle_high_text_contrast_preference_title">Testu de contraste fuerte</string>
-    <string name="accessibility_disable_animations_summary">Amenorga\'l movimientu na pantalla</string>
+    <string name="accessibility_disable_animations_summary">Amenorga\'l movimientu na escrana</string>
     <string name="accessibility_timeout_10secs">10 segundos</string>
     <string name="accessibility_timeout_30secs">30 segundos</string>
     <string name="accessibility_timeout_1min">1 minutu</string>
@@ -691,7 +691,7 @@
       one {}=1      {Esta aplicación nun se pue executar en segundu planu}
       other   {Estes aplicaciones nun se pue executar en segundu planu}
     }</string>
-    <string name="power_screen">Pantalla</string>
+    <string name="power_screen">Escrana</string>
     <string name="power_cpu">CPU</string>
     <string name="power_flashlight">Llinterna</string>
     <string name="power_camera">Cámara</string>
@@ -834,12 +834,14 @@
     <string name="zen_mode_block_effect_summary_none">Enxamás</string>
     <string name="zen_mode_other_options">otres opciones</string>
     <string name="zen_mode_add">Amestar</string>
-    <string name="zen_mode_duration_summary_time_hours">        {count, plural, one {}
+    <string name="zen_mode_duration_summary_time_hours">
+        {count, plural, one {}
             =1    {1 hora}
             other {# hores}
         }
     </string>
-    <string name="zen_mode_duration_summary_time_minutes">        {count, plural,
+    <string name="zen_mode_duration_summary_time_minutes">
+        {count, plural,
             =1    {1 minutu}
             other {# minutos}
         }
@@ -858,13 +860,14 @@
     <string name="configure_notification_settings">Avisos</string>
     <string name="conversation_notifs_category">Conversación</string>
     <string name="profile_section_header_for_advanced_privacy">Perfil llaboral</string>
-    <string name="lock_screen_notifications_interstitial_message">¿Qué quies qu\'amuese la pantalla de bloquéu?</string>
+    <string name="lock_screen_notifications_interstitial_message">¿Qué quies qu\'amuese la escrana de bloquéu?</string>
     <string name="notification_importance_title">Comportamientu</string>
     <string name="conversations_category_title">Conversaciones</string>
     <string name="notification_priority_title">Prioridá</string>
     <string name="notifications_sent_never">Enxamás</string>
     <string name="manage_notification_access_title">Preséu y avisos</string>
-    <string name="notification_assistant_security_warning_summary">        Los avisos ameyoraos sustituyeron a los avisos adautables n\'Android 12.
+    <string name="notification_assistant_security_warning_summary">
+        Los avisos ameyoraos sustituyeron a los avisos adautables n\'Android 12.
         Esta función amuesa aiciones y rempuestes suxeríes, y organiza los avisos.
         \n\nLos avisos ameyoraos puen acceder al conteníu de los avisos, incluyida la información
         personal como los nomes y los mensaxes de los contautos. Esta función tamién pue escartar
@@ -941,7 +944,7 @@
         y los datos asociaos al perfil llaboral, como la configuración, los permisos, l\'accesu
         corporativu, l\'actividá na rede y la información de llocalización del preséu.</string>
     <string name="condition_bg_data_title">Aforrador de datos</string>
-    <string name="color_temperature_toast">P\'aplicar el cambéu de color, apaga la pantalla</string>
+    <string name="color_temperature_toast">P\'aplicar el cambéu de color, apaga la escrana</string>
     <string name="non_carrier_data_usage">Usu de datos ensin rede móvil</string>
     <string name="configure">Configurar</string>
     <string name="data_usage_wifi_title">Datos Wi\u2011Fi</string>
@@ -1009,15 +1012,17 @@
     <string name="credman_autofill_keywords">rellenar, rellenu automáticu, rellenar automáticamente, datos, datu, clave d\'accesu, contraseña</string>
     <string name="credman_button_change">Camudar</string>
     <string name="credman_button_open">Abrir</string>
-    <string name="credman_autofill_confirmation_message"><![CDATA[        <b>¿Quies usar «<xliff:g id="app_name" example="Provider">%1$s</xliff:g>»?</b>
+    <string name="credman_autofill_confirmation_message"><![CDATA[
+        <b>¿Quies usar «<xliff:g id="app_name" example="Provider">%1$s</xliff:g>»?</b>
         <br/>
         <br/>
         Dende esti momentu, les contraseñes, les claves d\'accesu y demás información va
         guardase equí. Ye posible que\'l fornidor «<xliff:g id="app_name" example="Provider">%1$s</xliff:g>»
-        use lo qu\'apaeza na pantalla pa determinar lo que se pue rellenar automáticamente.
+        use lo qu\'apaeza na escrana pa determinar lo que se pue rellenar automáticamente.
         ]]></string>
     <string name="credman_confirmation_message_title">¿Quies desactivar «%1$s»?</string>
-    <string name="credman_confirmation_message"><![CDATA[        <b>¿Quies desactivar esti serviciu?</b>
+    <string name="credman_confirmation_message"><![CDATA[
+        <b>¿Quies desactivar esti serviciu?</b>
         <br/>
         <br/>
         Cuando anicies la sesión, nun se va rellenar la información guardada (contraseñes,
@@ -1028,7 +1033,7 @@
     <string name="account_dashboard_title_with_passkeys">Contraseñes, claves y rellenu automáticu</string>
     <string name="credman_enable_confirmation_message_title">¿Quies usar «%1$s»?</string>
     <string name="credman_confirmation_change_provider_positive_button">Camudar</string>
-    <string name="credman_enable_confirmation_message">«%1$s» usa lo qu\'apaez na pantalla pa determinar qué se pue rellenar automáticamente.</string>
+    <string name="credman_enable_confirmation_message">«%1$s» usa lo qu\'apaez na escrana pa determinar qué se pue rellenar automáticamente.</string>
     <string name="credman_error_message_title">Llende de contraseñes, claves d\'accesu y servicios de datos</string>
     <string name="credman_error_message">Pues tener hasta 5 contraseñes, claves d\'accesu y servicios de datos activos al empar. Desactiva un serviciu p\'amestar más.</string>
     <string name="location_category">Llocalización</string>
@@ -1092,7 +1097,8 @@
     <string name="mobile_network_inactive_esim">Serviciu inactivu / eSIM</string>
     <string name="mobile_network_sim_name_rename">Guardar</string>
     <string name="mobile_network_use_sim_on">Usar esta SIM</string>
-    <string name="mobile_network_disable_sim_explanation">        Pa desactivar esta SIM, estrái la tarxeta SIM
+    <string name="mobile_network_disable_sim_explanation">
+        Pa desactivar esta SIM, estrái la tarxeta SIM
     </string>
     <string name="preferred_network_mode_title">Tipu de rede preferente</string>
     <string name="preferred_network_mode_dialogtitle">Tipu de rede preferente</string>
@@ -1149,11 +1155,11 @@
     <string name="power_menu_long_press_for_power_menu_title">Menú d\'apagáu</string>
     <string name="power_menu_long_press_for_assistant_title">Asistente dixital</string>
     <string name="power_menu_power_volume_up_hint">Menú d\'apagáu:\nPrimi al empar el botón d\'apagáu y el de xubir el volume</string>
-    <string name="lockscreen_privacy_wallet_summary">Permite l\'accesu a la cartera dende la pantalla de bloquéu</string>
+    <string name="lockscreen_privacy_wallet_summary">Permite l\'accesu a la cartera dende la escrana de bloquéu</string>
     <string name="lockscreen_privacy_qr_code_scanner_setting_toggle">Amosar l\'escáner de códigos QR</string>
-    <string name="lockscreen_privacy_qr_code_scanner_summary">Permite l\'accesu al escáner de códigos QR dende la pantalla de bloquéu</string>
-    <string name="lockscreen_privacy_controls_summary">Dende la pantalla de bloquéu</string>
-    <string name="lockscreen_double_line_clock_summary">El tamañu del reló camuda acordies col conteníu de la pantalla de bloquéu</string>
+    <string name="lockscreen_privacy_qr_code_scanner_summary">Permite l\'accesu al escáner de códigos QR dende la escrana de bloquéu</string>
+    <string name="lockscreen_privacy_controls_summary">Dende la escrana de bloquéu</string>
+    <string name="lockscreen_double_line_clock_summary">El tamañu del reló camuda acordies col conteníu de la escrana de bloquéu</string>
     <string name="lockscreen_double_line_clock_setting_toggle">Reló dinámicu</string>
     <string name="lockscreen_quick_affordances_title">Atayos</string>
     <string name="allow_mock_modem">Permitir un módem ficticiu</string>
@@ -1252,13 +1258,13 @@
     <string name="aspect_ratio_labs_label">Labs</string>
     <string name="accessibility_fingerprint_label">Sensor de buelgues</string>
     <string name="flash_notifications_summary_on_camera">Sí / Flax de la cámara</string>
-    <string name="flash_notifications_summary_on_screen">Sí / Flax de la pantalla</string>
-    <string name="flash_notifications_summary_on_camera_and_screen">Sí / Flax de la cámara y de la pantalla</string>
+    <string name="flash_notifications_summary_on_screen">Sí / Flax de la escrana</string>
+    <string name="flash_notifications_summary_on_camera_and_screen">Sí / Flax de la cámara y de la escrana</string>
     <string name="flash_notifications_note">Ten curiáu al usar los avisos con flax si yes sensible a la lluz</string>
     <string name="flash_notifications_preview">Previsualizar</string>
     <string name="camera_flash_notification_title">Flax de la cámara</string>
-    <string name="screen_flash_notification_title">Flax de la pantalla</string>
-    <string name="screen_flash_notification_color_title">Color del flax de la pantalla</string>
+    <string name="screen_flash_notification_title">Flax de la escrana</string>
+    <string name="screen_flash_notification_color_title">Color del flax de la escrana</string>
     <string name="screen_flash_color_blue">Azul</string>
     <string name="screen_flash_color_azure">Azul celeste</string>
     <string name="screen_flash_color_spring_green">Verde primavera</string>

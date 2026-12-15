@@ -26,8 +26,8 @@
     <string name="mic_stopped_recording_announcement">El micrófonu dexó de grabar</string>
     <string name="camera_stopped_recording_announcement">La cámara dexó de grabar</string>
     <string name="mic_camera_stopped_recording_announcement">La cámara y el micrófonu dexaron de grabar</string>
-    <string name="screen_recording_announcement">Anicióse la grabación de la pantalla</string>
-    <string name="screen_stopped_recording_announcement">La grabación de la pantalla paró</string>
+    <string name="screen_recording_announcement">Anicióse la grabación de la escrana</string>
+    <string name="screen_stopped_recording_announcement">La grabación de la escrana paró</string>
     <string name="media_output_dialog_title">Salida del audiu</string>
     <string name="media_output_dialog_other_devices">Otros preseos</string>
     <string name="media_output_dialog_pairing_new">Conecta otru preséu</string>

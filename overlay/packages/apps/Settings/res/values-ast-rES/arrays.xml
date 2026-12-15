@@ -52,11 +52,6 @@
         <item>Blocked</item>
         <item>Temporarily avoiding poor connection</item>
     </string-array>
-    <string-array name="eap_ocsp_type" translatable="true">
-        <item>Nun verificar</item>
-        <item>Solicitar l\'estáu\'l certificáu</item>
-        <item>Riquir l\'estáu\'l certificáu</item>
-    </string-array>
     <string-array name="bluetooth_leaudio_mode">
         <item>Desactivóse</item>
         <item>Monoemisión</item>

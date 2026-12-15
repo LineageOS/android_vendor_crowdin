@@ -48,7 +48,7 @@
   <string name="pick_launcher">D\'acuerdu</string>
   <string name="device_doesnt_allow_encryption_contact_admin">Esti preséu (<xliff:g id="device_name" example="Pixel">%1$s</xliff:g>) nun permite\'l cifráu, que ye necesariu pa la configuración. Pa consiguir ayuda, ponte en contautu col alministrador de TI.</string>
   <string name="stop_setup_reset_device_question">¿Quies parar la configuración y reafitar esti preséu (<xliff:g id="device_name" example="Pixel">%1$s</xliff:g>)?</string>
-  <string name="this_will_reset_take_back_first_screen">Esta aición va reafitar esti preséu (<xliff:g id="device_name" example="Pixel">%1$s</xliff:g>) y va volver llevate a la primer pantalla</string>
+  <string name="this_will_reset_take_back_first_screen">Esta aición va reafitar esti preséu (<xliff:g id="device_name" example="Pixel">%1$s</xliff:g>) y va volver llevate a la primer escrana</string>
   <string name="device_owner_cancel_cancel">Encaboxar</string>
   <string name="device_owner_error_ok">D\'acuerdu</string>
   <string name="cant_set_up_profile">Nun se pue configurar el perfil</string>
