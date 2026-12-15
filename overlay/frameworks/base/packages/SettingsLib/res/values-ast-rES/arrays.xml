@@ -241,7 +241,7 @@
         <item>4K (seguru)</item>
         <item>4K (engrandáu)</item>
         <item>4K (engrandáu, seguru)</item>
-        <item>720p, 1080p (pantalla doble)</item>
+        <item>720p, 1080p (escrana doble)</item>
     </string-array>
     <string-array name="enable_opengl_traces_entries">
         <item>Nada</item>
@@ -256,7 +256,7 @@
     </string-array>
     <string-array name="track_frame_time_entries">
         <item>Non</item>
-        <item>En pantalla en forma de barres</item>
+        <item>En escrana en forma de barres</item>
         <item>N\'<xliff:g id="as_typed_command">adb shell dumpsys gfxinfo</xliff:g></item>
     </string-array>
     <string-array name="debug_hw_overdraw_entries">

@@ -35,7 +35,7 @@
     <string name="wifi_suggestion_action_allow_imsi_privacy_exemption_carrier">Conectar</string>
     <string name="wifi_suggestion_action_disallow_imsi_privacy_exemption_carrier">Nun conectar</string>
     <string name="wifi_suggestion_imsi_privacy_exemption_confirmation_title">¿Quies confirmar la conexón?</string>
-    <string name="wifi_suggestion_imsi_privacy_exemption_confirmation_content">Si te conectes, les redes Wi\u2011Fi de la operadora «<xliff:g id="carrierName" example="xxxMobile">%s</xliff:g>» puen acceder o compartir la ID única asociada a la SIM. Ye posible qu\'esta aición permita facer un siguimientu de la llocalización del preséu.</string>
+    <string name="wifi_suggestion_imsi_privacy_exemption_confirmation_content">Si te conectes, les redes Wi\u2011Fi de la operadora «<xliff:g id="carrierName" example="xxxMobile">%s</xliff:g>» puen acceder o compartir l\'ID únicu asociáu a la SIM. Ye posible qu\'esta aición permita facer un siguimientu de la llocalización del preséu.</string>
     <string name="wifi_suggestion_action_allow_imsi_privacy_exemption_confirmation">Conectar</string>
     <string name="wifi_suggestion_action_disallow_imsi_privacy_exemption_confirmation">Nun conectar</string>
     <string name="wifi_wakeup_onboarding_title">La Wi\u2011Fi va activase automáticamente</string>
@@ -53,7 +53,8 @@
     <string name="ok">D\'acuerdu</string>
     <string name="wifi_p2p_invitation_sent_title">Unvióse la invitación</string>
     <string name="wifi_p2p_invitation_to_connect_title">Invitación pa conectase</string>
-    <string name="wifi_p2p_invitation_seconds_remaining">        {0, plural,
+    <string name="wifi_p2p_invitation_seconds_remaining">
+        {0, plural,
             one {}=1 {Aceptar in # segundu.}
             other {Aceptar in # segundos.}
         }
@@ -64,8 +65,6 @@
     <string name="wifi_p2p_show_pin_message">PIN: </string>
     <string name="wifi_p2p_dialog2_sent_positive_button">D\'acuerdu</string>
     <string name="wifi_p2p_dialog2_received_positive_button">Conectar</string>
-    <string name="wifi_p2p_dialog2_enter_pin_label">PIN</string>
-    <string name="wifi_p2p_dialog2_display_pin_label">PIN</string>
     <string name="wifi_p2p_frequency_conflict_message">El preséu va desconectase temporalmente de la Wi-FI mentanto tea conectáu a «<xliff:g id="device_name">%1$s</xliff:g>»</string>
     <string name="dlg_ok">D\'acuerdu</string>
     <string name="wifi_cannot_connect_with_randomized_mac_title">Nun se pue conectar a «<xliff:g id="ssid">%1$s</xliff:g>»</string>

@@ -23,17 +23,12 @@
     <string name="header_category_suggestions">Suxerencies</string>
     <string name="header_category_quick_settings">Configuración rápida</string>
     <string name="header_category_general_settings">Configuración xeneral</string>
-    <string name="screen_reader_service_title">Talkback\u0020(llector de pantalla)</string>
-    <string name="screen_reader_summary">TalkBack ye una función d\'accesibilidá pa lleer pantalles qu\'ayuda a los usuarios con discapacidá visual a lleer fuerte\'l testu, los elementos de los menús y otros elementos en pantalla. Tamién se pue configurar pa usala col atayu d\'accesibilidá.</string>
-    <string name="accounts_category_title">Cuentes y perfiles</string>
     <string name="accounts_category_summary"> {count, plural,
         one {}=1    {# cuenta}
         other {# cuentes}
         }
     </string>
-    <string name="privacy_device_lock_settings_title">Bloquéu del preséu</string>
     <string name="unknown_account">Cuenta desconocida</string>
-    <string name="unplug_ethernet_to_use_wifi">Desconecta\'l cable Ethernet pa usar la Wi-Fi</string>
     <string name="device_energy_saver">Temporizador d\'apagáu</string>
     <string name="device_energy_saver_summary">Configura temporizadores p\'apagar la TV y aforrar enerxía</string>
     <string name="device_fastpair">Preseos</string>
@@ -42,7 +37,7 @@
     <string name="preferred_dynamic_range_selection_system_title">Conversión preferida pol sistema
             </string>
     <string name="preferred_dynamic_range_selection_system_summary">Cuando esta opción ta seleicionada,
-        el sistema determina un intervalu dinámicu afayadizu pa unvialu a la pantalla y convertir
+        el sistema determina un intervalu dinámicu afayadizu pa unvialu a la escrana y convertir
         el conteníu a esti intervalu dinámicu si ye necesario.
     </string>
     <string name="preferred_dynamic_range_selection_force_title">Forciar la conversión</string>
@@ -56,46 +51,46 @@
     <string name="preferred_dynamic_range_force_dialog_title">¿Quies forciar la salida HDR?</string>
     <string name="preferred_dynamic_range_force_dialog_desc">Por defeutu, la conversión va
         forciase a «<xliff:g id="hdr_type" example="Dolby Vision">%s</xliff:g>»</string>
-    <string name="preferred_dynamic_range_force_dialog_desc_4k30_issue">La pantalla va funcionar a
-        una resolución de 1080p a 60Hz. Esta opción nun ye compatible cola pantalla cuando funciona
+    <string name="preferred_dynamic_range_force_dialog_desc_4k30_issue">La escrana va funcionar a
+        una resolución de 1080p a 60Hz. Esta opción nun ye compatible cola escrana cuando funciona
         a una resolución de 4K a 60Hz</string>
     <string name="selection_dolby_vision_not_supported_sidebar">Dolby Vision nun ye compatible cola resolución
-        actual. Si actives Dolby Vision manualmente, la resolución de la pantalla va
+        actual. Si actives Dolby Vision manualmente, la resolución de la escrana va
         camudar a 1080p 60Hz</string>
     <string name="manual_dolby_vision_format_on_4k60_title">¿Quies camudar la resolución a 1080p 60Hz?</string>
     <string name="dynamic_range_selection_force_dv_title">Forciar siempre la conversión a Dolby Vision
     </string>
     <string name="dynamic_range_selection_force_dv_summary">Si Dolby Vision ta desactiváu nos
-        formatos HDR de la configuración avanzada de la pantalla y se forcia la conversión a Dolby Vision,
+        formatos HDR de la configuración avanzada de la escrana y se forcia la conversión a Dolby Vision,
         va volver activase.
         </string>
     <string name="dynamic_range_selection_force_hdr10_title">Forciar siempre la conversión a HDR10
     </string>
     <string name="dynamic_range_selection_force_hdr10_summary">Si HDR10 ta desactiváu nos
-        formatos HDR de la configuración avanzada de la pantalla y se forcia la conversión a HDR10,
+        formatos HDR de la configuración avanzada de la escrana y se forcia la conversión a HDR10,
         va volver activase.
         </string>
     <string name="dynamic_range_selection_force_hlg_title">Forciar siempre la conversión a HLG
     </string>
     <string name="dynamic_range_selection_force_hlg_summary">Si HLG ta desactiváu nos
-        formatos HDR de la configuración avanzada de la pantalla y se forcia la conversión a HLG,
+        formatos HDR de la configuración avanzada de la escrana y se forcia la conversión a HLG,
         va volver activase.
         </string>
     <string name="dynamic_range_selection_force_hdr10plus_title">Forciar siempre la conversión a HDR10+
     </string>
     <string name="dynamic_range_selection_force_hdr10plus_summary">Si HDR10+ ta desactiváu nos
-        formatos HDR de la configuración avanzada de la pantalla y se forcia la conversión a HDR10+,
+        formatos HDR de la configuración avanzada de la escrana y se forcia la conversión a HDR10+,
         va volver activase.
         </string>
     <string name="dynamic_range_selection_force_sdr_title">Forciar siempre la conversión a SDR
     </string>
     <string name="dynamic_range_selection_force_sdr_summary">Al forciar la conversion a SDR desactívense
-        tolos formatos HDR de la configuración avanzada de la pantalla.
+        tolos formatos HDR de la configuración avanzada de la escrana.
     </string>
     <string name="match_content_frame_rate_seamless">Namás ensin interrupciones</string>
-    <string name="match_content_frame_rate_seamless_not_supported_summary">La pantalla conectada
+    <string name="match_content_frame_rate_seamless_not_supported_summary">La escrana conectada
         nun ye compatible coles transiciones que tengan una frecuencia d\'anovamientu ensin interrupciones.
-        Esta opción nun va tener efeutu sacante que cambies a una pantalla que seya
+        Esta opción nun va tener efeutu sacante que cambies a una escrana que seya
         compatible.</string>
     <string name="font_scale_preview_text_body">«Asturies» ye’l nome que güei se da a la comunidá autónoma del Principáu d’Asturies. El territoriu que llamaron asina na documentación medieval apaez delles vegaes como Asturies y otres como Asturias acordies colos vezos dialeutales de la so xente. Por embargu, el nome emplegáu na actualidá ye una adautación del documentáu de vieyo como Asturia que, según pescanciamos, habría entendese como referencia más llarga a tol país de los ástures. El porqué d’esti nome deberíase nun primer momentu al d’un importante ríu al oriente del país onde corría L’Esla, lo mesmo que más al norte y tamién al este otra corriente documentada na Edá Media, Estola, identifícase col nuesu actual Seya.\n\nYe posible que del nome prerromanu d’eses agües venga’l términu d’ástures con que los romanos se referiríen a la xente de les sos orielles y, darréu, a ún de los pueblos prellatinos d’Hispania, l’últimu que conquistare Roma na Península. Les referencies que se facíen a esti pueblu unes vegaes yeren direutes, otres pente medies d’axetivos o antropónimos.</string>
     <string name="hdr_format_sdr">SDR</string>
@@ -104,13 +99,14 @@
     <string name="resolution_selection_with_mode_dialog_title">¿Quies camudar la resolución a %1$s?</string>
     <string name="resolution_selection_dialog_desc">Seleiciona «D\'acuerdu» pa usar «%1$s» a partir d\'agora</string>
     <string name="resolution_selection_disabled_dolby_vision_dialog_desc">Dolby Vision nun ye
-        compatible con «%1$s» y va desactivase en «Configuración avanzada de la pantalla»
+        compatible con «%1$s» y va desactivase en «Configuración avanzada de la escrana»
         </string>
     <string name="resolution_hdr_description_info">Esti mou ye compatible con: %1$s\nEn dalgunes TV,
         ye posible que precises activar la opción de HDMI ameyoráu pa tener más formatos HDR.
         Comprueba la configuración de la TV pa ver si ye compatible.</string>
     <string name="resolution_selection_hz">Hz</string>
-    <string name="resolution_display_mode">        <xliff:g id="resolution" example="1080p, 4k etc">%1$s</xliff:g>
+    <string name="resolution_display_mode">
+        <xliff:g id="resolution" example="1080p, 4k etc">%1$s</xliff:g>
         (<xliff:g id="refresh-rate" example="60, 59.94 etc">%2$s</xliff:g> Hz)</string>
     <string name="bluetooth_ir_entry_title">Configurar los botones del mandu</string>
     <string name="bluetooth_ir_entry_subtitle">Controla\'l volume, l\'encendíu, la entrada de TVs, receutores y barres de soníu</string>
@@ -169,7 +165,8 @@
     <string name="wifi_bad_password">La contraseña ye incorreuta</string>
     <string name="wifi_short_password">La contraseña de la Wi-Fi ye mui curtia</string>
     <string name="wifi_captive_portal">L\'aniciu de la sesión ye obligatoriu</string>
-    <string name="wifi_scan_qr_code_description">        Xúnite a una Wi-Fi escaniando\'l códigu QR d\'un teléfonu móvil y sigui les instrucciones.\n
+    <string name="wifi_scan_qr_code_description">
+        Xúnite a una Wi-Fi escaniando\'l códigu QR d\'un teléfonu móvil y sigui les instrucciones.\n
         \n
         Dende un <b>teléfonu Android</b> ve a Configuración -&gt; Rede ya internet -&gt; Wi-Fi -&gt; Seleiciona una Wi-Fi -&gt; Opciones avanzaes -&gt; «Amestar un preséu» y dempués escania\'l códigu QR.
     </string>
@@ -187,24 +184,12 @@
         privacidá del preséu a la posición de la cámara pa permitir l\'accesu a la cámara</string>
     <string name="mic_remote_toggle_on_info_title">El micrófonu ta habilitáu nel mandu</string>
     <string name="mic_remote_toggle_off_info_title">El micrófonu ta inhabilitáu nel mandu</string>
-    <string name="accessibility_screen_readers_category_title">Llectores de pantalla</string>
+    <string name="accessibility_screen_readers_category_title">Llectores d\'escrana</string>
     <string name="accessibility_interaction_controls_category_title">Controles d\'interación</string>
-    <string name="accessibility_audio_and_onscreen_text_category_title">Audiu y testu na pantalla</string>
+    <string name="accessibility_audio_and_onscreen_text_category_title">Audiu y testu na escrana</string>
     <string name="accessibility_experimental_category_title">Esperimental</string>
     <string name="accessibility_toggle_high_text_contrast_preference_title">Testu de contraste fuerte</string>
     <string name="accessibility_toggle_bold_text_preference_title">Testu en negrina</string>
-    <string name="bounce_key_title">Pulsaciones repitíes de les tecles</string>
-    <string name="bounce_key_description">Escueyi l\'intervalu que prefieres</string>
-    <string name="bounce_key_detailed">El mandu inora les pulsaciones repitíes de les tecles</string>
-    <string name="bounce_key_description_summary">Inora les pulsaciones rápides, accidentales y repitíes de los botones. Pues axustar l\'intervalu de tiempu nel que s\'inoren les pulsaciones</string>
-    <string name="bounce_key_timing_default_title">Intervalu: el predetermináu</string>
-    <string name="bounce_key_timing_default_description">Inora les pulsaciones repitíes demientres l\'intervalu predetermináu dempués de la pulsación inicial</string>
-    <string name="bounce_key_timing_half_second_title">Intervalu: 0,5 segundos</string>
-    <string name="bounce_key_timing_half_second_description">Axusta l\'intervalu de tiempu a 0,5 segundos pa que s\'inoren les pulsaciones repitíes de les tecles</string>
-    <string name="bounce_key_timing_one_second_title">Intervalu: 1 segundu</string>
-    <string name="bounce_key_timing_one_second_description">Axusta l\'intervalu de tiempu a 1 segundu pa que s\'inoren les pulsaciones repitíes de les tecles</string>
-    <string name="bounce_key_timing_two_second_title">Intervalu: 2 segundos</string>
-    <string name="bounce_key_timing_two_second_description">Axusta l\'intervalu de tiempu a 2 segundos pa que s\'inoren les pulsaciones repitíes de les tecles</string>
     <string name="accessibility_color_correction">Correición del color</string>
     <string name="color_correction_usage">Usar la correición del color</string>
     <string name="color_correction_color_mode">Mou de color</string>
@@ -218,26 +203,10 @@
     <string name="palette_color_orange">Naranxa</string>
     <string name="palette_color_purple">Moráu</string>
     <string name="palette_color_gray">Buxu</string>
-    <string name="keyboard_accessibility">Accesibilidá del tecláu</string>
-    <string name="accessibility_timeout">Tiempu pa facer l\'aición (tiempu d\'espera d\'accesibilidá)</string>
-    <string name="accessibility_timeout_summary">Axusta la duración de los mensaxes que riquen una aición</string>
-    <string name="accessibility_timeout_detailed">Escueyi cuántu tiempu quies que s\'amuesen los mensaxes temporales que te piden facer una aición</string>
-    <string name="accessibility_timeout_info_title">Intervalu: 2\u20133 segundos</string>
-    <string name="accessibility_timeout_info_description">Afita la cantidá de tiempu predetermináu pa responder a les aiciones en pantalla (2\u20133 segundos)</string>
-    <string name="accessibility_key_repeat_delay">Retrasu de la repitición de tecles</string>
-    <string name="accessibility_key_repeat_delay_detailed">Configura\'l retrasu previu a l\'apaición de caráuteres repitíos cuando se tien primida una tecla</string>
-    <string name="accessibility_key_repeat_delay_summary">Axusta\'l retrasu previu a la repitición de tecles</string>
-    <string name="accessibility_key_repeat">Repitición de tecles</string>
-    <string name="accessibility_delay_before_repeat">Retrasu previu a la repitición</string>
-    <string name="accessibility_delay_before_repeat_summary">Personaliza cuántu tiempu pues tener primíu un botón enantes de que comience a repitise</string>
-    <string name="accessibility_delay_before_repeat_detailed">Personaliza cuántu tiempu s\'ha tener primíu un botón pa que comience a repitise </string>
-    <string name="accessibility_repeat_rate">Velocidá de repitición</string>
-    <string name="accessibility_repeat_rate_summary">Afita la rapidez cola que s\'introducen los caráuteres repitíos cuando se tien primida una tecla</string>
-    <string name="accessibility_repeat_rate_info_summary">Controla la rapidez cola que se repite\'l botón dempués del retrasu inicial</string>
     <string name="accessibility_toggle_audio_description_preference_title">Audiodescripción</string>
-    <string name="accessibility_audio_description_summary">Escucha una descripción de lo que pasa na pantalla en filmes y programes compatibles</string>
-    <string name="system_accessibility_service_on_confirm_desc">«<xliff:g id="service" example="TalkBack">%1$s</xliff:g>» va ser a lleer la pantalla, amosar conteníu penriba d\'otres aplicaciones, facer un siguimientu de les interaiciones que tengas coles aplicaciones o sensores de hardware ya interactuar con aplicaciones nel to nome.</string>
-    <string name="keep_screen_on_summary">La pantalla enxamás va dormir</string>
+    <string name="accessibility_audio_description_summary">Escucha una descripción de lo que pasa na escrana en filmes y programes compatibles</string>
+    <string name="system_accessibility_service_on_confirm_desc">«<xliff:g id="service" example="TalkBack">%1$s</xliff:g>» va ser a lleer la escrana, amosar conteníu penriba d\'otres aplicaciones, facer un siguimientu de les interaiciones que tengas coles aplicaciones o sensores de hardware ya interactuar con aplicaciones nel to nome.</string>
+    <string name="keep_screen_on_summary">La escrana enxamás va dormir</string>
     <string name="system_desc_verify_apps_over_usb">Comprueba les aplicaciones instalaes per ADB/ADT pa detectar comportamientos dañibles</string>
     <string name="inputs_header_connected_input"> {count, plural,
         one {}=1    {Entrada conectada}
@@ -261,7 +230,6 @@
     <string name="restricted_profile_enter_preference_screen">¿Acceder al perfil torgáu?</string>
     <string name="restricted_profile_enter_not_found_placeholder">Nun hai nengún perfil torgáu</string>
     <string name="restricted_profile_enter_already_entered_placeholder">Yá s\'accedió</string>
-    <string name="wifi_setup_already_connected">Yá se conectó</string>
     <string name="device_apps_app_management_force_stop">Forciar la parada</string>
     <string name="device_apps_app_management_force_stop_desc">Si forcies la parada d\'una aplicación, ye posible que nun funcione bien.</string>
     <string name="unused_apps">Aplicaciones que nun s\'usen</string>
@@ -269,7 +237,7 @@
     <string name="device_energy_saver_confirmation_title">Confirmación de la opción d\'alimentación y enerxía</string>
     <string name="device_energy_saver_confirmation_message">Dexar la TV encesa demientres munchu tiempu pue aumentar el consumu d\'enerxía</string>
     <string name="device_energy_saver_disable_allow_turning_screen_off_title">Desactivación de la opción d\'aforru d\'enerxía</string>
-    <string name="device_energy_saver_disable_allow_turning_screen_off_text">Confirma que quies evitar que la pantalla s\'apague mentanto ves conteníu, lo que podría aumentar el consumu d\'enerxía.</string>
+    <string name="device_energy_saver_disable_allow_turning_screen_off_text">Confirma que quies evitar que la escrana s\'apague mentanto ves conteníu, lo que podría aumentar el consumu d\'enerxía.</string>
     <string name="device_energy_saver_sleep_timeout">Cuando se detecte inactividá</string>
     <string name="device_energy_saver_attentive_timeout">Cuando se vea conteníu</string>
     <string name="device_energy_saver_category_title">Apagar automáticamente</string>
@@ -284,14 +252,15 @@
     <string name="manage_external_storage_title">Accesu a tolos ficheros</string>
     <string name="permit_manage_external_storage">Permitir l\'accesu pa xestionar tolos ficheros</string>
     <string name="allow_manage_external_storage_description">Permite qu\'esta aplicación llea, modifique y desanicie tolos ficheros d\'esti preséu o de cualesquier volume d\'almacenamientu conectáu. Si se concede esti permisu, l\'aplicación va poder acceder a los ficheros ensin el to conocimientu esplícitu.</string>
-    <string name="alarms_and_reminders_description">        Permite que les aplicaciones configuren alarmes y programen aiciones a hores determinaes.
+    <string name="alarms_and_reminders_description">
+        Permite que les aplicaciones configuren alarmes y programen aiciones a hores determinaes.
         Esti permisu dexa que les aplicaciones s\'executen en segundu planu y, polo tanto, ye posible
         que consuman más batería.\n\nSi esti permisu ta desactiváu, les alarmes esistentes y los eventos
         programaos a hores determinaos nun van funcionar.
     </string>
-    <string name="turn_screen_on_title">Encender la pantalla</string>
-    <string name="allow_turn_screen_on">Encender la pantalla</string>
-    <string name="allow_turn_screen_on_description">Permite qu\'una aplicación encienda la pantalla. Si se concede esti permisu, l\'aplicación va poder encender la pantalla en cualesquier momentu ensin la to intención esplícita.</string>
+    <string name="turn_screen_on_title">Encender la escrana</string>
+    <string name="allow_turn_screen_on">Encender la escrana</string>
+    <string name="allow_turn_screen_on_description">Permite qu\'una aplicación encienda la escrana. Si se concede esti permisu, l\'aplicación va poder encender la escrana en cualesquier momentu ensin la to intención esplícita.</string>
     <string name="record_audio_source_title">Fonte del audiu de la grabación</string>
     <string name="record_audio_source_dialog_title">Seleiciona la fonte d\'audiu pa la grabación siguiente</string>
     <string name="recorded_microphones_title">Micrófonos de la grabación</string>
@@ -299,7 +268,6 @@
     <string name="bluetooth_ask_discovery_message">Una aplicación quier facer que la TV seya visible pa otros preseos Bluetooth demientres <xliff:g id="timeout">%1$d</xliff:g> segundos.</string>
     <string name="add_account_intent_not_available_dialog_message">Hebo un fallu al recuperar l\'intentu del autenticador p\'amestar la cuenta.</string>
     <string name="add_account_failed_dialog_message">Hebo un fallu al amestar la cuenta o\'l tipu de cuenta nun ta disponible</string>
-    <string name="system_tv_title">Televisión</string>
     <string name="adb_pairing_device_dialog_ethernet_pairing_code_label">Códigu d\'empareyamientu per ethernet</string>
     <string name="energy_modes">Moos enerxéticos</string>
     <string name="energy_modes_summary">Estes opciones afeuten al preséu cuando nun ta n\'usu</string>
@@ -309,11 +277,5 @@
     <string name="settings_find_my_remote_title">Atopar el mandu</string>
     <string name="settings_find_my_remote_description">Reproduz un soníu p\'atopar el mandu de Google TV si nun sabes ónde ta</string>
     <string name="find_my_remote_slice_description">Hai un botón nel preséu de Google TV que pues primir pa reproducir un soníu nel mandu demientres 30 segundos. Esta función namás funciona colos mandos de Google TV compatibles.\n\nPa parar el soníu, primi cualesquier botón del mandu.</string>
-    <string name="find_my_remote_integration_hint">Cuando esta opción ta activada, pues usar el botón del preséu pa reproducir un soníu y atopar el mandu. Cuando ta desactivada, esti botón nun funciona. Vas poder siguir usando la función «Atopar el mandu» per otros métodos.</string>
     <string name="find_my_remote_play_sound">Reproducir un soníu</string>
-    <string name="settings_backlight_title">Mou de retroilluminación</string>
-    <string name="settings_backlight_description">Illuminación de los botones del mandu con cada pulsación.</string>
-    <string name="backlight_slice_description">Nos mandos de Google TV compatibles, primir el botón del mandu activa la retroilluminación.</string>
-    <string name="volume_change_settings_title">Volume: %1$s</string>
-    <string name="volume_change_subtitle_select">Namás afeuta al volume del preséu «%1$s», non al de la TV</string>
 </resources>

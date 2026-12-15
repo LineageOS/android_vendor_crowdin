@@ -52,18 +52,6 @@
         <item>Blocked</item>
         <item>Temporarily avoiding poor connection</item>
     </string-array>
-    <string-array name="eap_ocsp_type" translatable="true">
-        <item>Nun verificar</item>
-        <item>Solicitar l\'estáu\'l certificáu</item>
-        <item>Riquir l\'estáu\'l certificáu</item>
-    </string-array>
-    <string-array name="bt_stack_log_level_entries">
-        <item>Verbose</item>
-        <item>Debug</item>
-        <item>Información</item>
-        <item>Alvertencia</item>
-        <item>Error</item>
-    </string-array>
     <string-array name="bluetooth_leaudio_mode">
         <item>Desactivóse</item>
         <item>Monoemisión</item>
@@ -234,14 +222,6 @@
         <item>Rosa</item>
         <item>Naranxa</item>
     </string-array>
-    <string-array name="wifi_privacy_entries">
-        <item>Usar una direición MAC aleatoria</item>
-        <item>Use device MAC</item>
-    </string-array>
-    <string-array name="wifi_dhcp_entries">
-        <item>Unviar el nome del preséu a la rede</item>
-        <item>Nun unviar el nome del preséu a la rede</item>
-    </string-array>
     <string-array name="wifi_hidden_entries">
         <item>Non</item>
         <item>Sí</item>
@@ -290,47 +270,5 @@
         <item>Enxamás</item>
         <item>Dempués d\'un minutu</item>
         <item>Dempués de 5 minutos</item>
-    </string-array>
-    <string-array name="zen_mode_icon_options_descriptions">
-        <item>Maletín</item>
-        <item>Edificiu clásicu</item>
-        <item>Bloque de pisos</item>
-        <item>Globu de diálogu</item>
-        <item>Grupu de persones</item>
-        <item>Bombilla</item>
-        <item>Calendariu</item>
-        <item>Nun molestar</item>
-        <item>Persona que corre</item>
-        <item>Golf</item>
-        <item>Mancuerna</item>
-        <item>Natación</item>
-        <item>Persona que fai senderismu</item>
-        <item>Persona qu\'arrefunde una pelota</item>
-        <item>Persona que da una patada</item>
-        <item>Mandu de xuegu</item>
-        <item>Paleta de colores d\'un artista</item>
-        <item>Falopu</item>
-        <item>Sombriya de playa</item>
-        <item>Ferramienta d\'un taller</item>
-        <item>Piano</item>
-        <item>Rollu de película</item>
-        <item>Llibru</item>
-        <item>Flor de lotu</item>
-        <item>Mente d\'una persona</item>
-        <item>Auriculares</item>
-        <item>TV</item>
-        <item>Tren</item>
-        <item>Coche</item>
-        <item>Forqueta y cuchiellu</item>
-        <item>Carru de comprar</item>
-        <item>Guaḥe</item>
-        <item>Pata d\'un animal</item>
-        <item>Insinia d\'estrella</item>
-        <item>Dos persones</item>
-        <item>Estrella</item>
-        <item>Corazón</item>
-        <item>Casa</item>
-        <item>Media lluna</item>
-        <item>Reló</item>
     </string-array>
 </resources>
