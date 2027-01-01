@@ -230,7 +230,7 @@
     <string name="adb_pairing_device_dialog_failed_msg">Asegúrate de que\'l preséu ta conectáu a la mesma rede.</string>
     <string name="adb_wireless_qrcode_summary">Empareya\'l preséu per Wi\u2011Fi pente l\'escanéu d\'un códigu QR</string>
     <string name="adb_wireless_verifying_qrcode_text">Empareyando\'l preséu\u2026</string>
-    <string name="adb_qrcode_pairing_device_failed_msg">Hebo un fallu al empareyar el preséu. El códigu QR introducíu yera incorreutu o\'l preséu nun ta conectáu a la mesma rede.</string>
+    <string name="adb_qrcode_pairing_device_failed_msg">Nun foi posible empareyar el preséu. El códigu QR introducíu yera incorreutu o\'l preséu nun ta conectáu a la mesma rede.</string>
     <string name="adb_wireless_ip_addr_preference_title">Direición IP y puertu</string>
     <string name="adb_wireless_qrcode_pairing_title">Escanéu d\'un códigu QR</string>
     <string name="adb_wireless_qrcode_pairing_description">Empareya\'l preséu per Wi\u2011Fi pente l\'escanéu d\'un códigu QR</string>
@@ -394,7 +394,7 @@
     <string name="local_backup_password_summary_change">Toca pa camudar o quitar la contraseña pa les copies de seguranza completes del ordenador</string>
     <string name="local_backup_password_toast_success">Afitóse la contraseña nueva de seguranza</string>
     <string name="local_backup_password_toast_confirmation_mismatch">La contraseña nueva y la de confirmación nun concasen</string>
-    <string name="local_backup_password_toast_validation_failure">Hebo un fallu al afitar la contraseña de seguranza</string>
+    <string name="local_backup_password_toast_validation_failure">Nun foi posible afitar la contraseña de seguranza</string>
     <string name="loading_injected_setting_summary">Cargando\u2026</string>
     <string-array name="color_mode_names">
         <item>Colores vivos (por defeutu)</item>
@@ -498,7 +498,7 @@
     <string name="retail_demo_reset_title">Contraseña obligatoria</string>
     <string name="active_input_method_subtypes">Métodos d\'entrada activos</string>
     <string name="use_system_language_to_select_input_method_subtypes">Usar les llingües del sistema</string>
-    <string name="failed_to_open_app_settings_toast">Hebo un fallu al abrir la configuración de: <xliff:g id="spell_application_name">%1$s</xliff:g></string>
+    <string name="failed_to_open_app_settings_toast">Nun foi posible abrir la configuración de: <xliff:g id="spell_application_name">%1$s</xliff:g></string>
     <string name="ime_security_warning">Esti métodu d\'entrada pue recoyer tol
         testu que teclexes, incluyíos los datos personales como les contraseñes
         y los númberos de tarxetes de creitu.  Provién de l\'aplicación
@@ -607,8 +607,8 @@
     <string name="user_switch_to_user">Cambiar a «<xliff:g id="user_name" example="John Doe">%s</xliff:g>»</string>
     <string name="creating_new_user_dialog_message">Creando l\'usuariu…</string>
     <string name="creating_new_guest_dialog_message">Creando un convidáu…</string>
-    <string name="add_user_failed">Hebo un fallu al crear un usuariu</string>
-    <string name="add_guest_failed">Hebo un fallu al crear un convidáu</string>
+    <string name="add_user_failed">Nun foi posible crear un usuariu</string>
+    <string name="add_guest_failed">Nun foi posible crear un convidáu</string>
     <string name="user_nickname">Nomatu</string>
     <string name="user_add_user">Amestar un usuariu</string>
     <string name="guest_new_guest">Amestar un convidáu</string>

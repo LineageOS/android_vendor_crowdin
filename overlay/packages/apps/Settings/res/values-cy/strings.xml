@@ -4168,6 +4168,7 @@ Os yw\u2019r ddyfais yn methu llwytho i Android neu yn ansefydlog, ail-fflachia\
     <string name="lockscreen_privacy_wallet_setting_toggle">Dangos waled</string>
     <string name="lockscreen_privacy_wallet_summary">Caniatáu mynediad at y waled o\u2019r sgrin glo</string>
     <string name="lockscreen_privacy_controls_setting_toggle">Dangos rheolyddion y ddyfais</string>
+    <string name="lockscreen_privacy_controls_summary">O\u2019r sgrin glo</string>
     <string name="lockscreen_trivial_disabled_controls_summary">I\u2019w ddefnyddio, tro \u0022Dangos rheolyddion dyfais\u0022 ymlaen</string>
     <string name="lockscreen_quick_affordances_title">Llwybrau Byr</string>
     <plurals name="lockscreen_quick_affordances_summary">

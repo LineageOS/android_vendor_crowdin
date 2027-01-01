@@ -279,8 +279,8 @@
     <string name="recorded_microphones_title">Micrófonos de la grabación</string>
     <string name="bluetooth_ask_discovery_title">¿Quies facer que la TV seya visible pa otros preseos Bluetooth?</string>
     <string name="bluetooth_ask_discovery_message">Una aplicación quier facer que la TV seya visible pa otros preseos Bluetooth demientres <xliff:g id="timeout">%1$d</xliff:g> segundos.</string>
-    <string name="add_account_intent_not_available_dialog_message">Hebo un fallu al recuperar l\'intentu del autenticador p\'amestar la cuenta.</string>
-    <string name="add_account_failed_dialog_message">Hebo un fallu al amestar la cuenta o\'l tipu de cuenta nun ta disponible</string>
+    <string name="add_account_intent_not_available_dialog_message">Nun foi posible recuperar l\'intentu del autenticador p\'amestar la cuenta.</string>
+    <string name="add_account_failed_dialog_message">Nun foi posible amestar la cuenta o\'l tipu de cuenta nun ta disponible</string>
     <string name="adb_pairing_device_dialog_ethernet_pairing_code_label">Códigu d\'empareyamientu per ethernet</string>
     <string name="energy_modes">Moos enerxéticos</string>
     <string name="energy_modes_summary">Estes opciones afeuten al preséu cuando nun ta n\'usu</string>
