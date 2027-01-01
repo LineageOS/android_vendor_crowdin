@@ -194,6 +194,8 @@
     <string name="preferences_reminder_title">התראות ותזכורות</string>
     <string name="preferences_hide_declined_title">הסתר אירועים שנדחו</string>
     <string name="default_start_title">תצוגת ברירת מחדל</string>
+    <string name="preferences_view_switch_buttons">לחצני תצוגה בסרגל הכלים</string>
+    <string name="preferences_view_switch_buttons_summary">מעבר בין תצוגות יום, שבוע וחודש בהקשה אחת (שמות החודשים בכותרת מופיעים בצורתם המקוצרת)</string>
     <string name="display_options">אפשרויות תצוגה</string>
     <string name="display_time">הצגת זמן</string>
     <string name="display_location">הצגת מיקום</string>
@@ -310,6 +312,11 @@
     <string name="visibility_confidential">חסוי</string>
     <string name="visibility_private">פרטי</string>
     <string name="visibility_public">ציבורי</string>
+    <string name="event_status_label">סטטוס</string>
+    <string name="event_status_none">אין סטטוס</string>
+    <string name="event_status_confirmed">מאושר</string>
+    <string name="event_status_tentative">לא סופי</string>
+    <string name="event_status_canceled">מבוטל</string>
     <string name="two_days">יומיים</string>
     <string name="three_days">3 ימים</string>
     <string name="four_days">4 ימים</string>
@@ -325,6 +332,9 @@
     <string name="error_generating_ics">חלה תקלה בזמן שיתוף האירוע</string>
     <string name="cal_share_intent_title">שליחת אירוע אל:</string>
     <string name="cal_export_event_title">ייצוא אירוע</string>
+    <string name="cal_export_calendar_title">ייצוא יומן</string>
+    <string name="cal_export_calendar_summary">ייצוא כל האירועים מיומן לקובץ ICS</string>
+    <string name="cal_export_select_calendar_title">בחירת יומן לייצוא</string>
     <string name="cal_export_success">האירוע יוצא בהצלחה</string>
     <string name="cal_export_error">ייצוא האירוע נכשל</string>
     <string name="cal_export_succ_msg">האירוע יוצא בהצלחה</string>
@@ -392,6 +402,25 @@
     <string name="chips_action_copy">העתקה</string>
     <string name="chips_action_cancel">ביטול</string>
     <string name="chips_permission_text">אישור הצעות לאנשי קשר</string>
+    <string name="month_widget_label">תצוגת חודש ביומן</string>
+    <string name="month_widget_description">מציג את החודש הנוכחי עם סימוני אירועים</string>
+    <string name="week_widget_label">תצוגת שבוע ביומן</string>
+    <string name="week_widget_description">מציג את השבוע הנוכחי, כולל זמני אירועים ופרטים</string>
+    <string name="widget_configure_title">יומנים בווידג\'ט</string>
+    <string name="widget_configure_description">יש לבחור את היומנים שהאירועים שלהם יוצגו בווידג\'ט הזה:</string>
     <string name="widget_configure_save">שמור</string>
     <string name="widget_no_title">(אין כותרת)</string>
+    <string name="widget_event_overflow">עוד %d</string>
+    <string name="custom_reminder_label">מותאם אישית…</string>
+    <string name="custom_reminder_title">הגדרת זמן תזכורת</string>
+    <string name="reminder_unit_minutes">דקות</string>
+    <string name="reminder_unit_hours">שעות</string>
+    <string name="reminder_unit_days">ימים</string>
+    <string name="reminder_unit_weeks">שבועות</string>
+    <string name="reminder_notification">התראה</string>
+    <string name="reminder_email">אימייל</string>
+    <string name="reminder_alarm">שעון מעורר</string>
+    <string name="reminder_before">%1$s לפני</string>
+    <string name="reminder_after">%1$s אחרי</string>
+    <string name="reminder_email_suffix">באימייל</string>
 </resources>

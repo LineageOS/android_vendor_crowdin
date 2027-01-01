@@ -1560,6 +1560,7 @@ many {Mae # ap yn weithredol}
     <string name="accessibility_button_on_bouncer_description">Hygyrchedd</string>
     <string name="pager_dots_previous_content_description">Blaenorol</string>
     <string name="pager_dots_next_content_description">Nesaf</string>
+    <string name="av_panel_title">Preifatrwydd</string>
     <string name="sensor_activity_camera_label">Camera</string>
     <string name="sensor_activity_microphone_label">Meicroffon</string>
     <string name="sensor_activity_back_button_cd">Nôl</string>

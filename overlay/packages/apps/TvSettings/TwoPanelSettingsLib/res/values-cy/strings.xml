@@ -16,4 +16,8 @@
   -->
 <resources>
     <string name="info_status_on">Ymlaen</string>
+    <string name="info_status_off">I ffwrdd</string>
+    <string name="switch_on">YMLAEN</string>
+    <string name="switch_off">I FFWRDD</string>
+    <string name="switch_talkback_identifier">Swits</string>
 </resources>

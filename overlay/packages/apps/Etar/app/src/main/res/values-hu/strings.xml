@@ -185,6 +185,8 @@
     <string name="preferences_reminder_title">Értesítések és emlékeztetők</string>
     <string name="preferences_hide_declined_title">Elutasított események elrejtése</string>
     <string name="default_start_title">Alapértelmezett nézet</string>
+    <string name="preferences_view_switch_buttons">Gombok megjelenítése az eszköztárban</string>
+    <string name="preferences_view_switch_buttons_summary">Egyetlen érintéssel válthat a napi, heti és havi nézetek között (a hónapok rövidítve szerepelnek a címben)</string>
     <string name="display_options">Megjelenítési beállítások</string>
     <string name="display_time">Megjelenítési idő</string>
     <string name="display_location">Megjelenítési helyzet</string>
@@ -293,6 +295,11 @@
     <string name="visibility_confidential">Bizalmas</string>
     <string name="visibility_private">Privát</string>
     <string name="visibility_public">Publikus</string>
+    <string name="event_status_label">Státusz</string>
+    <string name="event_status_none">Nincs státusz</string>
+    <string name="event_status_confirmed">Megerősített</string>
+    <string name="event_status_tentative">Bizonytalan</string>
+    <string name="event_status_canceled">Törölt</string>
     <string name="two_days">2 nap</string>
     <string name="three_days">3 nap</string>
     <string name="four_days">4 nap</string>
@@ -308,6 +315,9 @@
     <string name="error_generating_ics">Problémák merültek fel az esemény megosztása közben</string>
     <string name="cal_share_intent_title">Esemény küldése ide:</string>
     <string name="cal_export_event_title">Események exportálása</string>
+    <string name="cal_export_calendar_title">Naptár exportálása</string>
+    <string name="cal_export_calendar_summary">A naptár összes eseményét egy .ics fájlba exportálja</string>
+    <string name="cal_export_select_calendar_title">Válasszon egy naptárat az exportáláshoz</string>
     <string name="cal_export_success">Események sikeresen exportálva</string>
     <string name="cal_export_error">Az exportálás meghiúsult</string>
     <string name="cal_export_succ_msg">Események sikeresen exportálva</string>
@@ -374,6 +384,25 @@
     <string name="chips_action_copy">Másolás</string>
     <string name="chips_action_cancel">Mégse</string>
     <string name="chips_permission_text">Névjegyjavaslatok engedélyezése</string>
+    <string name="month_widget_label">Naptár - havi nézet</string>
+    <string name="month_widget_description">Megjeleníti az aktuális hónapot és az eseményekjelzéseket</string>
+    <string name="week_widget_label">Naptár - heti nézet</string>
+    <string name="week_widget_description">Megjeleníti az aktuális hetet és az eseményekjelzéseket</string>
+    <string name="widget_configure_title">Kisalkalmazás Naptárak</string>
+    <string name="widget_configure_description">Válasszon naptárat, melynek az eseményeit  szeretné látni a widgetben:</string>
     <string name="widget_configure_save">Mentés</string>
     <string name="widget_no_title">(Nincs cím)</string>
+    <string name="widget_event_overflow">Van még +%d további</string>
+    <string name="custom_reminder_label">Egyéni…</string>
+    <string name="custom_reminder_title">Emlékeztetési idő beállítása</string>
+    <string name="reminder_unit_minutes">Perc</string>
+    <string name="reminder_unit_hours">Óra</string>
+    <string name="reminder_unit_days">Nap</string>
+    <string name="reminder_unit_weeks">Hét</string>
+    <string name="reminder_notification">Értesítés</string>
+    <string name="reminder_email">E-mail</string>
+    <string name="reminder_alarm">Ébresztő</string>
+    <string name="reminder_before">%1$s előtte</string>
+    <string name="reminder_after">%1$s utána</string>
+    <string name="reminder_email_suffix">mint elektronikus levél</string>
 </resources>

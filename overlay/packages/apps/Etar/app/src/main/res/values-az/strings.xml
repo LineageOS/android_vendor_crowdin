@@ -185,6 +185,8 @@
     <string name="preferences_reminder_title">Bildirişlər &amp; xatırladıcılar</string>
     <string name="preferences_hide_declined_title">Rədd edilmiş tədbirləri gizlət</string>
     <string name="default_start_title">İlkin görünüş</string>
+    <string name="preferences_view_switch_buttons">Alət çubuğundakı göstər düymələri</string>
+    <string name="preferences_view_switch_buttons_summary">Təx toxunuşla gün, həftə və ay görünüşləri arasında keçid edin (ayların adı başlıqda qısa olaraq görünür)</string>
     <string name="display_options">Görüntü seçənəkləri</string>
     <string name="display_time">Görüntü müddəti</string>
     <string name="display_location">Görüntü yerləşməsi</string>
@@ -293,6 +295,11 @@
     <string name="visibility_confidential">Gizli</string>
     <string name="visibility_private">Məxfi</string>
     <string name="visibility_public">İctimai</string>
+    <string name="event_status_label">Status</string>
+    <string name="event_status_none">Status yoxdur</string>
+    <string name="event_status_confirmed">Təsdiqlənib</string>
+    <string name="event_status_tentative">Sınaq</string>
+    <string name="event_status_canceled">Ləğv edilib</string>
     <string name="two_days">2 gün</string>
     <string name="three_days">3 gün</string>
     <string name="four_days">4 gün</string>
@@ -308,6 +315,9 @@
     <string name="error_generating_ics">Tədbir paylaşılan zaman problem baş verdi</string>
     <string name="cal_share_intent_title">Tədbiri göndər:</string>
     <string name="cal_export_event_title">Tədbiri xaricə köçür</string>
+    <string name="cal_export_calendar_title">Təqvimi xaricə köçür</string>
+    <string name="cal_export_calendar_summary">Təqvimdən bütün tədbirləri .ics faylına köçür</string>
+    <string name="cal_export_select_calendar_title">Xaricə köçürüləcək təqvimi seç</string>
     <string name="cal_export_success">Tədbir uğurla xaricə köçürüldü</string>
     <string name="cal_export_error">Tədbiri xaricə köçürmə uğursuz oldu</string>
     <string name="cal_export_succ_msg">Tədbir uğurla xaricə köçürüldü</string>
@@ -374,6 +384,25 @@
     <string name="chips_action_copy">Kopyala</string>
     <string name="chips_action_cancel">Ləğv et</string>
     <string name="chips_permission_text">Kontakt təkliflərinə icazə ver</string>
+    <string name="month_widget_label">Aylıq təqvim görünüşü</string>
+    <string name="month_widget_description">Hazırkı ayı tədbir göstəriciləri ilə nümayiş etdirir</string>
+    <string name="week_widget_label">Həftəlik təqvim görünüşü</string>
+    <string name="week_widget_description">Hazırkı həftənin tədbir vaxtlarını və ayrıntılarını nümayiş etdirir</string>
+    <string name="widget_configure_title">Vicet Təqvimləri</string>
+    <string name="widget_configure_description">Bu vicetdə tədbirləri nümayiş etdiriləcək təqvimləri seçin:</string>
     <string name="widget_configure_save">Yadda saxla</string>
     <string name="widget_no_title">(Başlıq yoxdur)</string>
+    <string name="widget_event_overflow">+%d daha</string>
+    <string name="custom_reminder_label">Özəl…</string>
+    <string name="custom_reminder_title">Xatırlatma vaxtını təyin et</string>
+    <string name="reminder_unit_minutes">Dəqiqə</string>
+    <string name="reminder_unit_hours">Saat</string>
+    <string name="reminder_unit_days">Gün</string>
+    <string name="reminder_unit_weeks">Həftə</string>
+    <string name="reminder_notification">Bildiriş</string>
+    <string name="reminder_email">E-poçt</string>
+    <string name="reminder_alarm">Zəngli saat</string>
+    <string name="reminder_before">%1$s əvvəl</string>
+    <string name="reminder_after">%1$s sonra</string>
+    <string name="reminder_email_suffix">e-poçt olaraq</string>
 </resources>

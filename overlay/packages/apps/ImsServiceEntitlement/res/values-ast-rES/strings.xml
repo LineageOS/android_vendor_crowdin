@@ -17,13 +17,13 @@
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="wfc_activation_error">Nun ye posible activar les llamaes per Wi-Fi. Volvi tentalo dempués.</string>
     <string name="address_update_error">Nesti momentu, nun ye posible anovar la direición d\'emerxencia actual. Volvi tentalo dempués.</string>
-    <string name="show_terms_and_condition_error">Nun se puen amosar los términos y condiciones de la operadora. Volvi tentalo dempués.</string>
+    <string name="show_terms_and_condition_error">Nun se puen amosar los términos ya les condiciones de la operadora. Volvi tentalo dempués.</string>
     <string name="emergency_address_app_label">Configuración de la operadora</string>
     <string name="progress_text">Esta aición va tardar un momentu</string>
     <string name="failure_contact_carrier">Ponte en contautu cola operadora p\'activar les llamaes per Wi-Fi.</string>
     <string name="activate_title">Activación de les llamaes per Wi-Fi</string>
     <string name="cancel">Encaboxar</string>
-    <string name="tos_title">Términos y condiciones</string>
+    <string name="tos_title">Términos ya condiciones</string>
     <string name="tos_continue">Siguir</string>
     <string name="e911_title">Información de llocalización d\'emerxencia</string>
     <string name="ok">D\'acuerdu</string>

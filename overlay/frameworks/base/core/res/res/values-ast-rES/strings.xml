@@ -287,7 +287,7 @@
     }
     </string>
     <string name="bugreport_screenshot_success_toast">Fízose una captura d\'escrana col informe de fallos</string>
-    <string name="bugreport_screenshot_failure_toast">Hebo un fallu al facer la captura d\'escrana col informe de fallos</string>
+    <string name="bugreport_screenshot_failure_toast">Nun foi posible facer la captura d\'escrana col informe de fallos</string>
     <string name="global_action_toggle_silent_mode">Mou silenciosu</string>
     <string name="global_action_silent_mode_on_status">El soníu ta desactiváu</string>
     <string name="global_action_silent_mode_off_status">El soníu ta activáu</string>
@@ -1433,7 +1433,7 @@
     <string name="selectAll">Seleicionar too</string>
     <string name="cut">Cortar</string>
     <string name="copy">Copiar</string>
-    <string name="failed_to_copy_to_clipboard">Hebo un fallu al copiar nel cartafueyu</string>
+    <string name="failed_to_copy_to_clipboard">Nun foi posible copiar nel cartafueyu</string>
     <string name="paste">Apegar</string>
     <string name="paste_as_plain_text">Apegar como testu ensin formatu</string>
     <string name="replace">Sustituyir\u2026</string>

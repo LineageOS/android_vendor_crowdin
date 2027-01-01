@@ -176,6 +176,8 @@
     <string name="preferences_reminder_title">通知和提醒</string>
     <string name="preferences_hide_declined_title">隐藏您不参加的活动</string>
     <string name="default_start_title">默认视图</string>
+    <string name="preferences_view_switch_buttons">工具栏中的“查看”按钮</string>
+    <string name="preferences_view_switch_buttons_summary">一键切换日视图、周视图和月视图（月份在标题中以缩写形式显示）</string>
     <string name="display_options">显示选项</string>
     <string name="display_time">显示时间</string>
     <string name="display_location">显示地方</string>
@@ -276,6 +278,11 @@
     <string name="visibility_confidential">机密</string>
     <string name="visibility_private">私人</string>
     <string name="visibility_public">公开</string>
+    <string name="event_status_label">状态</string>
+    <string name="event_status_none">无状态</string>
+    <string name="event_status_confirmed">已确认</string>
+    <string name="event_status_tentative">暂定</string>
+    <string name="event_status_canceled">已取消</string>
     <string name="two_days">2 天</string>
     <string name="three_days">3 天</string>
     <string name="four_days">4 天</string>
@@ -291,6 +298,9 @@
     <string name="error_generating_ics">分享事件时出现问题</string>
     <string name="cal_share_intent_title">将事件发送到：</string>
     <string name="cal_export_event_title">导出事件</string>
+    <string name="cal_export_calendar_title">导出日历</string>
+    <string name="cal_export_calendar_summary">将日历中的所有事件导出到 .ics 文件</string>
+    <string name="cal_export_select_calendar_title">选择要导出的日历</string>
     <string name="cal_export_success">事件已成功导出</string>
     <string name="cal_export_error">导出事件失败</string>
     <string name="cal_export_succ_msg">事件已成功导出</string>
@@ -357,6 +367,25 @@
     <string name="chips_action_copy">复制</string>
     <string name="chips_action_cancel">取消</string>
     <string name="chips_permission_text">允许推荐联系人</string>
+    <string name="month_widget_label">日历月视图</string>
+    <string name="month_widget_description">显示当前月份及事件指示器</string>
+    <string name="week_widget_label">日历周视图</string>
+    <string name="week_widget_description">显示本周的活动时间和详情</string>
+    <string name="widget_configure_title">小部件日历</string>
+    <string name="widget_configure_description">请选择要在此小部件中显示的日历：</string>
     <string name="widget_configure_save">保存</string>
     <string name="widget_no_title">（无标题）</string>
+    <string name="widget_event_overflow">+%d 更多</string>
+    <string name="custom_reminder_label">自定义…</string>
+    <string name="custom_reminder_title">设置提醒时间</string>
+    <string name="reminder_unit_minutes">分</string>
+    <string name="reminder_unit_hours">时</string>
+    <string name="reminder_unit_days">日</string>
+    <string name="reminder_unit_weeks">周</string>
+    <string name="reminder_notification">通知</string>
+    <string name="reminder_email">电子邮件</string>
+    <string name="reminder_alarm">闹钟</string>
+    <string name="reminder_before">%1$s 前</string>
+    <string name="reminder_after">%1$s 之后</string>
+    <string name="reminder_email_suffix">作为邮件</string>
 </resources>
