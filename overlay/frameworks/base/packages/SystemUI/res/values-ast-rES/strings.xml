@@ -1179,7 +1179,7 @@ prioridá</string>
     <string name="tap_a_network_to_connect">Toca una rede pa conectate</string>
     <string name="unlock_to_view_networks">Desbloquia pa ver les redes</string>
     <string name="wifi_empty_list_wifi_on">Buscando redes\u2026</string>
-    <string name="wifi_failed_connect_message">Hebo un fallu al conectase a la rede</string>
+    <string name="wifi_failed_connect_message">Nun foi posible conectase a la rede</string>
     <string name="wifi_wont_autoconnect_for_now">Pel momentu, la Wi-Fi nun va conectase automáticamente</string>
     <string name="see_all_networks">Ver too</string>
     <string name="to_switch_networks_disconnect_ethernet">Pa cambiar de rede, desconecta l\'ethernet</string>

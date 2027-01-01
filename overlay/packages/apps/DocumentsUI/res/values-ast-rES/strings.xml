@@ -84,8 +84,8 @@
     <string name="open_external_app">Abrir «<xliff:g id="appName" example="Drive">%1$s</xliff:g>»</string>
     <string name="drawer_open">Amosar los raigaños</string>
     <string name="drawer_close">Esconder los raigaños</string>
-    <string name="save_error">Hebo un fallu al guardar el documentu</string>
-    <string name="create_error">Hebo un fallu al crear al carpeta</string>
+    <string name="save_error">Nun foi posible guardar el documentu</string>
+    <string name="create_error">Nun foi posible crear al carpeta</string>
     <string name="query_error">Nesti momentu nun se pue cargar el conteníu</string>
     <string name="quiet_mode_error_title">Les aplicaciones llaborales tán en posa</string>
     <string name="quiet_mode_button">Activar les aplicaciones llaborales</string>
@@ -214,7 +214,7 @@
     </plurals>
     <string name="file_operation_rejected">La operación del ficheru nun ye compatible.</string>
     <string name="file_operation_error">La operación del ficheru falló.</string>
-    <string name="rename_error">Hebo un fallu al renomar el documentu</string>
+    <string name="rename_error">Nun foi posible renomar el documentu</string>
     <string name="menu_eject_root">Espulsar</string>
     <string name="notification_copy_files_converted_title">Convirtiéronse dalgunos ficheros</string>
     <string name="open_external_dialog_request">¿Quies conceder a <xliff:g id="appName" example="System Settings"><b>^1</b></xliff:g>

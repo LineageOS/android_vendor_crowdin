@@ -3616,6 +3616,7 @@ yn rhwystro dy weinyddwr rhag tracio data defnydd apiau yn dy broffil gwaith</st
     <string name="condition_grayscale_title">Graddlwyd</string>
     <string name="condition_grayscale_summary">Dangos dim ond mewn lliw llwyd</string>
     <string name="homepage_condition_footer_content_description">Lleihau</string>
+    <string name="homepage_numbered_alert_description">Mae gan yr eitem hon sawl rhybudd (<xliff:g id="alert_count" example="2">%1$s</xliff:g>).</string>
     <string name="color_temperature">Tymheredd lliw oer</string>
     <string name="color_temperature_desc">Defnyddio lliwiau arddangos oerach</string>
     <string name="color_temperature_toast">I roi newid lliw ar waith, tro\u2019r sgrin i ffwrdd</string>
@@ -4287,6 +4288,7 @@ Os yw\u2019r ddyfais yn methu llwytho i Android neu yn ansefydlog, ail-fflachia\
     <string name="lockscreen_privacy_wallet_setting_toggle">Dangos waled</string>
     <string name="lockscreen_privacy_wallet_summary">Caniatáu mynediad at y waled o\u2019r sgrin glo</string>
     <string name="lockscreen_privacy_controls_setting_toggle">Dangos rheolyddion y ddyfais</string>
+    <string name="lockscreen_privacy_controls_summary">O\u2019r sgrin glo</string>
     <string name="lockscreen_trivial_disabled_controls_summary">I\u2019w ddefnyddio, tro \u0022Dangos rheolyddion dyfais\u0022 ymlaen</string>
     <string name="lockscreen_quick_affordances_title">Llwybrau Byr</string>
     <plurals name="lockscreen_quick_affordances_summary">
@@ -4526,6 +4528,7 @@ Os yw\u2019r ddyfais yn methu llwytho i Android neu yn ansefydlog, ail-fflachia\
     <string name="supervision_generic_error_page_button_label">Mynd nôl</string>
     <string name="identity_check_issue_card_button_text">Gweld manylion</string>
     <string name="more_security_privacy_summary">Awtolenwi, hysbysiadau, a mwy</string>
+    <string name="privacy_sources_title">Rheolyddion preifatrwydd</string>
     <string name="lock_screen_title">Clo sgrin</string>
     <string name="identity_check_view_details">Gweld manylion</string>
 </resources>

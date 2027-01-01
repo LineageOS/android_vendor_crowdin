@@ -534,20 +534,6 @@
     <string name="accessibility_text_reading_conversation_message_2">Voi dir pa la playa, ¿Quies venir?</string>
     <string name="accessibility_screen_option">Opciones</string>
     <string name="accessibility_screen_magnification_intro_text">Avera aína\'l conteníu de la escrana p\'agrandalu</string>
-    <string name="accessibility_screen_magnification_summary"><![CDATA[
-        <b>P\'averar:</b><br/>
-        {0,number,integer}. Usa l\'atayu p\'aniciar l\'aumentu<br/>
-        {1,number,integer}. Toca la escrana<br/>
-        {2,number,integer}. Arrastra 2 deos pa movete pela escrana<br/>
-        {3,number,integer}. Plizca con 2 deos p\'axustar el zoom<br/>
-        {4,number,integer}. Usa l\'atayu pa dexar d\'aumentar<br/><br/>
-        <b>P\'averar temporalmente:</b><br/>
-        {0,number,integer}. Asegúrate de que\'l tipu d\'aumentu ta configuráu como escrana completa<br/>
-        {1,number,integer}. Usa l\'atayu p\'aniciar l\'aumentu<br/>
-        {2,number,integer}. Ten primío en cualesquier parte de la escrana<br/>
-        {3,number,integer}. Arrastra\'l deu pa movete pela escrana<br/>
-        {4,number,integer}. Llevanta\'l deu pa dexar d\'aumentar
-        ]]></string>
     <string name="accessibility_screen_magnification_navbar_summary">Cuando s\'activa l\'agrandamientu, pues averar la escrana.\n\n<b>Pa facer zoom</b>, anicia l\'agrandamientu, dempués toca cualesquier parte de la escrana.\n<ul><li>Arrastra 2 deos o más pa desplazate</li>\n<li>Plizca con 2 deos o más p\'axustar el zoom</li></ul>\n\n<b>Pa facer zoom temporalmente</b>, anicia l\'agrandamientu y con 1 deu, ten primida cualesquier parte de la escrana.\n<ul><li>Arrastra con 1 deu pa movete pela escrana</li>\n<li>Llevanta\'l deu p\'alloñar</li></ul>\n\nNun pues averar el tecláu nin la barra de navegación.</string>
     <string name="accessibility_tutorial_dialog_button">Entendílo</string>
     <string name="accessibility_tutorial_dialog_configure_software_shortcut_type">Más opciones</string>
