@@ -66,7 +66,7 @@
     <string name="grid_options_title">Escueyi un tamañu pal rexáu</string>
     <string name="apply_grid_btn_note">Al camudar el tamañu del rexáu va volver cargase la estaya de trabayu y pue tardar unos segundos.</string>
     <string name="toast_of_changing_grid">Volviendo cargar la estaya de trabayu col rexáu «%1$s»</string>
-    <string name="toast_of_failure_to_change_grid">Hebo un fallu al volver cargar la estaya de trabayu col rexáu «%1$s»</string>
+    <string name="toast_of_failure_to_change_grid">Nun foi posible volver cargar la estaya de trabayu col rexáu «%1$s»</string>
     <string name="applied_theme_msg">L\'estilu afitóse correutamente</string>
     <string name="applied_clock_msg">El reló afitóse correutamente</string>
     <string name="applied_grid_msg">El rexáu afitóse correutamente</string>

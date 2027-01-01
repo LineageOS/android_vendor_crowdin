@@ -12,5 +12,5 @@
   <string name="recovery_factory_data_reset">Restaurar la configuración de fábrica</string>
   <string name="recovery_wipe_data_confirmation">¿Quies borrar tolos datos d\'usuariu?\n\n
     ¡ESTA AICIÓN NUN SE PUE DESFACER!</string>
-  <string name="recovery_cancel_wipe_data">Encaboxar</string>
+  <string name="recovery_cancel_wipe_data">Anular</string>
 </resources>

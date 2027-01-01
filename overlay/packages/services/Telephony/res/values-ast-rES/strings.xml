@@ -426,7 +426,7 @@
     <string name="radio_info_dcnr_restricted">DCNR torgada (NSA):</string>
     <string name="radio_info_nr_available">NR disponible (NSA):</string>
     <string name="radio_info_nr_state">Estáu de NR (NSA):</string>
-    <string name="band_mode_loading">Cargando la llista de bandes\u2026</string>
+    <string name="band_mode_loading">Ta cargando la llista de bandes\u2026</string>
     <string name="phone_info_label" product="tablet">Información de la tableta</string>
     <string name="phone_info_label" product="default">Información del teléfonu</string>
     <string name="send_from_work_profile_title">Nun pues unviar mensaxes dende una aplicación personal</string>
